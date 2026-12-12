@@ -2,7 +2,7 @@
   "version": 1,
   "title": "강의",
   "home_page_url": "https://bhban.kr/lectures/",
-  "count": 250,
+  "count": 251,
   "items": [
     {
       "id": "lectures:lecture-244",
@@ -35,6 +35,23 @@
         {
           "title": "식품의약품안전처",
           "url": "https://www.mfds.go.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-258",
+      "type": "lectures",
+      "title": "생성형 AI 실전 활용",
+      "url": "https://bhban.kr/lectures/lecture-258/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-9a98683ce3fb.webp",
+      "date_text": "2026.12.07.",
+      "description": "청년인턴을 대상으로 취업 준비와 입사 후 업무에서 생성형 AI를 활용하는 방법을 다뤘습니다.",
+      "institution": "국무조정실",
+      "category": "공공기관",
+      "links": [
+        {
+          "title": "국무조정실",
+          "url": "https://www.opm.go.kr/opm/office/department.do"
         }
       ]
     },
