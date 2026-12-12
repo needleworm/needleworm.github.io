@@ -1,7 +1,7 @@
 {
   "index.html": {
-    "sha256": "604c1a3431d75ac1f650641c385f972a0c21ad6c80808b8cb21de283111b5715",
-    "lastmod": "2026-11-02",
+    "sha256": "db1f609cb8860afc3cbbde460934e80b76ee20ad95ba3fccbde3db8f1481b30a",
+    "lastmod": "2026-12-13",
     "sections": [
       "about",
       "media"
@@ -31,12 +31,12 @@
     "source": "books/index.html"
   },
   "lectures/index.html": {
-    "sha256": "201a61317e81e164843c466df3a8c2f984b2a0c68733c679a22f6a3ea2d0dac2",
-    "lastmod": "2026-11-02",
+    "sha256": "7f4aa85c1bfc2a3cc95359dc584fa0caa24f3ff1d20eecd1c0ce56351129165d",
+    "lastmod": "2026-12-13",
     "sections": [
       "lectures"
     ],
-    "cards": 236,
+    "cards": 250,
     "locale": "ko",
     "source": "lectures/index.html"
   },
@@ -458,6 +458,160 @@
     "paper_id": "paper-2026-p13",
     "locale": "ko",
     "source": "papers/rag-as-a-service-2026/index.html"
+  },
+  "lectures/lecture-244/index.html": {
+    "sha256": "b82c9a3312c7d27771f856e4a4619a0131cd16124dc0a7e1848c30811359aa7b",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-244",
+    "locale": "ko",
+    "source": "lectures/lecture-244/index.html"
+  },
+  "lectures/lecture-245/index.html": {
+    "sha256": "90f10365cdf3790bc07c95b215883262194f61f7882d64998aad670a9bd99141",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-245",
+    "locale": "ko",
+    "source": "lectures/lecture-245/index.html"
+  },
+  "lectures/lecture-246/index.html": {
+    "sha256": "374ffa4f087017f02f3dd91e29f37dd5995e16a7240141a8a04855d356cdf10f",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-246",
+    "locale": "ko",
+    "source": "lectures/lecture-246/index.html"
+  },
+  "lectures/lecture-247/index.html": {
+    "sha256": "98b869d4ed5369a2568e9fa5268cd4c0340e61f41adedcbd92fdf1394e81866c",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-247",
+    "locale": "ko",
+    "source": "lectures/lecture-247/index.html"
+  },
+  "lectures/lecture-248/index.html": {
+    "sha256": "9fbbf4665ab5840d3b6c18668b230f4609871421ce81710d690eb11d9076c5d9",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-248",
+    "locale": "ko",
+    "source": "lectures/lecture-248/index.html"
+  },
+  "lectures/lecture-249/index.html": {
+    "sha256": "5862724fafdf25dbf892acf1236dcebfbaf56f797767aa61984ddf52cb9b7e46",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-249",
+    "locale": "ko",
+    "source": "lectures/lecture-249/index.html"
+  },
+  "lectures/lecture-250/index.html": {
+    "sha256": "31b1064a45341bf1a762c0220df264c88fa5f0045919f8c40912789cfd0227aa",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-250",
+    "locale": "ko",
+    "source": "lectures/lecture-250/index.html"
+  },
+  "lectures/lecture-251/index.html": {
+    "sha256": "29befaf23970c5ba322d97beafa07e32cfd4458483b905f4590265c51f2e2992",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-251",
+    "locale": "ko",
+    "source": "lectures/lecture-251/index.html"
+  },
+  "lectures/lecture-252/index.html": {
+    "sha256": "5b8185ef0a4a0a30c37e8fd7cd4538f2389cbc6b5bad5e2ca81d6fa4aae72908",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-252",
+    "locale": "ko",
+    "source": "lectures/lecture-252/index.html"
+  },
+  "lectures/lecture-253/index.html": {
+    "sha256": "e5876b58e4455a83de2f5e241a7d0cd2c4327db12dffb9506243573e61fadeed",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-253",
+    "locale": "ko",
+    "source": "lectures/lecture-253/index.html"
+  },
+  "lectures/lecture-254/index.html": {
+    "sha256": "e463229ae97419fee9fc6d75847ce59e04d84def9c0f89403d71e86becff9625",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-254",
+    "locale": "ko",
+    "source": "lectures/lecture-254/index.html"
+  },
+  "lectures/lecture-255/index.html": {
+    "sha256": "53b068fe01dc04498c9177bc6cfd4ec5127da71311b5c1e785a46eac6555ffff",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-255",
+    "locale": "ko",
+    "source": "lectures/lecture-255/index.html"
+  },
+  "lectures/lecture-256/index.html": {
+    "sha256": "eb537e8f1bba8e835a525e6c8fa794691b7815bc2aae9bcce766048b09b63e0f",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-256",
+    "locale": "ko",
+    "source": "lectures/lecture-256/index.html"
+  },
+  "lectures/lecture-257/index.html": {
+    "sha256": "4839dbbec991e741e5e2fa24793febeca5442b56111c0e83c18b917eb397d426",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-257",
+    "locale": "ko",
+    "source": "lectures/lecture-257/index.html"
   },
   "lectures/lecture-239/index.html": {
     "sha256": "56d29d4be4190e0a53a0ba2b031a7c73c9b58a0e6d860704d5a97260d1be0a08",
@@ -3056,8 +3210,8 @@
     "source": "lectures/course-16/index.html"
   },
   "en/index.html": {
-    "sha256": "2ce32ae1467ac951dc06ca8e411fa09ff57ab5b491843050434e0ecfe27399b0",
-    "lastmod": "2026-11-02",
+    "sha256": "9bec124794914bed853f65c7c8d457213f19f4825e2637bf2319ea9af4e21175",
+    "lastmod": "2026-12-13",
     "sections": [
       "about",
       "media"
@@ -3067,8 +3221,8 @@
     "source": "index.html"
   },
   "zh/index.html": {
-    "sha256": "e06de5d10493f756704d1f8f8a943eba8d22b22319beb5fac7c05d8e3f121723",
-    "lastmod": "2026-11-02",
+    "sha256": "93a806802278caf706ce01d970ed36ead0aa1a283c1de83e7e7e74f933288fc9",
+    "lastmod": "2026-12-13",
     "sections": [
       "about",
       "media"
@@ -3078,8 +3232,8 @@
     "source": "index.html"
   },
   "hi/index.html": {
-    "sha256": "c55b2799ff3a65d123b9f7d6d1483a22ca2ed995303652eee95bc71e45e144e9",
-    "lastmod": "2026-11-02",
+    "sha256": "87855c007e49b31565cd7e4c9c5cf6014a0e596f1a3f3b68e87c72786311c363",
+    "lastmod": "2026-12-13",
     "sections": [
       "about",
       "media"
@@ -3089,8 +3243,8 @@
     "source": "index.html"
   },
   "es/index.html": {
-    "sha256": "975417aed2b36ea12550152f54ff4260bf07c7865408ea31684018c2625cb616",
-    "lastmod": "2026-11-02",
+    "sha256": "55a37f8447cb5b25c5caf72a3cff2d1334376124358f75078054217f16602132",
+    "lastmod": "2026-12-13",
     "sections": [
       "about",
       "media"
@@ -3100,8 +3254,8 @@
     "source": "index.html"
   },
   "ar/index.html": {
-    "sha256": "e9ea12e2a60717c3bc6df8656127c2abdc0f7c01d680d879bb8e597b25ab33fa",
-    "lastmod": "2026-11-02",
+    "sha256": "80f61ac7c007ed375afe6f77ba481cdcfd4375c589d0b8e2fcec6c1cffb5e435",
+    "lastmod": "2026-12-13",
     "sections": [
       "about",
       "media"
@@ -3111,8 +3265,8 @@
     "source": "index.html"
   },
   "fr/index.html": {
-    "sha256": "d41843952a32350285fd08ceb136d1b563dae6f9155b6c1e5e5e772940f684cd",
-    "lastmod": "2026-11-02",
+    "sha256": "9edd5c7f11ebaf1a6ef9a34bec308c0d9870084a13736b759b5fbc9787313da0",
+    "lastmod": "2026-12-13",
     "sections": [
       "about",
       "media"
@@ -3122,8 +3276,8 @@
     "source": "index.html"
   },
   "bn/index.html": {
-    "sha256": "01cf2e23effcb3ca1e221a5421b2ca52e2fc6f8d796867247e097a4f76e0ad96",
-    "lastmod": "2026-11-02",
+    "sha256": "e1c576d38acbeddbe6cff30abfda79bc3d3eaa8ee8dbfee63331c3d8370e08c0",
+    "lastmod": "2026-12-13",
     "sections": [
       "about",
       "media"
@@ -3133,8 +3287,8 @@
     "source": "index.html"
   },
   "pt/index.html": {
-    "sha256": "c186a1c692f4e42e50a33dd2cd918607a78832c88102169460525a6b6dd248b7",
-    "lastmod": "2026-11-02",
+    "sha256": "3c441d2334e31313eded2d753604f3816749ff16799c683daa6490c075e2e796",
+    "lastmod": "2026-12-13",
     "sections": [
       "about",
       "media"
@@ -3304,82 +3458,82 @@
     "source": "books/index.html"
   },
   "en/lectures/index.html": {
-    "sha256": "1b1348d065c3c89f37cbe8333d2e63954718ba69af0834805f2a82ce660a08f9",
-    "lastmod": "2026-11-02",
+    "sha256": "5bae10765fd5d8f7ac404efd002809f434edd9370faac0ea9b9bd50f33e60b1e",
+    "lastmod": "2026-12-13",
     "sections": [
       "lectures"
     ],
-    "cards": 236,
+    "cards": 250,
     "locale": "en",
     "source": "lectures/index.html"
   },
   "zh/lectures/index.html": {
-    "sha256": "05748fb66960ef849bd7247a63e6af1fdaf4e4d6a467981edffb62a87b3a7285",
-    "lastmod": "2026-11-02",
+    "sha256": "aac1ca4c642bca694d8e3bd13923d5df6b2ccfca947412271e4bf1f1e7eb4a95",
+    "lastmod": "2026-12-13",
     "sections": [
       "lectures"
     ],
-    "cards": 236,
+    "cards": 250,
     "locale": "zh",
     "source": "lectures/index.html"
   },
   "hi/lectures/index.html": {
-    "sha256": "733a68835424129b9b5637745b91bcc9f7e460541b80a00cb71deca731b216c8",
-    "lastmod": "2026-11-02",
+    "sha256": "748571fb71ad5861775fa25212a1f41c0bac04b0eec6663f7e1e667d137f8abd",
+    "lastmod": "2026-12-13",
     "sections": [
       "lectures"
     ],
-    "cards": 236,
+    "cards": 250,
     "locale": "hi",
     "source": "lectures/index.html"
   },
   "es/lectures/index.html": {
-    "sha256": "c3aaff29ee781ed9eb8e3de5160cb0c44bdfbb8d6ff43d7a019bad46dd87dcb6",
-    "lastmod": "2026-11-02",
+    "sha256": "62786c685474deedbd759d6476054dccb66d428869407631a7fdfa2931dff509",
+    "lastmod": "2026-12-13",
     "sections": [
       "lectures"
     ],
-    "cards": 236,
+    "cards": 250,
     "locale": "es",
     "source": "lectures/index.html"
   },
   "ar/lectures/index.html": {
-    "sha256": "272705f054689d41b98e6386a7fed292f75cae709a5e9f2676d15f7da2df9c21",
-    "lastmod": "2026-11-02",
+    "sha256": "7721511930a2a093f9ab9b5c8c2823c278943f6ec88222ec720f21b4ee57cabb",
+    "lastmod": "2026-12-13",
     "sections": [
       "lectures"
     ],
-    "cards": 236,
+    "cards": 250,
     "locale": "ar",
     "source": "lectures/index.html"
   },
   "fr/lectures/index.html": {
-    "sha256": "a1bbd6eeedf52aaaf0064ce427940a029199b646ee2a793c24f08107008003d4",
-    "lastmod": "2026-11-02",
+    "sha256": "7ebc0f1a037b265bf89d894625267d2ad6a1f2ffe959eca550ccaa5b756a83c7",
+    "lastmod": "2026-12-13",
     "sections": [
       "lectures"
     ],
-    "cards": 236,
+    "cards": 250,
     "locale": "fr",
     "source": "lectures/index.html"
   },
   "bn/lectures/index.html": {
-    "sha256": "8fec2fc90e8d5c3607f5e5bb548c8629fdf488bd687aa162b81fcf77afae79e5",
-    "lastmod": "2026-11-02",
+    "sha256": "d3a21fd18815f2f64a824757c17b2d019d89fbeb4495375543ac3a2398b58fcf",
+    "lastmod": "2026-12-13",
     "sections": [
       "lectures"
     ],
-    "cards": 236,
+    "cards": 250,
     "locale": "bn",
     "source": "lectures/index.html"
   },
   "pt/lectures/index.html": {
-    "sha256": "da260cc2c324ae668fb613d85a638bd1113a668fa818dbf2560b33f0bd5339b7",
-    "lastmod": "2026-11-02",
+    "sha256": "e7dd65fe55d565bab82cc2b24b6a96c6b00c57ded578b68475f496992b9dbf61",
+    "lastmod": "2026-12-13",
     "sections": [
       "lectures"
     ],
-    "cards": 236,
+    "cards": 250,
     "locale": "pt",
     "source": "lectures/index.html"
   },
@@ -6734,6 +6888,1238 @@
     "paper_id": "paper-2026-p13",
     "locale": "pt",
     "source": "papers/rag-as-a-service-2026/index.html"
+  },
+  "en/lectures/lecture-244/index.html": {
+    "sha256": "4bc822268ccc758b68cb893e7a098a5ba94b5da6e2c504db090b5e23c49f0672",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-244",
+    "locale": "en",
+    "source": "lectures/lecture-244/index.html"
+  },
+  "zh/lectures/lecture-244/index.html": {
+    "sha256": "934ba93407b4b19106f5fd06161d6db3bafb8419039f8fd1e8b5d093b5a8cd4c",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-244",
+    "locale": "zh",
+    "source": "lectures/lecture-244/index.html"
+  },
+  "hi/lectures/lecture-244/index.html": {
+    "sha256": "6c79d7298590c24e838c08231e5728a2c1f0020de5cd724605601b77af790c85",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-244",
+    "locale": "hi",
+    "source": "lectures/lecture-244/index.html"
+  },
+  "es/lectures/lecture-244/index.html": {
+    "sha256": "1dae9c669232d8229524c84c6a534f4308b00f8cc5fa0de247518a1492ca0476",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-244",
+    "locale": "es",
+    "source": "lectures/lecture-244/index.html"
+  },
+  "ar/lectures/lecture-244/index.html": {
+    "sha256": "7f7436b6667d6c77d8d6c3ca3b561333732fe26701614b6858727b0f41ac7b0b",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-244",
+    "locale": "ar",
+    "source": "lectures/lecture-244/index.html"
+  },
+  "fr/lectures/lecture-244/index.html": {
+    "sha256": "46c856b50e0cfeb45ffad8850d8be835d74d7e6998208a0b69f3106bb67c0318",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-244",
+    "locale": "fr",
+    "source": "lectures/lecture-244/index.html"
+  },
+  "bn/lectures/lecture-244/index.html": {
+    "sha256": "575b6b1d8c2530bf825cfad23f3ea54880605411c7d53c82a048d037bbc458e2",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-244",
+    "locale": "bn",
+    "source": "lectures/lecture-244/index.html"
+  },
+  "pt/lectures/lecture-244/index.html": {
+    "sha256": "e897069b1224e7a3a99ab955db88493c296341026aa3b61535eeda1e9edc5f9d",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-244",
+    "locale": "pt",
+    "source": "lectures/lecture-244/index.html"
+  },
+  "en/lectures/lecture-245/index.html": {
+    "sha256": "f22d125bb0901e7e34863a8ef306ec912f1f69faabe22264361b6333427331e6",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-245",
+    "locale": "en",
+    "source": "lectures/lecture-245/index.html"
+  },
+  "zh/lectures/lecture-245/index.html": {
+    "sha256": "a21ab17d3924b1f04d525a4ddfff6b1c8cea207bbc8c222fe476f7882698cbb2",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-245",
+    "locale": "zh",
+    "source": "lectures/lecture-245/index.html"
+  },
+  "hi/lectures/lecture-245/index.html": {
+    "sha256": "1f596689c1328bddeb224b61a2661eaec1d24d6fcb6094fa08a279c090b9fe27",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-245",
+    "locale": "hi",
+    "source": "lectures/lecture-245/index.html"
+  },
+  "es/lectures/lecture-245/index.html": {
+    "sha256": "9d09dd021ec779a144764f164d8edef7e3753778fb2eddb5dc0c3d91aa2369dd",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-245",
+    "locale": "es",
+    "source": "lectures/lecture-245/index.html"
+  },
+  "ar/lectures/lecture-245/index.html": {
+    "sha256": "cf741e49350b994cde902b02a0282600551d18c0256028e59a492d3614a6faca",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-245",
+    "locale": "ar",
+    "source": "lectures/lecture-245/index.html"
+  },
+  "fr/lectures/lecture-245/index.html": {
+    "sha256": "b6fd59ab42af432537c60aee5e0e581770ca8f15f45deb0bcbc587632b8c901d",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-245",
+    "locale": "fr",
+    "source": "lectures/lecture-245/index.html"
+  },
+  "bn/lectures/lecture-245/index.html": {
+    "sha256": "0f922a71a98e0bf2b622fcf10104df938ae1bea14c51de90f8cd4e5e7cc82c46",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-245",
+    "locale": "bn",
+    "source": "lectures/lecture-245/index.html"
+  },
+  "pt/lectures/lecture-245/index.html": {
+    "sha256": "8dca5ae4d48f8458952dc1429de5c0ada12fa6b93e5dd9c0aa81e6721681bb7c",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-245",
+    "locale": "pt",
+    "source": "lectures/lecture-245/index.html"
+  },
+  "en/lectures/lecture-246/index.html": {
+    "sha256": "b475e05a8bbe266b6d3ed7ea061e561840e94d93dd817893c7bc4c6d0eaa9d18",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-246",
+    "locale": "en",
+    "source": "lectures/lecture-246/index.html"
+  },
+  "zh/lectures/lecture-246/index.html": {
+    "sha256": "f533638eaebde3245ea8d02a7ea2fc7138051af0c33ae45e4d1b0fe27b7fb4e6",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-246",
+    "locale": "zh",
+    "source": "lectures/lecture-246/index.html"
+  },
+  "hi/lectures/lecture-246/index.html": {
+    "sha256": "6660f9b26e8621c816ee498a8b88543547df903ed889bb2037f20520ee26f6c4",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-246",
+    "locale": "hi",
+    "source": "lectures/lecture-246/index.html"
+  },
+  "es/lectures/lecture-246/index.html": {
+    "sha256": "4662ea7469cdac477f8bdb8feefe983892a358b13255902108dd875cbd51034e",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-246",
+    "locale": "es",
+    "source": "lectures/lecture-246/index.html"
+  },
+  "ar/lectures/lecture-246/index.html": {
+    "sha256": "d2d325bb63b97996a238db1c3720074a224694ef51ca2317fbbbb39aeb8a78fc",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-246",
+    "locale": "ar",
+    "source": "lectures/lecture-246/index.html"
+  },
+  "fr/lectures/lecture-246/index.html": {
+    "sha256": "d743e04f8602646abba38b0418c2b99b5634413246c8a888bb09e9369ad20aee",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-246",
+    "locale": "fr",
+    "source": "lectures/lecture-246/index.html"
+  },
+  "bn/lectures/lecture-246/index.html": {
+    "sha256": "cb8bce2368f9b681e67d06ee4f97b6c38aac734c624bcc6b0f541f723ea1371c",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-246",
+    "locale": "bn",
+    "source": "lectures/lecture-246/index.html"
+  },
+  "pt/lectures/lecture-246/index.html": {
+    "sha256": "0cc884e10233441d1a96f8eb1a86e72fb931c276599dbe817ce717453d8b810a",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-246",
+    "locale": "pt",
+    "source": "lectures/lecture-246/index.html"
+  },
+  "en/lectures/lecture-247/index.html": {
+    "sha256": "9868709529b0a31c6d02841c32e726e6807ff398b2fbc7f22f9e1aaf6105ad5e",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-247",
+    "locale": "en",
+    "source": "lectures/lecture-247/index.html"
+  },
+  "zh/lectures/lecture-247/index.html": {
+    "sha256": "d9b60cbe67bf3baf9e19f58fd37f25a15b8d13d390a793383930f63a3f6fd5e2",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-247",
+    "locale": "zh",
+    "source": "lectures/lecture-247/index.html"
+  },
+  "hi/lectures/lecture-247/index.html": {
+    "sha256": "29e0d88ecb8fb79808b2b434dec2fb10f924a7f78e005bf498e408cfc4058ebf",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-247",
+    "locale": "hi",
+    "source": "lectures/lecture-247/index.html"
+  },
+  "es/lectures/lecture-247/index.html": {
+    "sha256": "215e8c8fcf1ce224272577894eee31ad559532bc4801037f70aa4cecfb1d57c5",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-247",
+    "locale": "es",
+    "source": "lectures/lecture-247/index.html"
+  },
+  "ar/lectures/lecture-247/index.html": {
+    "sha256": "89901338c2ff3a9bcf1e5fc6d9d6c8994bacf091d1cd6e8a143d1a7290a49dba",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-247",
+    "locale": "ar",
+    "source": "lectures/lecture-247/index.html"
+  },
+  "fr/lectures/lecture-247/index.html": {
+    "sha256": "7bda18e1e1c0772f07bc5a6f0d6d095a6222c6b58bfe14b673c3d214df38fbea",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-247",
+    "locale": "fr",
+    "source": "lectures/lecture-247/index.html"
+  },
+  "bn/lectures/lecture-247/index.html": {
+    "sha256": "0eb41f5abd9e7d4690c09d2a702d8997a154198e558e312e06f134d5402c2863",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-247",
+    "locale": "bn",
+    "source": "lectures/lecture-247/index.html"
+  },
+  "pt/lectures/lecture-247/index.html": {
+    "sha256": "80f647110df395bd99aa1d8dba956aad33767fc3b5cf1f8ab5e32c650be6176c",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-247",
+    "locale": "pt",
+    "source": "lectures/lecture-247/index.html"
+  },
+  "en/lectures/lecture-248/index.html": {
+    "sha256": "c218baec12bdfabb55ddd4fb8e4bab481cda8e1bec185cda4ff0839fe5397efc",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-248",
+    "locale": "en",
+    "source": "lectures/lecture-248/index.html"
+  },
+  "zh/lectures/lecture-248/index.html": {
+    "sha256": "60b284a935ec0191473770bba318a2a4ab7e8bb9d147e3ba59de687028298d3e",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-248",
+    "locale": "zh",
+    "source": "lectures/lecture-248/index.html"
+  },
+  "hi/lectures/lecture-248/index.html": {
+    "sha256": "904c6ce7efdc0ab3b315be9a0ccc15597926135d63dc347ba721dc281d7e4b6a",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-248",
+    "locale": "hi",
+    "source": "lectures/lecture-248/index.html"
+  },
+  "es/lectures/lecture-248/index.html": {
+    "sha256": "7038fad5d0627f23eeb5a2ac5bdcc8e71fe7c1dbb5ee34f89300f65fbe17df97",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-248",
+    "locale": "es",
+    "source": "lectures/lecture-248/index.html"
+  },
+  "ar/lectures/lecture-248/index.html": {
+    "sha256": "577a8ded57ded3c2d2a01c587bcd5a7ec6e3d5973b13474358a47ac78f6504b7",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-248",
+    "locale": "ar",
+    "source": "lectures/lecture-248/index.html"
+  },
+  "fr/lectures/lecture-248/index.html": {
+    "sha256": "0214a248c116f6a5c619e5ddf55cd4d61ce097c5f60416c6c72a2e237007a8ca",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-248",
+    "locale": "fr",
+    "source": "lectures/lecture-248/index.html"
+  },
+  "bn/lectures/lecture-248/index.html": {
+    "sha256": "d6c455b881c9c9a29d9f1875503597aa2bdc4b363a27c9f06b4240500545f1ab",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-248",
+    "locale": "bn",
+    "source": "lectures/lecture-248/index.html"
+  },
+  "pt/lectures/lecture-248/index.html": {
+    "sha256": "f50a44d49fa14a8bbf5f433e64dfc174aac8e9df9a4d2447a2295d8935772459",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-248",
+    "locale": "pt",
+    "source": "lectures/lecture-248/index.html"
+  },
+  "en/lectures/lecture-249/index.html": {
+    "sha256": "809968ee1523d10e27e73dc97ddcbe7b3bdacc6baf32eb6594185f3de3e77595",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-249",
+    "locale": "en",
+    "source": "lectures/lecture-249/index.html"
+  },
+  "zh/lectures/lecture-249/index.html": {
+    "sha256": "f8de91f09cd9510eb78f5bad7055a6cb1792111c168813be04b13616f3a1c8e6",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-249",
+    "locale": "zh",
+    "source": "lectures/lecture-249/index.html"
+  },
+  "hi/lectures/lecture-249/index.html": {
+    "sha256": "6240008c6a71d5574c517b71bfc12979caef55046be0dad9f96b726c078a4cc2",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-249",
+    "locale": "hi",
+    "source": "lectures/lecture-249/index.html"
+  },
+  "es/lectures/lecture-249/index.html": {
+    "sha256": "a15d795a47ece7aefde265d4fc8e44c666b5639e96f92d94c1714ef6a7a44133",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-249",
+    "locale": "es",
+    "source": "lectures/lecture-249/index.html"
+  },
+  "ar/lectures/lecture-249/index.html": {
+    "sha256": "1e01cb24506c70d91cf69f7d1d0594d1a69c6af6bd6eaad256eb929bb12c7a98",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-249",
+    "locale": "ar",
+    "source": "lectures/lecture-249/index.html"
+  },
+  "fr/lectures/lecture-249/index.html": {
+    "sha256": "0a0d8e2efa814100dd2ec3124d731a87f075c8cc93f6c3540ef0577e9bf75b13",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-249",
+    "locale": "fr",
+    "source": "lectures/lecture-249/index.html"
+  },
+  "bn/lectures/lecture-249/index.html": {
+    "sha256": "2f4caaef5dece198df80d88acc2f6b7f7208d244aa5f18190ca6b6c85cf40bd6",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-249",
+    "locale": "bn",
+    "source": "lectures/lecture-249/index.html"
+  },
+  "pt/lectures/lecture-249/index.html": {
+    "sha256": "810359ae0be9113a16c363fbbe26c4ced7ce197b23f329f8a34399dc2d041086",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-249",
+    "locale": "pt",
+    "source": "lectures/lecture-249/index.html"
+  },
+  "en/lectures/lecture-250/index.html": {
+    "sha256": "52dbc5332c01ac58aa03d23082957f08a3cbf74d676237efa1316fcb02b616f8",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-250",
+    "locale": "en",
+    "source": "lectures/lecture-250/index.html"
+  },
+  "zh/lectures/lecture-250/index.html": {
+    "sha256": "629ca07c1f2de922a2fbdb33248fa92742c7fd9e1b68fca6713246bcf0ebbe1b",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-250",
+    "locale": "zh",
+    "source": "lectures/lecture-250/index.html"
+  },
+  "hi/lectures/lecture-250/index.html": {
+    "sha256": "a67d7025f7f60be10d476ab5031559b14ee11e740579b88688a15959ed827125",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-250",
+    "locale": "hi",
+    "source": "lectures/lecture-250/index.html"
+  },
+  "es/lectures/lecture-250/index.html": {
+    "sha256": "09bb993ac9507c3744aef3a94cab2b9145a1ef2b0f2c40ad4c7895680ddca3d4",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-250",
+    "locale": "es",
+    "source": "lectures/lecture-250/index.html"
+  },
+  "ar/lectures/lecture-250/index.html": {
+    "sha256": "5e00adcd19891166071effb4baed039eb281701ec5f6e0384126aee318fac8b7",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-250",
+    "locale": "ar",
+    "source": "lectures/lecture-250/index.html"
+  },
+  "fr/lectures/lecture-250/index.html": {
+    "sha256": "56d8d88910d71b8b4710992dbbaa69f462ee48e7543ec58e0fe4906bb3e37f68",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-250",
+    "locale": "fr",
+    "source": "lectures/lecture-250/index.html"
+  },
+  "bn/lectures/lecture-250/index.html": {
+    "sha256": "1729bd4e36034e424a4c6250efc477afe0655ef4b416d101e8970d6cc38aa7b1",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-250",
+    "locale": "bn",
+    "source": "lectures/lecture-250/index.html"
+  },
+  "pt/lectures/lecture-250/index.html": {
+    "sha256": "2433c585e9b68ed077061ec0e9742846fd31408df54b0cb93199481e02ac7190",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-250",
+    "locale": "pt",
+    "source": "lectures/lecture-250/index.html"
+  },
+  "en/lectures/lecture-251/index.html": {
+    "sha256": "aa18e7ab4be7f7861d92a126b0b8e9544c72fa7a2d1a8d1a8a43b5b7b31d0607",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-251",
+    "locale": "en",
+    "source": "lectures/lecture-251/index.html"
+  },
+  "zh/lectures/lecture-251/index.html": {
+    "sha256": "127e9bd163ffa1efc21023129450beee363efee7613ddbe2e52ff3bc637d93e3",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-251",
+    "locale": "zh",
+    "source": "lectures/lecture-251/index.html"
+  },
+  "hi/lectures/lecture-251/index.html": {
+    "sha256": "fbe1fd577de7eaeb9859eef1f55b5c7049880f954dbb258b5788f068ca3b1996",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-251",
+    "locale": "hi",
+    "source": "lectures/lecture-251/index.html"
+  },
+  "es/lectures/lecture-251/index.html": {
+    "sha256": "60714a9b8c489176d4a9a1206a191c428e580bba7cf7030d60a26d221d5f6b53",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-251",
+    "locale": "es",
+    "source": "lectures/lecture-251/index.html"
+  },
+  "ar/lectures/lecture-251/index.html": {
+    "sha256": "088b5883f7875845cfd14b0985911ecec24eb9241c0d59156ba037e8f68defdb",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-251",
+    "locale": "ar",
+    "source": "lectures/lecture-251/index.html"
+  },
+  "fr/lectures/lecture-251/index.html": {
+    "sha256": "cc0254d3c58e644a896ac978d0f97abd7e6b87379a65c16f1a7e891cbdb3129f",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-251",
+    "locale": "fr",
+    "source": "lectures/lecture-251/index.html"
+  },
+  "bn/lectures/lecture-251/index.html": {
+    "sha256": "bd2856ba9000e8129dca32ec073d8402a50864d80629bd543ec8acdcf812b976",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-251",
+    "locale": "bn",
+    "source": "lectures/lecture-251/index.html"
+  },
+  "pt/lectures/lecture-251/index.html": {
+    "sha256": "dfc6df4658096451dffd24520d363e247ff6ef0be95f6c3b8a303a0eeb087aa0",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-251",
+    "locale": "pt",
+    "source": "lectures/lecture-251/index.html"
+  },
+  "en/lectures/lecture-252/index.html": {
+    "sha256": "895e2b77c02afc7d0cdff2f17d94d9d7955c1c049a14d20346e1142544fec1c8",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-252",
+    "locale": "en",
+    "source": "lectures/lecture-252/index.html"
+  },
+  "zh/lectures/lecture-252/index.html": {
+    "sha256": "0d4e9b598c75113427f7fc94b418c86e6d57862b6cd765f7b37987e923c35e3b",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-252",
+    "locale": "zh",
+    "source": "lectures/lecture-252/index.html"
+  },
+  "hi/lectures/lecture-252/index.html": {
+    "sha256": "b51610305ffd423e827061f85b2727a8c8638dba3bb075bb75602cb05ed8c383",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-252",
+    "locale": "hi",
+    "source": "lectures/lecture-252/index.html"
+  },
+  "es/lectures/lecture-252/index.html": {
+    "sha256": "7eb3e34ee259e69cf059673253d4cedba11f3490abbe304fd2fae7d01a020825",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-252",
+    "locale": "es",
+    "source": "lectures/lecture-252/index.html"
+  },
+  "ar/lectures/lecture-252/index.html": {
+    "sha256": "d402af59cab5aa03be9e50d3bf7172362fc10f9c4ac5499bbcf9c0dd6f4481c6",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-252",
+    "locale": "ar",
+    "source": "lectures/lecture-252/index.html"
+  },
+  "fr/lectures/lecture-252/index.html": {
+    "sha256": "2bca172cf2d9333ff85336ec0fdf5f328bcc6dd61a4e08296823608458b7e353",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-252",
+    "locale": "fr",
+    "source": "lectures/lecture-252/index.html"
+  },
+  "bn/lectures/lecture-252/index.html": {
+    "sha256": "72aa92def6d0e4b443197038c1e4097edadf329ba3ce2f87f3b13c364cce49b6",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-252",
+    "locale": "bn",
+    "source": "lectures/lecture-252/index.html"
+  },
+  "pt/lectures/lecture-252/index.html": {
+    "sha256": "2e1cc9abc45538180890987403a29b915276f9dc8d9986be765e169fe8e72861",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-252",
+    "locale": "pt",
+    "source": "lectures/lecture-252/index.html"
+  },
+  "en/lectures/lecture-253/index.html": {
+    "sha256": "2e45252a5b5b0f4aef2a555a635c978003625fd91ab6292cabd4cbc00ff90941",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-253",
+    "locale": "en",
+    "source": "lectures/lecture-253/index.html"
+  },
+  "zh/lectures/lecture-253/index.html": {
+    "sha256": "769b908b40d2e96038982b7e2d349240bda5d4b20598e4f729cf13652d21ab6a",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-253",
+    "locale": "zh",
+    "source": "lectures/lecture-253/index.html"
+  },
+  "hi/lectures/lecture-253/index.html": {
+    "sha256": "243ca95e491a2d4683b01d42503f5d46220defe40e6d55ac0946b6dfafddab80",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-253",
+    "locale": "hi",
+    "source": "lectures/lecture-253/index.html"
+  },
+  "es/lectures/lecture-253/index.html": {
+    "sha256": "3f3e2ac6528e8fc73e3ef0df743d39255902befc915b73becb5bb1b63f3c4749",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-253",
+    "locale": "es",
+    "source": "lectures/lecture-253/index.html"
+  },
+  "ar/lectures/lecture-253/index.html": {
+    "sha256": "1788734db03ececcf7bfbd70014a022ce5895c1e5f64c7b943be46d6afa00d85",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-253",
+    "locale": "ar",
+    "source": "lectures/lecture-253/index.html"
+  },
+  "fr/lectures/lecture-253/index.html": {
+    "sha256": "c0abcf4e78d96747a80414d4485b0c6798def8230936feef474751963f33c716",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-253",
+    "locale": "fr",
+    "source": "lectures/lecture-253/index.html"
+  },
+  "bn/lectures/lecture-253/index.html": {
+    "sha256": "399ddf7f9c9657a0eb9d26e56ceef0fcb31f47273a6b257f318392df09563d94",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-253",
+    "locale": "bn",
+    "source": "lectures/lecture-253/index.html"
+  },
+  "pt/lectures/lecture-253/index.html": {
+    "sha256": "efc6ec1374f7bae2df156b37571c9735c823662f0040c5bf5113b0257fbc7019",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-253",
+    "locale": "pt",
+    "source": "lectures/lecture-253/index.html"
+  },
+  "en/lectures/lecture-254/index.html": {
+    "sha256": "78f4a1320f5092683ef2a3fa6669574b252f87396b88d5726dc8f11f976129e9",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-254",
+    "locale": "en",
+    "source": "lectures/lecture-254/index.html"
+  },
+  "zh/lectures/lecture-254/index.html": {
+    "sha256": "6b22c283292c92595907ae6937619b8afe62699b916f81d5247cdf4178aca8a5",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-254",
+    "locale": "zh",
+    "source": "lectures/lecture-254/index.html"
+  },
+  "hi/lectures/lecture-254/index.html": {
+    "sha256": "b2902da8ebfbfb4e4f23b8bcc0b1fb8419e3e96b8716279e0861a941b1147e11",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-254",
+    "locale": "hi",
+    "source": "lectures/lecture-254/index.html"
+  },
+  "es/lectures/lecture-254/index.html": {
+    "sha256": "304f4f298adaab7d5a72cac77821404aad771fb85b658bf14c944a2f6d00663a",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-254",
+    "locale": "es",
+    "source": "lectures/lecture-254/index.html"
+  },
+  "ar/lectures/lecture-254/index.html": {
+    "sha256": "98850a5ae47988a0cf49f0b5170237ef49d687999f741f79ba5cc933b466f1db",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-254",
+    "locale": "ar",
+    "source": "lectures/lecture-254/index.html"
+  },
+  "fr/lectures/lecture-254/index.html": {
+    "sha256": "8d9c74855801b777c4d65d0770e9e53295dde75798dd510f130e50a427dfa7e0",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-254",
+    "locale": "fr",
+    "source": "lectures/lecture-254/index.html"
+  },
+  "bn/lectures/lecture-254/index.html": {
+    "sha256": "ade2672a926aec8efa91ef26970f3af25db67e5bc935f8d1cfbdcdb6d62e1141",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-254",
+    "locale": "bn",
+    "source": "lectures/lecture-254/index.html"
+  },
+  "pt/lectures/lecture-254/index.html": {
+    "sha256": "0ae82e42012be922511dde7ac1e3d1139387bc0df836820da3dc8907d48ef85b",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-254",
+    "locale": "pt",
+    "source": "lectures/lecture-254/index.html"
+  },
+  "en/lectures/lecture-255/index.html": {
+    "sha256": "0e283968fee6064483ebb5aafa835cd85831eaba5183bc2272f89441f2e50ecb",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-255",
+    "locale": "en",
+    "source": "lectures/lecture-255/index.html"
+  },
+  "zh/lectures/lecture-255/index.html": {
+    "sha256": "a3af196dcbc9d06dd18e4db0c003e08275963e7ee5427e582e4097555499fc01",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-255",
+    "locale": "zh",
+    "source": "lectures/lecture-255/index.html"
+  },
+  "hi/lectures/lecture-255/index.html": {
+    "sha256": "d851904bca8c1e5dd17daabfddbcea62aa0530b714eb389a08245e3a5da9f87e",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-255",
+    "locale": "hi",
+    "source": "lectures/lecture-255/index.html"
+  },
+  "es/lectures/lecture-255/index.html": {
+    "sha256": "dcb4d12184d32b7f52d1d6ebf5e52d0c619f54c26c2c9a809c6ff67d58ee5303",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-255",
+    "locale": "es",
+    "source": "lectures/lecture-255/index.html"
+  },
+  "ar/lectures/lecture-255/index.html": {
+    "sha256": "c38e6669be3aec44cc808f1b95e3894a92da906f58d5af6306f9803e005c42a5",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-255",
+    "locale": "ar",
+    "source": "lectures/lecture-255/index.html"
+  },
+  "fr/lectures/lecture-255/index.html": {
+    "sha256": "e58657a42c0df26ae5bca3404f4f9454088c0b318403f3e3bf6bc0754250fce7",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-255",
+    "locale": "fr",
+    "source": "lectures/lecture-255/index.html"
+  },
+  "bn/lectures/lecture-255/index.html": {
+    "sha256": "750076260375055c69dfcd577d6b14aeec3c950ef46dd754c4ed28642ca09e0a",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-255",
+    "locale": "bn",
+    "source": "lectures/lecture-255/index.html"
+  },
+  "pt/lectures/lecture-255/index.html": {
+    "sha256": "5b123cd6319e9fdbece055ad6fe183f803b26d8c6c28e110e3cd3086bbfe9ec2",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-255",
+    "locale": "pt",
+    "source": "lectures/lecture-255/index.html"
+  },
+  "en/lectures/lecture-256/index.html": {
+    "sha256": "005d3a433dbda64b52ff1e27f0e07327ad646842cae17e606714782feb7e620c",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-256",
+    "locale": "en",
+    "source": "lectures/lecture-256/index.html"
+  },
+  "zh/lectures/lecture-256/index.html": {
+    "sha256": "551333f99f7c30433a8fda65cc21409483f6f09ed1a9b11f687b338802c1d02d",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-256",
+    "locale": "zh",
+    "source": "lectures/lecture-256/index.html"
+  },
+  "hi/lectures/lecture-256/index.html": {
+    "sha256": "15e7e55f59ea3f9a2fc2d10a68eec9ddd1d868c56dcb8eb413ff46c8206a0982",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-256",
+    "locale": "hi",
+    "source": "lectures/lecture-256/index.html"
+  },
+  "es/lectures/lecture-256/index.html": {
+    "sha256": "1376f050ce4f7f956f4ee94ddea959ea31b9c55f41aba804f9526e2b61b15d40",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-256",
+    "locale": "es",
+    "source": "lectures/lecture-256/index.html"
+  },
+  "ar/lectures/lecture-256/index.html": {
+    "sha256": "a122d05d80d8052d2c8033d6a30a66388cce59734992286df96fa7f04dbe062c",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-256",
+    "locale": "ar",
+    "source": "lectures/lecture-256/index.html"
+  },
+  "fr/lectures/lecture-256/index.html": {
+    "sha256": "2b8229b281de3c636953812b7509ba51c3b061e043d12a0cef7987f6d7b81e95",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-256",
+    "locale": "fr",
+    "source": "lectures/lecture-256/index.html"
+  },
+  "bn/lectures/lecture-256/index.html": {
+    "sha256": "aff8a09e345b5de0efaedabdf996fae4b5b780402239f82bd0d3825121c86bc3",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-256",
+    "locale": "bn",
+    "source": "lectures/lecture-256/index.html"
+  },
+  "pt/lectures/lecture-256/index.html": {
+    "sha256": "d7607f78c2c1f65115fa084577815b1bff298f89ede674ab0e3d6a533c5fe226",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-256",
+    "locale": "pt",
+    "source": "lectures/lecture-256/index.html"
+  },
+  "en/lectures/lecture-257/index.html": {
+    "sha256": "5467be48a86f7933affe8d3b9b23f3b124fca56f5bf2ed96389357a1bc94347c",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-257",
+    "locale": "en",
+    "source": "lectures/lecture-257/index.html"
+  },
+  "zh/lectures/lecture-257/index.html": {
+    "sha256": "b987dc986819cc67616d439196a28e89c0646ecbf0514d361bb533ca99adb1a5",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-257",
+    "locale": "zh",
+    "source": "lectures/lecture-257/index.html"
+  },
+  "hi/lectures/lecture-257/index.html": {
+    "sha256": "7ed56d8fe65c75fa4d3b727eb8df7b74397dcbf410c187bff99a2533b78158aa",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-257",
+    "locale": "hi",
+    "source": "lectures/lecture-257/index.html"
+  },
+  "es/lectures/lecture-257/index.html": {
+    "sha256": "38e92c30eb2f8ac7ace6dbe679085069f43ba205de0802e3633afa0159cbb1e8",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-257",
+    "locale": "es",
+    "source": "lectures/lecture-257/index.html"
+  },
+  "ar/lectures/lecture-257/index.html": {
+    "sha256": "1faeec3f5f3b56c935558b6eb569001077356db74f64c1bfc39440190bdd0e19",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-257",
+    "locale": "ar",
+    "source": "lectures/lecture-257/index.html"
+  },
+  "fr/lectures/lecture-257/index.html": {
+    "sha256": "8eaf9432c1c544e7d28b4460482cc79f9e10aba564950b8a80ccc8b6d8ebc522",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-257",
+    "locale": "fr",
+    "source": "lectures/lecture-257/index.html"
+  },
+  "bn/lectures/lecture-257/index.html": {
+    "sha256": "f744c555d5c06e0ce40bcc2e119e918cc53f0003bb574f053bd97b1e73f11611",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-257",
+    "locale": "bn",
+    "source": "lectures/lecture-257/index.html"
+  },
+  "pt/lectures/lecture-257/index.html": {
+    "sha256": "7c739e86c3fede3959b0888a19bcefe8163f5b12fb8380dab9e60c7d62c43e83",
+    "lastmod": "2026-12-13",
+    "sections": [
+      "lectures"
+    ],
+    "cards": 0,
+    "lecture_id": "lecture-257",
+    "locale": "pt",
+    "source": "lectures/lecture-257/index.html"
   },
   "en/lectures/lecture-239/index.html": {
     "sha256": "8ac5a43c633bb6f54b7aa2ece3a49c44001fd953ce0dc0917882cc81799c619a",

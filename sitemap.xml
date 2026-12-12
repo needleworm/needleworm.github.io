@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bhban.kr/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/" />
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/lectures/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/" />
@@ -601,6 +601,202 @@
     <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/papers/rag-as-a-service-2026/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/papers/rag-as-a-service-2026/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/papers/rag-as-a-service-2026/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-244/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-244/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-245/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-245/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-246/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-246/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-247/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-247/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-248/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-248/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-249/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-249/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-250/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-250/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-251/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-251/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-252/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-252/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-253/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-253/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-254/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-254/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-255/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-255/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-256/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-256/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/lectures/lecture-257/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-257/" />
   </url>
   <url>
     <loc>https://bhban.kr/lectures/lecture-239/</loc>
@@ -3908,7 +4104,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/en/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/" />
@@ -3922,7 +4118,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/zh/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/" />
@@ -3936,7 +4132,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/hi/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/" />
@@ -3950,7 +4146,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/es/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/" />
@@ -3964,7 +4160,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/ar/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/" />
@@ -3978,7 +4174,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/fr/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/" />
@@ -3992,7 +4188,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/bn/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/" />
@@ -4006,7 +4202,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/pt/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/" />
@@ -4244,7 +4440,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/en/lectures/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/" />
@@ -4258,7 +4454,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/zh/lectures/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/" />
@@ -4272,7 +4468,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/hi/lectures/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/" />
@@ -4286,7 +4482,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/es/lectures/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/" />
@@ -4300,7 +4496,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/ar/lectures/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/" />
@@ -4314,7 +4510,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/fr/lectures/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/" />
@@ -4328,7 +4524,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/bn/lectures/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/" />
@@ -4342,7 +4538,7 @@
   </url>
   <url>
     <loc>https://bhban.kr/pt/lectures/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/" />
@@ -8721,6 +8917,1574 @@
     <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/papers/rag-as-a-service-2026/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/papers/rag-as-a-service-2026/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/papers/rag-as-a-service-2026/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-244/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-244/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-244/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-244/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-244/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-244/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-244/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-244/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-244/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-244/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-244/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-244/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-244/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-244/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-244/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-244/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-244/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-245/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-245/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-245/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-245/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-245/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-245/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-245/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-245/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-245/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-245/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-245/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-245/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-245/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-245/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-245/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-245/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-245/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-246/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-246/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-246/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-246/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-246/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-246/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-246/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-246/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-246/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-246/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-246/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-246/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-246/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-246/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-246/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-246/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-246/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-247/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-247/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-247/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-247/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-247/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-247/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-247/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-247/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-247/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-247/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-247/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-247/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-247/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-247/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-247/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-247/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-247/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-248/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-248/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-248/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-248/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-248/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-248/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-248/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-248/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-248/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-248/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-248/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-248/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-248/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-248/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-248/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-248/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-248/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-249/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-249/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-249/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-249/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-249/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-249/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-249/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-249/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-249/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-249/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-249/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-249/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-249/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-249/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-249/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-249/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-249/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-250/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-250/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-250/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-250/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-250/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-250/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-250/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-250/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-250/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-250/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-250/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-250/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-250/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-250/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-250/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-250/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-250/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-251/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-251/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-251/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-251/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-251/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-251/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-251/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-251/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-251/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-251/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-251/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-251/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-251/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-251/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-251/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-251/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-251/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-252/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-252/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-252/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-252/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-252/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-252/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-252/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-252/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-252/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-252/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-252/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-252/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-252/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-252/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-252/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-252/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-252/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-253/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-253/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-253/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-253/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-253/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-253/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-253/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-253/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-253/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-253/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-253/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-253/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-253/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-253/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-253/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-253/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-253/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-254/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-254/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-254/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-254/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-254/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-254/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-254/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-254/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-254/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-254/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-254/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-254/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-254/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-254/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-254/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-254/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-254/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-255/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-255/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-255/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-255/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-255/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-255/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-255/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-255/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-255/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-255/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-255/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-255/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-255/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-255/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-255/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-255/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-255/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-256/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-256/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-256/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-256/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-256/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-256/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-256/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-256/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-256/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-256/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-256/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-256/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-256/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-256/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-256/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-256/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-256/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/en/lectures/lecture-257/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-257/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/zh/lectures/lecture-257/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-257/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/hi/lectures/lecture-257/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-257/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/es/lectures/lecture-257/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-257/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/ar/lectures/lecture-257/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-257/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/fr/lectures/lecture-257/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-257/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/bn/lectures/lecture-257/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-257/" />
+  </url>
+  <url>
+    <loc>https://bhban.kr/pt/lectures/lecture-257/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-257/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-257/" />
   </url>
   <url>
     <loc>https://bhban.kr/en/lectures/lecture-239/</loc>

@@ -2,8 +2,246 @@
   "version": 1,
   "title": "강의",
   "home_page_url": "https://bhban.kr/lectures/",
-  "count": 236,
+  "count": 250,
   "items": [
+    {
+      "id": "lectures:lecture-244",
+      "type": "lectures",
+      "title": "생성형 AI를 활용한 업무 효율화 방안",
+      "url": "https://bhban.kr/lectures/lecture-244/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-a5399e4c07c1.webp",
+      "date_text": "2026.12.11.",
+      "description": "상일가족 송년 행사 특강에서 생성형 AI를 업무에 적용해 효율을 높이는 방법을 다뤘습니다.",
+      "institution": "㈜상일종합관리",
+      "category": "기업",
+      "links": [
+        {
+          "title": "㈜상일종합관리",
+          "url": "https://sangilsys.com/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-245",
+      "type": "lectures",
+      "title": "AI 에이전트와 업무 무인화의 시대",
+      "url": "https://bhban.kr/lectures/lecture-245/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-e2a3a1e20402.webp",
+      "date_text": "2026.12.10.",
+      "description": "식품의약품안전처 워크숍에서 AI 에이전트의 공직 업무 활용과 결과 검증을 다뤘습니다.",
+      "institution": "식품의약품안전처",
+      "category": "공공기관",
+      "links": [
+        {
+          "title": "식품의약품안전처",
+          "url": "https://www.mfds.go.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-246",
+      "type": "lectures",
+      "title": "생성형 AI 시대, 똑똑하게 시키고 책임감 있게 일하는 법",
+      "url": "https://bhban.kr/lectures/lecture-246/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-bdf73b64fdfc.webp",
+      "date_text": "2026.12.04.",
+      "description": "학교도서관연구회 워크숍에서 생성형 AI에 일을 구체적으로 요청하고 결과를 검토해 책임 있게 쓰는 방법을 다뤘습니다.",
+      "institution": "경기도고양교육지원청",
+      "category": "교육기관",
+      "links": [
+        {
+          "title": "경기도고양교육지원청",
+          "url": "https://www.goegy.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-247",
+      "type": "lectures",
+      "title": "생성형 AI의 이해 및 실습 · AI 활용을 통한 정책문제 해결",
+      "url": "https://bhban.kr/lectures/lecture-247/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-bfbc4c974644.webp",
+      "date_text": "2026.12.03.",
+      "description": "제9기 경채 신규자과정에서 생성형 AI 기초를 실습하고, 에이전트를 활용해 정책과 공직 업무 문제를 해결하는 방법을 다뤘습니다.",
+      "institution": "국가공무원인재개발원",
+      "category": "공공기관",
+      "links": [
+        {
+          "title": "국가공무원인재개발원",
+          "url": "https://www.nhi.go.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-248",
+      "type": "lectures",
+      "title": "생성형 AI의 연구 활용과 할루시네이션 대응",
+      "url": "https://bhban.kr/lectures/lecture-248/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-7bcaea3dd049.webp",
+      "date_text": "2026.11.27.",
+      "description": "교수법 특강을 녹화했습니다. 생성형 AI를 연구와 논문 작성에 활용하는 사례, 할루시네이션의 원인과 검증 방법을 다뤘습니다.",
+      "institution": "인덕대학교",
+      "category": "교육기관",
+      "links": [
+        {
+          "title": "인덕대학교",
+          "url": "https://www.induk.ac.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-249",
+      "type": "lectures",
+      "title": "사람보다 똑똑한 AI들 사이에서 내 자녀의 진로는?",
+      "url": "https://bhban.kr/lectures/lecture-249/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-775993e4d9b3.webp",
+      "date_text": "2026.11.24.",
+      "description": "AI가 직업에 가져오는 변화와 자녀가 진로를 탐색하며 준비할 역량을 이야기했습니다.",
+      "institution": "서울경인초등학교",
+      "category": "교육기관",
+      "links": [
+        {
+          "title": "서울경인초등학교",
+          "url": "https://kyongin.sen.es.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-250",
+      "type": "lectures",
+      "title": "AI와 일하는 나, 잘하고 있는 걸까?",
+      "url": "https://bhban.kr/lectures/lecture-250/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-9fc7c95f0323.webp",
+      "date_text": "2026.11.19.",
+      "description": "에이전트 시대에 AI와 일하는 방식의 변화, AI 활용 결과를 검증하고 책임 있게 사용하는 방법을 다뤘습니다.",
+      "institution": "LG인화원",
+      "category": "기업",
+      "links": [
+        {
+          "title": "LG인화원",
+          "url": "https://portal.lgacademy.com/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-251",
+      "type": "lectures",
+      "title": "미래 행정, AI로 그리다",
+      "url": "https://bhban.kr/lectures/lecture-251/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-bfbc4c974644.webp",
+      "date_text": "2026.11.17.",
+      "description": "제192기 5급 승진관리자과정 A반에서 AI 에이전트와 루프 엔지니어링을 활용한 공직 업무 자동화를 다뤘습니다.",
+      "institution": "국가공무원인재개발원",
+      "category": "공공기관",
+      "links": [
+        {
+          "title": "국가공무원인재개발원",
+          "url": "https://www.nhi.go.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-252",
+      "type": "lectures",
+      "title": "미래 행정, AI로 그리다",
+      "url": "https://bhban.kr/lectures/lecture-252/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-bfbc4c974644.webp",
+      "date_text": "2026.11.16.",
+      "description": "제192기 5급 승진관리자과정 B반에서 AI 에이전트와 루프 엔지니어링을 활용한 공직 업무 자동화를 다뤘습니다.",
+      "institution": "국가공무원인재개발원",
+      "category": "공공기관",
+      "links": [
+        {
+          "title": "국가공무원인재개발원",
+          "url": "https://www.nhi.go.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-253",
+      "type": "lectures",
+      "title": "AI Agent를 활용한 공직 업무 자동화 실습",
+      "url": "https://bhban.kr/lectures/lecture-253/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-bfbc4c974644.webp",
+      "date_text": "2026.11.13.",
+      "description": "제6기 9급 신규자과정에서 AI 에이전트에 공직 업무를 맡기는 방법을 살펴보고 업무 자동화를 실습했습니다.",
+      "institution": "국가공무원인재개발원",
+      "category": "공공기관",
+      "links": [
+        {
+          "title": "국가공무원인재개발원",
+          "url": "https://www.nhi.go.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-254",
+      "type": "lectures",
+      "title": "바이브코딩 실습",
+      "url": "https://bhban.kr/lectures/lecture-254/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-6b2d8fb99fe9.webp",
+      "date_text": "2026.11.12.",
+      "description": "한국공학대학교 도서관의 디지털 리터러시 프로그램에서 코딩 에이전트를 활용해 웹 앱을 만드는 방법을 실습했습니다.",
+      "institution": "한국공학대학교",
+      "category": "교육기관",
+      "links": [
+        {
+          "title": "한국공학대학교",
+          "url": "https://www.tukorea.ac.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-255",
+      "type": "lectures",
+      "title": "AI 에이전트와 업무 무인화의 시대",
+      "url": "https://bhban.kr/lectures/lecture-255/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-e2a3a1e20402.webp",
+      "date_text": "2026.11.11.",
+      "description": "식품소비안전국 워크숍에서 AI 에이전트가 공직 업무에 가져오는 변화와 AI가 만든 결과를 사람이 검토하는 방법을 다뤘습니다.",
+      "institution": "식품의약품안전처",
+      "category": "공공기관",
+      "links": [
+        {
+          "title": "식품의약품안전처",
+          "url": "https://www.mfds.go.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-256",
+      "type": "lectures",
+      "title": "생성형 AI의 최신 트렌드, Agent의 이해",
+      "url": "https://bhban.kr/lectures/lecture-256/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-bfbc4c974644.webp",
+      "date_text": "2026.11.09.",
+      "description": "제6기 9급 신규자과정에서 생성형 AI의 기본 원리와 최근 변화, 도구를 활용해 작업하는 AI 에이전트의 개념을 다뤘습니다.",
+      "institution": "국가공무원인재개발원",
+      "category": "공공기관",
+      "links": [
+        {
+          "title": "국가공무원인재개발원",
+          "url": "https://www.nhi.go.kr/"
+        }
+      ]
+    },
+    {
+      "id": "lectures:lecture-257",
+      "type": "lectures",
+      "title": "AI 이후의 인간 — 다가온 변화, 예견된 미래",
+      "url": "https://bhban.kr/lectures/lecture-257/",
+      "image": "https://bhban.kr/src/images/lectures/approved-2026-2962d313cb9f.webp",
+      "date_text": "2026.10.29.",
+      "description": "용궁중학교에서 AI의 발전이 직업세계와 삶에 가져올 변화를 주제로 강연했습니다. 생성형 AI와 에이전트의 특징, 변화하는 환경에서 사람이 준비할 방향을 소개했습니다.",
+      "institution": "예천도서관 · 용궁중학교",
+      "category": "교육기관",
+      "links": [
+        {
+          "title": "예천도서관 · 용궁중학교",
+          "url": "https://school.gyo6.net/yonggungms/main.do"
+        }
+      ]
+    },
     {
       "id": "lectures:lecture-239",
       "type": "lectures",
