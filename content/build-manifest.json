@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "sha256": "8b0720093f4970ad5698171b3d077f89a89daf318c365e6bd965f66f9046f6d3",
+    "sha256": "51a5ecfcc319745234e0c418df9085b97554259ccffe369d3fcde9ef31ebf1aa",
     "lastmod": "2026-12-14",
     "sections": [
       "about",
@@ -11,8 +11,8 @@
     "source": "index.html"
   },
   "media/index.html": {
-    "sha256": "1ab5e7b88cf8bc9b5abac14f35aeeb3eef25781212b21388e694f1df6a0b5205",
-    "lastmod": "2026-10-25",
+    "sha256": "36ba65c9e728a23b8f95430e5a0daa189889c1306165d0d89187deed92b2d03e",
+    "lastmod": "2026-12-14",
     "sections": [
       "media"
     ],
@@ -21,8 +21,8 @@
     "source": "media/index.html"
   },
   "books/index.html": {
-    "sha256": "d810529dd908cf9a164ad0e342f96848c826d5c7f1c88607a42271df5ebf2588",
-    "lastmod": "2026-10-25",
+    "sha256": "ffdd9aff23072d5c7589ada7be9632e0736a7daf2b65507d6f135641bf39aa3a",
+    "lastmod": "2026-12-14",
     "sections": [
       "books"
     ],
@@ -31,8 +31,8 @@
     "source": "books/index.html"
   },
   "lectures/index.html": {
-    "sha256": "217c1e3003ec44e249d5428ee39485e543909844f1cb64caee1f13664ddafb8f",
-    "lastmod": "2026-12-13",
+    "sha256": "cadcd6b9256ed678105d92e4caaa966e6276a65fa15cf8639e23bb7e2e8f6f02",
+    "lastmod": "2026-12-14",
     "sections": [
       "lectures"
     ],
@@ -41,8 +41,8 @@
     "source": "lectures/index.html"
   },
   "courses/online/index.html": {
-    "sha256": "a10ce8d2c74088943804c0fd791a342221109e0659f980d790b2302c80b522c2",
-    "lastmod": "2026-10-25",
+    "sha256": "2318ff4d4456415029a290e50bfb4b993392884f34d7116ddc50e4177e49107f",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-online"
     ],
@@ -51,8 +51,8 @@
     "source": "courses/online/index.html"
   },
   "courses/offline/index.html": {
-    "sha256": "89d9c3f424d3d7b78c6698566ea4ed59dba1f43a5d4c5d38f3c4276097336a7b",
-    "lastmod": "2026-11-02",
+    "sha256": "4ee79c98c2886e9cf7ab0be14235079dfb60d41d5f68e4df07acdd020512676b",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-offline"
     ],
@@ -61,8 +61,8 @@
     "source": "courses/offline/index.html"
   },
   "news/index.html": {
-    "sha256": "33a946e36b05d257e305356e271ef790e29ef64ccef14f6eee12bf299a3f9046",
-    "lastmod": "2026-10-25",
+    "sha256": "977edb3474bf959120cbd7c1ae51e2f85bb6bce810d3ce670b29d94b04b5378b",
+    "lastmod": "2026-12-14",
     "sections": [
       "news"
     ],
@@ -71,8 +71,8 @@
     "source": "news/index.html"
   },
   "papers/index.html": {
-    "sha256": "e6032c2a360946232cd3467256a33f4a86c49cc6137f33b3c1ea73f6ac09227a",
-    "lastmod": "2026-10-25",
+    "sha256": "22da7cdb9f6653a1c7b21ac677fd374d409b8c16209c1ad2586807d6e10e08d5",
+    "lastmod": "2026-12-14",
     "sections": [
       "papers"
     ],
@@ -81,8 +81,8 @@
     "source": "papers/index.html"
   },
   "patents/index.html": {
-    "sha256": "7fe486b66c9da521fa6538932ac92f4083ef1feeeb563dad00f82d8200e9f75c",
-    "lastmod": "2026-10-25",
+    "sha256": "89c89e83f6028c9e8d271e668913ac72e5cf91a2793d9c94479705f894e4b9c1",
+    "lastmod": "2026-12-14",
     "sections": [
       "patents"
     ],
@@ -91,19 +91,19 @@
     "source": "patents/index.html"
   },
   "projects/index.html": {
-    "sha256": "a02817fec7a1a6f724c8485357e9789be923decc9222876bb193f2784d51e50d",
-    "lastmod": "2026-10-25",
+    "sha256": "66ebedd7cff61b2c98249ac82479afd7af9ecc6912fda3fc842e64f8e7cc4b71",
+    "lastmod": "2026-12-14",
     "sections": [
       "codes",
       "websites"
     ],
-    "cards": 34,
+    "cards": 0,
     "locale": "ko",
     "source": "projects/index.html"
   },
   "activities/index.html": {
-    "sha256": "dc8879a7bd3fdea4680fde58dbe0a42bd7dd664ed6fad19de1eb2134bb5ab97b",
-    "lastmod": "2026-10-25",
+    "sha256": "e5bb7b08f7e220e4f0a462edc847515455598bcd0c61bff7090abb6aaa9f467d",
+    "lastmod": "2026-12-14",
     "sections": [
       "social"
     ],
@@ -112,8 +112,8 @@
     "source": "activities/index.html"
   },
   "memberships/index.html": {
-    "sha256": "dc969ca303605d6e71e4fcdbbc8183ff86678b2a7770a8a15a874b3b9ca65d51",
-    "lastmod": "2026-10-25",
+    "sha256": "856054f19a10e10e8238baa76186369757a321f2c878cb2c2cb0e1edcae9a923",
+    "lastmod": "2026-12-14",
     "sections": [
       "membership"
     ],
@@ -122,8 +122,8 @@
     "source": "memberships/index.html"
   },
   "collections/index.html": {
-    "sha256": "a6288b1966edce34548b0a7e9d98349704db67ed5f0f539a60b3e683adad1b6b",
-    "lastmod": "2026-10-25",
+    "sha256": "02a009b1a4b45a351b6a4aaab65f02e1df47e4ce2ed462828856023edabc765d",
+    "lastmod": "2026-12-14",
     "sections": [
       "collections"
     ],
@@ -132,8 +132,8 @@
     "source": "collections/index.html"
   },
   "contact/index.html": {
-    "sha256": "0c24694834be51d0ef497e62176513289e1eddf3e3406929050cfb9ffa1915dd",
-    "lastmod": "2026-10-25",
+    "sha256": "20df4cd5ee08d7e8d5ed16d90995509ec2aa978006cc85fa49bdcd9cf455f43c",
+    "lastmod": "2026-12-14",
     "sections": [
       "contact"
     ],
@@ -142,8 +142,8 @@
     "source": "contact/index.html"
   },
   "privacy.html": {
-    "sha256": "ea28f51a58c03dfb56c398a004a2106ece0628749d7a7b9e533c9e5a01d75ecf",
-    "lastmod": "2026-10-25",
+    "sha256": "a9165cbb8cb2243456962b2cccf9baf6443d82d919f84bec193287f7f4d6a9dd",
+    "lastmod": "2026-12-14",
     "sections": [
       "privacy"
     ],
@@ -3221,7 +3221,7 @@
     "source": "lectures/course-16/index.html"
   },
   "en/index.html": {
-    "sha256": "f183152e9616b38694c0fd3d3635e250ca974ff781de5d5c1e2af850f9d5b490",
+    "sha256": "54ae30e4603041d9178d5eba9968f2e5ea583080e204ed9d9187f6be8055883b",
     "lastmod": "2026-12-14",
     "sections": [
       "about",
@@ -3232,7 +3232,7 @@
     "source": "index.html"
   },
   "zh/index.html": {
-    "sha256": "6064f3fca7b102f277b8e1865d3c1fafa01eba4b033653e1d5e8851939a04799",
+    "sha256": "2070f0d031a291382de39a0a25c8c25f795f26719151bb14429770fa89d893cf",
     "lastmod": "2026-12-14",
     "sections": [
       "about",
@@ -3243,7 +3243,7 @@
     "source": "index.html"
   },
   "hi/index.html": {
-    "sha256": "03de6d769c20c492e0155a84d79bc372346935c2ba4cbfd56a8abdf881dc3b0b",
+    "sha256": "e452f4549918526e4bf2d1d0a23ba828a93bbf661f806ee868f87a38041e61b1",
     "lastmod": "2026-12-14",
     "sections": [
       "about",
@@ -3254,7 +3254,7 @@
     "source": "index.html"
   },
   "es/index.html": {
-    "sha256": "c86a383ef0deb02976009ef72df3eee4f4e91965961cf983b3f8ccd06a62ace7",
+    "sha256": "b60a7be0e527bf0cb45369bb5b0db5228d885f1f5d8e7b9edf7730548a132e0b",
     "lastmod": "2026-12-14",
     "sections": [
       "about",
@@ -3265,7 +3265,7 @@
     "source": "index.html"
   },
   "ar/index.html": {
-    "sha256": "3a973486edf979f2c5acc556b81a65266be343a8ccfaa74a05541a830234649f",
+    "sha256": "72fdf5418532a0991b7fb72fcb1ee2810114a8b5176befea1f49bdf7a5c5cbb4",
     "lastmod": "2026-12-14",
     "sections": [
       "about",
@@ -3276,7 +3276,7 @@
     "source": "index.html"
   },
   "fr/index.html": {
-    "sha256": "effdbf90684a0eabc9377e6c55901b517894100d78b3e4113382f82889aa74ee",
+    "sha256": "1d02b0faafb8a706fb37e1857ead435886daf7e97f553c847d53bfe00990ab91",
     "lastmod": "2026-12-14",
     "sections": [
       "about",
@@ -3287,7 +3287,7 @@
     "source": "index.html"
   },
   "bn/index.html": {
-    "sha256": "5bb935ceb94744dde9fadb0686c71230271df1f26418b9c08168503ea611b7fd",
+    "sha256": "0beb823829d9b938f792eae3950deeb478b4ebef0e8a1a5760952621f11be76a",
     "lastmod": "2026-12-14",
     "sections": [
       "about",
@@ -3298,7 +3298,7 @@
     "source": "index.html"
   },
   "pt/index.html": {
-    "sha256": "b6d08ef4004975fb11a0dcc6826c3316c9876488a8afc992d21ec96fc9b7110f",
+    "sha256": "53b7ebe1e8486d9148351d038b8ab2e8a79dcfc21ee450ac64eadf7170976e59",
     "lastmod": "2026-12-14",
     "sections": [
       "about",
@@ -3309,8 +3309,8 @@
     "source": "index.html"
   },
   "en/media/index.html": {
-    "sha256": "84251236234a726c00b213d43c80bd5e19f8c8ef3d969fd98d143f217263429d",
-    "lastmod": "2026-10-25",
+    "sha256": "9353c411e28be338b01f3c4dfb3dc5273eb45388f2fc25818b6a6efb52e811da",
+    "lastmod": "2026-12-14",
     "sections": [
       "media"
     ],
@@ -3319,8 +3319,8 @@
     "source": "media/index.html"
   },
   "zh/media/index.html": {
-    "sha256": "8942fc1ff990b8cfa22375b19fd88599cf629ecb2943d375f18f4fc90c9dd60b",
-    "lastmod": "2026-10-25",
+    "sha256": "ecda196ce9fcc7187955aa233b1ba50cec23a7eb7856125eb16aa0f558e12765",
+    "lastmod": "2026-12-14",
     "sections": [
       "media"
     ],
@@ -3329,8 +3329,8 @@
     "source": "media/index.html"
   },
   "hi/media/index.html": {
-    "sha256": "b3d59b77d5bf4a1ed878e2a4a1a8036ce91a3c4eb28f66982fbe9a32ae5ee156",
-    "lastmod": "2026-10-25",
+    "sha256": "0b4bd414f629abde4314be0912d78c33b0cce24c55050f5a51536190f0ad150e",
+    "lastmod": "2026-12-14",
     "sections": [
       "media"
     ],
@@ -3339,8 +3339,8 @@
     "source": "media/index.html"
   },
   "es/media/index.html": {
-    "sha256": "18bbf341c7cfc1b6e607883422fb7958621f978b029c7921cc5709ebe3c02832",
-    "lastmod": "2026-10-25",
+    "sha256": "67c03a6942a2ecadd3c235e3d1689d2c4d78894911dce6f1aa96d1060acf3d11",
+    "lastmod": "2026-12-14",
     "sections": [
       "media"
     ],
@@ -3349,8 +3349,8 @@
     "source": "media/index.html"
   },
   "ar/media/index.html": {
-    "sha256": "b9f83f9ef3f4e486f98f80d91d5def923ad960e246749a67c3578768eadf077d",
-    "lastmod": "2026-10-25",
+    "sha256": "f43a5bf943f6d6ed530cf259c476923171f99d2697e75ee9f1479542a07cb9aa",
+    "lastmod": "2026-12-14",
     "sections": [
       "media"
     ],
@@ -3359,8 +3359,8 @@
     "source": "media/index.html"
   },
   "fr/media/index.html": {
-    "sha256": "7c3219cd273939069738ada32495a3ad7b0dab8aff44a4b2820044ad8afa7a60",
-    "lastmod": "2026-10-25",
+    "sha256": "784035d53966be47da676a800839e4559ad6132a4f7a055905b055909d0aa41c",
+    "lastmod": "2026-12-14",
     "sections": [
       "media"
     ],
@@ -3369,8 +3369,8 @@
     "source": "media/index.html"
   },
   "bn/media/index.html": {
-    "sha256": "76d8d50bd5d28b6a1d3bedfe975c7e5a4cdbd3d74af4c76d7ab34b85cafaaea2",
-    "lastmod": "2026-10-25",
+    "sha256": "07c50b5e78904792b61600c1bc013bdd24f582fdcc7b202c98b437815c9c38ec",
+    "lastmod": "2026-12-14",
     "sections": [
       "media"
     ],
@@ -3379,8 +3379,8 @@
     "source": "media/index.html"
   },
   "pt/media/index.html": {
-    "sha256": "66f6db18bebe5fccc8123116ebf264372b67814ce8a1cc57134fd8d76b202522",
-    "lastmod": "2026-10-25",
+    "sha256": "b6fda38760339f3ffc6fc13e25991a72d5312e449f746d473752a6c687cabd7d",
+    "lastmod": "2026-12-14",
     "sections": [
       "media"
     ],
@@ -3389,8 +3389,8 @@
     "source": "media/index.html"
   },
   "en/books/index.html": {
-    "sha256": "311c03ec8cd2f6cdab660af136a02c9d5b2ace37eafed4a0edb6d4064f54a349",
-    "lastmod": "2026-10-25",
+    "sha256": "67bbd6d0b90324e3bc79bc9d2d4b770b2a896bcbf24f81b7436a2e67f10e8975",
+    "lastmod": "2026-12-14",
     "sections": [
       "books"
     ],
@@ -3399,8 +3399,8 @@
     "source": "books/index.html"
   },
   "zh/books/index.html": {
-    "sha256": "5ced869de06b057bb7d4990a630266e1fd09d238291dd46af1043c7f20a10a2c",
-    "lastmod": "2026-10-25",
+    "sha256": "8ebbacc6a1e843cebed6f1375da1e446b797125a32bd953743670848d4349404",
+    "lastmod": "2026-12-14",
     "sections": [
       "books"
     ],
@@ -3409,8 +3409,8 @@
     "source": "books/index.html"
   },
   "hi/books/index.html": {
-    "sha256": "fdf24ddb61b1505c874c0f2fb4815396a29e9b406ed1a662832bcf9ec3810e7a",
-    "lastmod": "2026-10-25",
+    "sha256": "9882502cd93c9857c98fe5bde06868ae53d800a2e8831ab3e90e5c290d3899a9",
+    "lastmod": "2026-12-14",
     "sections": [
       "books"
     ],
@@ -3419,8 +3419,8 @@
     "source": "books/index.html"
   },
   "es/books/index.html": {
-    "sha256": "4b08f4feb99c206b829617fa488a329c4e5e9cd65f29423179f42e7e08088add",
-    "lastmod": "2026-10-25",
+    "sha256": "832fbe7237694ca1bbeaada2942ad33b54fb46c246f3923bd17e021c7df810a2",
+    "lastmod": "2026-12-14",
     "sections": [
       "books"
     ],
@@ -3429,8 +3429,8 @@
     "source": "books/index.html"
   },
   "ar/books/index.html": {
-    "sha256": "644d3208d3e47e2bf14802425db74b580a1257c1db207d077fc51f59a5703702",
-    "lastmod": "2026-10-25",
+    "sha256": "3c07ad71d220dbc5e9c6ec6f03acde5ada0883e58f3278a72721b45a1ea0baaa",
+    "lastmod": "2026-12-14",
     "sections": [
       "books"
     ],
@@ -3439,8 +3439,8 @@
     "source": "books/index.html"
   },
   "fr/books/index.html": {
-    "sha256": "79dec9b29d59b65a72c8aa71f9cf216633b40eaa3dea8e43a3e0feb9be2ed965",
-    "lastmod": "2026-10-25",
+    "sha256": "71c3b73742ae00a18ca403b3682d9de6298e9c06e3be04dad20b975ac2ed1794",
+    "lastmod": "2026-12-14",
     "sections": [
       "books"
     ],
@@ -3449,8 +3449,8 @@
     "source": "books/index.html"
   },
   "bn/books/index.html": {
-    "sha256": "b96c27016a779598c2acace90fa5ca34eb4a057d7dd842dfce321315fe425faf",
-    "lastmod": "2026-10-25",
+    "sha256": "0ae888cd52ed2cbfa5c7b864149687601b4abd8c85bfbb9af0680d23a17d6e02",
+    "lastmod": "2026-12-14",
     "sections": [
       "books"
     ],
@@ -3459,8 +3459,8 @@
     "source": "books/index.html"
   },
   "pt/books/index.html": {
-    "sha256": "4ea33b1db4c54d39ae0bd05585b8d2b0c243058b5d2da8eb01f7d090249785e1",
-    "lastmod": "2026-10-25",
+    "sha256": "595bcc3c79b21585a408ddab66c1a9db598878dfbf3feb5b5d8b1ed0d233c95e",
+    "lastmod": "2026-12-14",
     "sections": [
       "books"
     ],
@@ -3469,8 +3469,8 @@
     "source": "books/index.html"
   },
   "en/lectures/index.html": {
-    "sha256": "78074aa56acb8b6255c7301e3fa1442b17b482c5894ea426c2ae25cb713b9cef",
-    "lastmod": "2026-12-13",
+    "sha256": "9d8c0a08997e231ca3db1f1cf570f2555b19e8a69e110f7cb061c67982d18027",
+    "lastmod": "2026-12-14",
     "sections": [
       "lectures"
     ],
@@ -3479,8 +3479,8 @@
     "source": "lectures/index.html"
   },
   "zh/lectures/index.html": {
-    "sha256": "099dea31319933b8275c8d44b184daeab7e8e6e67d64f5fbc188d38ce3749246",
-    "lastmod": "2026-12-13",
+    "sha256": "fb9e66d8144692cbb7180b23f656c1268ddda2dfd1264f40c376f5bbc057177e",
+    "lastmod": "2026-12-14",
     "sections": [
       "lectures"
     ],
@@ -3489,8 +3489,8 @@
     "source": "lectures/index.html"
   },
   "hi/lectures/index.html": {
-    "sha256": "bd3b462febddfc656b51dd7f29e462a5116d8f95e90927f33e02e4163a203af6",
-    "lastmod": "2026-12-13",
+    "sha256": "7b908cd7060010d98cdd08fd96c3c0999603fc328a1af93d0fc7be226f8ce9e8",
+    "lastmod": "2026-12-14",
     "sections": [
       "lectures"
     ],
@@ -3499,8 +3499,8 @@
     "source": "lectures/index.html"
   },
   "es/lectures/index.html": {
-    "sha256": "47fefb5fa869939f6821de984057d7e7e351ce23177a8a685e8d67d5d5faa63c",
-    "lastmod": "2026-12-13",
+    "sha256": "7833258f8471ef9e1b01cbafba28add1dae87417dcd6f65624d3d5dafbd55c0a",
+    "lastmod": "2026-12-14",
     "sections": [
       "lectures"
     ],
@@ -3509,8 +3509,8 @@
     "source": "lectures/index.html"
   },
   "ar/lectures/index.html": {
-    "sha256": "a74ac21f7ca2722ecb8a8780334a9e224b67b510c7df03b4c3c80c1d9c22a3b4",
-    "lastmod": "2026-12-13",
+    "sha256": "7ba5e80ea30257ac9642c931fc0bbb9018594d7a5180a434771c82391372578c",
+    "lastmod": "2026-12-14",
     "sections": [
       "lectures"
     ],
@@ -3519,8 +3519,8 @@
     "source": "lectures/index.html"
   },
   "fr/lectures/index.html": {
-    "sha256": "381ff70afa10caf4d3129ea182cbe1bd0a115db941777565e324ae3e94d257bc",
-    "lastmod": "2026-12-13",
+    "sha256": "2b115d36e32906cf81a023a094819aa74110ff2819136dd52e521dc9fe51e37f",
+    "lastmod": "2026-12-14",
     "sections": [
       "lectures"
     ],
@@ -3529,8 +3529,8 @@
     "source": "lectures/index.html"
   },
   "bn/lectures/index.html": {
-    "sha256": "81adb70225d8e5934d2f9cc63d602aa85429e44cd4e97e0b528a98545b77be89",
-    "lastmod": "2026-12-13",
+    "sha256": "8e913091528aa7a16f2b1226fdb85e131fdb6aa7870aa3dc54f78a940c11421f",
+    "lastmod": "2026-12-14",
     "sections": [
       "lectures"
     ],
@@ -3539,8 +3539,8 @@
     "source": "lectures/index.html"
   },
   "pt/lectures/index.html": {
-    "sha256": "fb745db5a95c8873b0345d24276cce8ba8e989640ebcfbdf12e6f27b452184f6",
-    "lastmod": "2026-12-13",
+    "sha256": "2dc872564ae2000485b6abe4f5b0bb61b4fec12cccc4772f74aa3f3255bb8f44",
+    "lastmod": "2026-12-14",
     "sections": [
       "lectures"
     ],
@@ -3549,8 +3549,8 @@
     "source": "lectures/index.html"
   },
   "en/courses/online/index.html": {
-    "sha256": "a773c6584329986dca4053d186aeffecd6452619b40216532a77c90f7d53200a",
-    "lastmod": "2026-10-25",
+    "sha256": "ee362641f7c48120569b4b474f413def7958386caf16aac4478b4b09d0b00634",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-online"
     ],
@@ -3559,8 +3559,8 @@
     "source": "courses/online/index.html"
   },
   "zh/courses/online/index.html": {
-    "sha256": "b4abc507ae07a40e9a6650bebcb1adb930693ed8e52dcdbf10b91c4ca5be12e5",
-    "lastmod": "2026-10-25",
+    "sha256": "7ff64c18adb9383ca2b1fa47f75ecfb587725f992a6fd8d80b57f54526dab9a4",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-online"
     ],
@@ -3569,8 +3569,8 @@
     "source": "courses/online/index.html"
   },
   "hi/courses/online/index.html": {
-    "sha256": "acf636157d7afd46d3a0626255ea7c096e8823f515b77e16a6508c3f2a5a3af1",
-    "lastmod": "2026-10-25",
+    "sha256": "08d6a01a5c2624a5659c66c8bc5543adebc125589a03cbd3fe6aea2b4e3d2b4f",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-online"
     ],
@@ -3579,8 +3579,8 @@
     "source": "courses/online/index.html"
   },
   "es/courses/online/index.html": {
-    "sha256": "70a539dc8ad9bb7d742f9401a88c6fc114a772f755425b0fcd4646f3cf34acfa",
-    "lastmod": "2026-10-25",
+    "sha256": "73e808d465ecdbde51a046a1f84ab3bdd015c8b7e2bb1871cecd26222bf02aa9",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-online"
     ],
@@ -3589,8 +3589,8 @@
     "source": "courses/online/index.html"
   },
   "ar/courses/online/index.html": {
-    "sha256": "576b49274a352a68d0e7b94f6c0d3dc5570c3527a6158044717197b6352a60dd",
-    "lastmod": "2026-10-25",
+    "sha256": "adb3baba2c5547ce4aff299f6f26682193ffde7c6a84c4bc8452be5c873e5f3d",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-online"
     ],
@@ -3599,8 +3599,8 @@
     "source": "courses/online/index.html"
   },
   "fr/courses/online/index.html": {
-    "sha256": "e4ecd6281d1d4f10b469755b84e548a7c90e8f1e4e4764a6ba62202d89456f30",
-    "lastmod": "2026-10-25",
+    "sha256": "e25e8f6e7f1b3d16dd5faf53553b52358ed32e8b928a0443e12b809d48dfe26c",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-online"
     ],
@@ -3609,8 +3609,8 @@
     "source": "courses/online/index.html"
   },
   "bn/courses/online/index.html": {
-    "sha256": "a16ad2d14277a71b59764efad6f8753845709b13d426109d324ce1ddc94b2b3a",
-    "lastmod": "2026-10-25",
+    "sha256": "9673a060367b1269716667e975256985284d39cf839f5a4a6f2ef62609b6a23b",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-online"
     ],
@@ -3619,8 +3619,8 @@
     "source": "courses/online/index.html"
   },
   "pt/courses/online/index.html": {
-    "sha256": "939d4bae5d97b2a2aa82bd57903e45b61a057adf048f519330c84db60a5a5d24",
-    "lastmod": "2026-10-25",
+    "sha256": "ec51370f0a90e8aed6bfee790939f056d9dce8d374a9153b8c2eb635453d7352",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-online"
     ],
@@ -3629,8 +3629,8 @@
     "source": "courses/online/index.html"
   },
   "en/courses/offline/index.html": {
-    "sha256": "44d4e7070e3ac360110f6cd48a7850e677724c0f1b16ef963b46851948206f2f",
-    "lastmod": "2026-11-02",
+    "sha256": "215dc4273d56c3e77aded09f34cb2f4e9faf21be4b8157f471f7f3d0d27f4c1c",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-offline"
     ],
@@ -3639,8 +3639,8 @@
     "source": "courses/offline/index.html"
   },
   "zh/courses/offline/index.html": {
-    "sha256": "9a6f6d8cca74f1ef6046358a95c7fd60360e41eb337e479661cb439d1e23e133",
-    "lastmod": "2026-11-02",
+    "sha256": "ffabadf2aa17ce59a687d4136f1bc5efafafdfbc20dcf1323094752a0c7fa768",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-offline"
     ],
@@ -3649,8 +3649,8 @@
     "source": "courses/offline/index.html"
   },
   "hi/courses/offline/index.html": {
-    "sha256": "efcea7a6feacded90a7abb54ccec4f632a376294625c89ca563ecda8461a37d5",
-    "lastmod": "2026-11-02",
+    "sha256": "1150585f5b6bb2917d06a7cfad201ff1586f341a9010e75156f423d8a54ec286",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-offline"
     ],
@@ -3659,8 +3659,8 @@
     "source": "courses/offline/index.html"
   },
   "es/courses/offline/index.html": {
-    "sha256": "249ff76fb7a44d84024c2167fe80897393539096f525592e563022a9be5ec4eb",
-    "lastmod": "2026-11-02",
+    "sha256": "b2e7b5f41d63baba1701c354ceac79e45ff92244ebd2d4ba05bc30bd32569e09",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-offline"
     ],
@@ -3669,8 +3669,8 @@
     "source": "courses/offline/index.html"
   },
   "ar/courses/offline/index.html": {
-    "sha256": "06cd4592640344864805c6cd1a96330fc4aaf04630c56174d76601bbaba0b02c",
-    "lastmod": "2026-11-02",
+    "sha256": "5ac1f83f8f2e9b707ef7873f25c2f135fae87ec5d6e6e0109ca9cd2fe6393c65",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-offline"
     ],
@@ -3679,8 +3679,8 @@
     "source": "courses/offline/index.html"
   },
   "fr/courses/offline/index.html": {
-    "sha256": "141865ebc2fdf05ee2cd9ee8c259417eedce931d8596b91ee74f3e875e17cf35",
-    "lastmod": "2026-11-02",
+    "sha256": "fb64be02d3a00e74bb0b6c7f5040a6d70a49c137ea7c683d14ff09d6258d9730",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-offline"
     ],
@@ -3689,8 +3689,8 @@
     "source": "courses/offline/index.html"
   },
   "bn/courses/offline/index.html": {
-    "sha256": "69029916ab5d8f9542a1026ee8825474e0624c56f14e94ea8a01b2ccecbe666b",
-    "lastmod": "2026-11-02",
+    "sha256": "a12c3acd77f6f1258a86f788f8e493a8d6e67c8091a730fa2ca2f1f7db9f61f0",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-offline"
     ],
@@ -3699,8 +3699,8 @@
     "source": "courses/offline/index.html"
   },
   "pt/courses/offline/index.html": {
-    "sha256": "4f64f2d003fc5acb398366f045f3a482964ab83b78b684b174241bc0d1b0f1b4",
-    "lastmod": "2026-11-02",
+    "sha256": "477ea0171ed81978bd34676027e8271a95861aaa2c15b741a9d47e293e4fe7c3",
+    "lastmod": "2026-12-14",
     "sections": [
       "courses-offline"
     ],
@@ -3709,8 +3709,8 @@
     "source": "courses/offline/index.html"
   },
   "en/news/index.html": {
-    "sha256": "2d92cb3f7549e47de01d98c48aea5f491a35c040b34f2514448a3ff166c99264",
-    "lastmod": "2026-10-25",
+    "sha256": "7e73c330b89716a0cf68154b1c65961c6cfbc4f9b7c51b580229b3d39e4fcbad",
+    "lastmod": "2026-12-14",
     "sections": [
       "news"
     ],
@@ -3719,8 +3719,8 @@
     "source": "news/index.html"
   },
   "zh/news/index.html": {
-    "sha256": "fff09847f62b57031465740f7256538e8a663c6e71043adda82e9a6e9d07994a",
-    "lastmod": "2026-10-25",
+    "sha256": "acaddd714a7895136c3849cca345763a5903a6032b042d4dfd5f12b1140f5688",
+    "lastmod": "2026-12-14",
     "sections": [
       "news"
     ],
@@ -3729,8 +3729,8 @@
     "source": "news/index.html"
   },
   "hi/news/index.html": {
-    "sha256": "6e65583f1de74512407c7292c517b4dcf794f6cf5e9341cf85a5353cb36ea7ac",
-    "lastmod": "2026-10-25",
+    "sha256": "240559b64d3040f54e0fef45745f6b6efd4616d38a39ff9fc69916c6641737ed",
+    "lastmod": "2026-12-14",
     "sections": [
       "news"
     ],
@@ -3739,8 +3739,8 @@
     "source": "news/index.html"
   },
   "es/news/index.html": {
-    "sha256": "a66da53ed7e1333dcb64ca140d84d7018091b1b876794557779552718980a271",
-    "lastmod": "2026-10-25",
+    "sha256": "fe086e9e04579a5d1c90992b4a43df667557c9d762858459069a5bd15b1189e1",
+    "lastmod": "2026-12-14",
     "sections": [
       "news"
     ],
@@ -3749,8 +3749,8 @@
     "source": "news/index.html"
   },
   "ar/news/index.html": {
-    "sha256": "c4509b13aa574e388cd2b362123d4e7ed40aa5f4a4a58d997d652e828f21ad6d",
-    "lastmod": "2026-10-25",
+    "sha256": "42f517d00c5d2e2e3c9ea1668df04397532ff24221f310b61357faa125f28add",
+    "lastmod": "2026-12-14",
     "sections": [
       "news"
     ],
@@ -3759,8 +3759,8 @@
     "source": "news/index.html"
   },
   "fr/news/index.html": {
-    "sha256": "5d854d661066adfe5345e230085483f3380a95acd5a691a6ef0dfb5ed6dc0eda",
-    "lastmod": "2026-10-25",
+    "sha256": "3dee3c4ae571b5325efadee68322422133482ceb2bcb42b12f9ef20d0c016cbe",
+    "lastmod": "2026-12-14",
     "sections": [
       "news"
     ],
@@ -3769,8 +3769,8 @@
     "source": "news/index.html"
   },
   "bn/news/index.html": {
-    "sha256": "73d54b941a9c3c113bdf1bc33b9f37d810543b4b515d72b7685d21cb61135b9d",
-    "lastmod": "2026-10-25",
+    "sha256": "f194add2e0bd142470823d126e34fd968a80f382af762068822fd3ad97b60015",
+    "lastmod": "2026-12-14",
     "sections": [
       "news"
     ],
@@ -3779,8 +3779,8 @@
     "source": "news/index.html"
   },
   "pt/news/index.html": {
-    "sha256": "67af4e23fa07fabb18883661fb5d488086d7d5aeb9dc6da23cabcacd9af4e906",
-    "lastmod": "2026-10-25",
+    "sha256": "61d576ef3ec89338a631537d0e3815e3fa656d7b5d4ee2224c167d9770c91f1a",
+    "lastmod": "2026-12-14",
     "sections": [
       "news"
     ],
@@ -3789,8 +3789,8 @@
     "source": "news/index.html"
   },
   "en/papers/index.html": {
-    "sha256": "f267afec37edcb5b9871cb509581d9446190d70f647e6f2e62c1e85ef46a44a7",
-    "lastmod": "2026-10-25",
+    "sha256": "2b2d117bd3cc65a85190e4d824c3ca294e1ecca5c54eab5406a38cbaa30e6b25",
+    "lastmod": "2026-12-14",
     "sections": [
       "papers"
     ],
@@ -3799,8 +3799,8 @@
     "source": "papers/index.html"
   },
   "zh/papers/index.html": {
-    "sha256": "fa8495a02d91a89a1814a439273c54df04b5b644d9a74d8e55e46492967bf43b",
-    "lastmod": "2026-10-25",
+    "sha256": "b9aeec20ae1033b74140e680e6467c68a7632e96eacd9886e2cb057c14a9b7b5",
+    "lastmod": "2026-12-14",
     "sections": [
       "papers"
     ],
@@ -3809,8 +3809,8 @@
     "source": "papers/index.html"
   },
   "hi/papers/index.html": {
-    "sha256": "905771526fd42280d439bcdf08e9f3fdd3c393a15d6539f3598f5c9fa13c44a6",
-    "lastmod": "2026-10-25",
+    "sha256": "15b780dfbbd1ecc0a02dcfc433b0a5fa0f906aeb7d7ae7e13c339a6132503a53",
+    "lastmod": "2026-12-14",
     "sections": [
       "papers"
     ],
@@ -3819,8 +3819,8 @@
     "source": "papers/index.html"
   },
   "es/papers/index.html": {
-    "sha256": "cdaedc7d6efb6a9dd8dc3c9c9b284c46180fc3e6addcae68743290500409b639",
-    "lastmod": "2026-10-25",
+    "sha256": "65588f7a32012260a4ace952f78a6f2123c460b173bbb1a24823e2f09157810b",
+    "lastmod": "2026-12-14",
     "sections": [
       "papers"
     ],
@@ -3829,8 +3829,8 @@
     "source": "papers/index.html"
   },
   "ar/papers/index.html": {
-    "sha256": "629f76c16e4bedd24e877b939c6535fc155ae762f92e93abc5a699714eb5119e",
-    "lastmod": "2026-10-25",
+    "sha256": "54ad0016f3fc7f510575949219b4f3a0ff9a64c329a9a8a971810deac5134a6f",
+    "lastmod": "2026-12-14",
     "sections": [
       "papers"
     ],
@@ -3839,8 +3839,8 @@
     "source": "papers/index.html"
   },
   "fr/papers/index.html": {
-    "sha256": "db3ccc1630db23d98e3449d3621e9315a4a7cc6615b3fb74dc705b25666b5a1e",
-    "lastmod": "2026-10-25",
+    "sha256": "93890d6c6bc560ce7801baa36c00685b815b4b43e633fe107b10040286fa866d",
+    "lastmod": "2026-12-14",
     "sections": [
       "papers"
     ],
@@ -3849,8 +3849,8 @@
     "source": "papers/index.html"
   },
   "bn/papers/index.html": {
-    "sha256": "21970400b19c3835153cddc25f6f14928be049b571734ad46c6cf61ca89109bc",
-    "lastmod": "2026-10-25",
+    "sha256": "6849ad74c589397abe65440c0b83ddc4616b17175406bc4eb17775311381377d",
+    "lastmod": "2026-12-14",
     "sections": [
       "papers"
     ],
@@ -3859,8 +3859,8 @@
     "source": "papers/index.html"
   },
   "pt/papers/index.html": {
-    "sha256": "b058c7a8ab6568185c506452064429e18ad7825e03f210b92f5d2c9a56a61032",
-    "lastmod": "2026-10-25",
+    "sha256": "d7617ff50ee65282621a688cfc05ff69fe372e00cfafff07bd0a17ff1172a245",
+    "lastmod": "2026-12-14",
     "sections": [
       "papers"
     ],
@@ -3869,8 +3869,8 @@
     "source": "papers/index.html"
   },
   "en/patents/index.html": {
-    "sha256": "0b2f0dc2877b034121eca86b50f34e61822b6568181f38630bca09e24906c89f",
-    "lastmod": "2026-10-25",
+    "sha256": "e3b9755c6bfb979466b0c132b1233c259898b289b242e23de40285f14370cb40",
+    "lastmod": "2026-12-14",
     "sections": [
       "patents"
     ],
@@ -3879,8 +3879,8 @@
     "source": "patents/index.html"
   },
   "zh/patents/index.html": {
-    "sha256": "2547974e75d064e460a2fab907b65082625c545e7b441eaadffe47a8b01b4d07",
-    "lastmod": "2026-10-25",
+    "sha256": "2cf5fe1be55c892ae3304733637e3fe75edc41940b4e3e65aebe0e18eb352a42",
+    "lastmod": "2026-12-14",
     "sections": [
       "patents"
     ],
@@ -3889,8 +3889,8 @@
     "source": "patents/index.html"
   },
   "hi/patents/index.html": {
-    "sha256": "dbb5479e919d190399e6f6a00281d54bb6fd1364cc6249675d14069c602cfcb0",
-    "lastmod": "2026-10-25",
+    "sha256": "856f6d3d86cd341dedd034455c7fa4dc4dfb05507d7f52d0fc383a148fb447ac",
+    "lastmod": "2026-12-14",
     "sections": [
       "patents"
     ],
@@ -3899,8 +3899,8 @@
     "source": "patents/index.html"
   },
   "es/patents/index.html": {
-    "sha256": "40d88819f66077ebb4b63d468a71917adf0be2d01d4c7b706d6576a3b0db7c63",
-    "lastmod": "2026-10-25",
+    "sha256": "f4c2956535f398d2cf3a875b7e69e4e066464cca192fd476c447fba5846af93a",
+    "lastmod": "2026-12-14",
     "sections": [
       "patents"
     ],
@@ -3909,8 +3909,8 @@
     "source": "patents/index.html"
   },
   "ar/patents/index.html": {
-    "sha256": "d1b0b37c39a1ceb56898cb699b83526bd3115d006550537180cc6a8e4c01b2a1",
-    "lastmod": "2026-10-25",
+    "sha256": "86445598ba622f83b9178ab2f621bfddf86c808a6bbffa683a97997973328b4a",
+    "lastmod": "2026-12-14",
     "sections": [
       "patents"
     ],
@@ -3919,8 +3919,8 @@
     "source": "patents/index.html"
   },
   "fr/patents/index.html": {
-    "sha256": "e71f5adf436f597cbaed706cf9ebbd852847c5e4bbaa2af267a056fcfac92b13",
-    "lastmod": "2026-10-25",
+    "sha256": "2ce3f52ef242521e67a22af818a1565c3985dfba45fe8a06cc6d4ef57394e30c",
+    "lastmod": "2026-12-14",
     "sections": [
       "patents"
     ],
@@ -3929,8 +3929,8 @@
     "source": "patents/index.html"
   },
   "bn/patents/index.html": {
-    "sha256": "0b3d07e949e5dcd08a27ebe4c073c8bcaf53695da1fb555807c401284112d654",
-    "lastmod": "2026-10-25",
+    "sha256": "7aecb804452c22ae67630a055e6c3925c332e981c46a4e1a2a601ebab59b4047",
+    "lastmod": "2026-12-14",
     "sections": [
       "patents"
     ],
@@ -3939,8 +3939,8 @@
     "source": "patents/index.html"
   },
   "pt/patents/index.html": {
-    "sha256": "ca9fe240d8bbb9d8475267c88aabe33c8959e5fe6d2d641bb79dce85c70a929d",
-    "lastmod": "2026-10-25",
+    "sha256": "980f6e09a843ab4e9f5c887a4a04c5d79fa04442875e76ead08ae0213f49ff21",
+    "lastmod": "2026-12-14",
     "sections": [
       "patents"
     ],
@@ -3949,96 +3949,96 @@
     "source": "patents/index.html"
   },
   "en/projects/index.html": {
-    "sha256": "b71d7df20ffeca1a39e623260481d71e5ee80f92abc5fb42b0c34cf63ecb8979",
-    "lastmod": "2026-10-25",
+    "sha256": "482e98d07403fcd6cc7c4dbdcdf64b05c18956176c83164e7e72109352c43f4e",
+    "lastmod": "2026-12-14",
     "sections": [
       "codes",
       "websites"
     ],
-    "cards": 34,
+    "cards": 0,
     "locale": "en",
     "source": "projects/index.html"
   },
   "zh/projects/index.html": {
-    "sha256": "155c484ad2d3bf1bcae6a40b6c92d1eee6945ef708066ecc17d97857fe35714a",
-    "lastmod": "2026-10-25",
+    "sha256": "c3c60a9d5d71a34345477f021bb3b956c03e334e59fbb0ee3fe87be2a90b2764",
+    "lastmod": "2026-12-14",
     "sections": [
       "codes",
       "websites"
     ],
-    "cards": 34,
+    "cards": 0,
     "locale": "zh",
     "source": "projects/index.html"
   },
   "hi/projects/index.html": {
-    "sha256": "4406252d99be7522eda1694cef136a9cfe0e083852db8845ae999d49cf830fc3",
-    "lastmod": "2026-10-25",
+    "sha256": "f6801ca91c343edb9a32fa2914c193cb263be470f6ccd2c889df7966ebd7c0fd",
+    "lastmod": "2026-12-14",
     "sections": [
       "codes",
       "websites"
     ],
-    "cards": 34,
+    "cards": 0,
     "locale": "hi",
     "source": "projects/index.html"
   },
   "es/projects/index.html": {
-    "sha256": "ebade3a4d04727ae772d7ddd27768fcc9551ceea4c963dfdd8e3af12b0fafff7",
-    "lastmod": "2026-10-25",
+    "sha256": "eb7e521b2e8937f52cff2e3dda5eb399e8176a6da42fcdd7f9f75b3e58cf173e",
+    "lastmod": "2026-12-14",
     "sections": [
       "codes",
       "websites"
     ],
-    "cards": 34,
+    "cards": 0,
     "locale": "es",
     "source": "projects/index.html"
   },
   "ar/projects/index.html": {
-    "sha256": "fdd6803c919835582937425aa619323b17a753f756958eb43869c0bb27d305c8",
-    "lastmod": "2026-10-25",
+    "sha256": "23b205f187f6308251a854664110993e2f47471ba4eb3f23c6b4ff10fe12623b",
+    "lastmod": "2026-12-14",
     "sections": [
       "codes",
       "websites"
     ],
-    "cards": 34,
+    "cards": 0,
     "locale": "ar",
     "source": "projects/index.html"
   },
   "fr/projects/index.html": {
-    "sha256": "d23ef1b15222cfe94d8d572ef2191e697c204a3e12deea85d1e87f5659a45283",
-    "lastmod": "2026-10-25",
+    "sha256": "160a3011409eeecc8909953243387e36ed66446431cd022f8bfab5bff3fabfeb",
+    "lastmod": "2026-12-14",
     "sections": [
       "codes",
       "websites"
     ],
-    "cards": 34,
+    "cards": 0,
     "locale": "fr",
     "source": "projects/index.html"
   },
   "bn/projects/index.html": {
-    "sha256": "aba69e979970d031401afa535ae84f35d9d5f57db377b3e8c21170e3d6663d73",
-    "lastmod": "2026-10-25",
+    "sha256": "5e82237bdd52ca8cd6333f5ce989e94d35f9722f7a6f50dc531a56d5219e3ccc",
+    "lastmod": "2026-12-14",
     "sections": [
       "codes",
       "websites"
     ],
-    "cards": 34,
+    "cards": 0,
     "locale": "bn",
     "source": "projects/index.html"
   },
   "pt/projects/index.html": {
-    "sha256": "d5fcd30152999c29b62d1f82faebcaeaa2cfa0254775195f2e550bfdc6aaa26c",
-    "lastmod": "2026-10-25",
+    "sha256": "8834443368e3b222bd67552e1d61e69e10fb0f61c3413a3f2659ea4d964d3677",
+    "lastmod": "2026-12-14",
     "sections": [
       "codes",
       "websites"
     ],
-    "cards": 34,
+    "cards": 0,
     "locale": "pt",
     "source": "projects/index.html"
   },
   "en/activities/index.html": {
-    "sha256": "9814c00e4963bb6bf38e06423140ab86c5ddd1c7c05ef96b0d6506a15135f252",
-    "lastmod": "2026-10-25",
+    "sha256": "e7b13407efc692c84052b9997428944b8d3e65b5b27aca5cb64b436aa341c074",
+    "lastmod": "2026-12-14",
     "sections": [
       "social"
     ],
@@ -4047,8 +4047,8 @@
     "source": "activities/index.html"
   },
   "zh/activities/index.html": {
-    "sha256": "e5ac0ee2d4c569c9ae84b91473c8df78b36f825c3ce8b797cd0431cd706aeaff",
-    "lastmod": "2026-10-25",
+    "sha256": "20b817ef1a9a0453d463fcb6e2d3ad9690b3407e90173b675a6cc035eb374ae8",
+    "lastmod": "2026-12-14",
     "sections": [
       "social"
     ],
@@ -4057,8 +4057,8 @@
     "source": "activities/index.html"
   },
   "hi/activities/index.html": {
-    "sha256": "933e1661ceb3ffedd285bbea4cf87596bfa4cad62e7e0971be66d923617903fa",
-    "lastmod": "2026-10-25",
+    "sha256": "0c7cbb9d83c9275a967b6e439b015d0be2c565d97c22bd8921418c6fd0a8b461",
+    "lastmod": "2026-12-14",
     "sections": [
       "social"
     ],
@@ -4067,8 +4067,8 @@
     "source": "activities/index.html"
   },
   "es/activities/index.html": {
-    "sha256": "089f7ddabcfed24183464c0e30830c4895815836a267cac8033c9c340ed482e8",
-    "lastmod": "2026-10-25",
+    "sha256": "a801b104f61ab5c65ad0aca85f0e0ff69327b300c7dcf06dbdd7edc74e8fd481",
+    "lastmod": "2026-12-14",
     "sections": [
       "social"
     ],
@@ -4077,8 +4077,8 @@
     "source": "activities/index.html"
   },
   "ar/activities/index.html": {
-    "sha256": "033d43ce51b357d6cd48a81b3211143d615f6d319718e9605bb75c961fcf2203",
-    "lastmod": "2026-10-25",
+    "sha256": "43be83f9ee0eb2ce426739d00e25228f89a0a27cb4b8ccf088f47b21885cf5c8",
+    "lastmod": "2026-12-14",
     "sections": [
       "social"
     ],
@@ -4087,8 +4087,8 @@
     "source": "activities/index.html"
   },
   "fr/activities/index.html": {
-    "sha256": "463c47dd9dabb28e383a1b9e860d06d98f0d367f0406a3e4874625716f8a3d08",
-    "lastmod": "2026-10-25",
+    "sha256": "e77c9519f4aac43218598833e94358a7ad549f2b028a5ef6cc677fb979ebdb18",
+    "lastmod": "2026-12-14",
     "sections": [
       "social"
     ],
@@ -4097,8 +4097,8 @@
     "source": "activities/index.html"
   },
   "bn/activities/index.html": {
-    "sha256": "1a3815074595ca52266800beec3357294c56d57f54148a7e7871f826be9b222e",
-    "lastmod": "2026-10-25",
+    "sha256": "952116bff89e5ac41db49fa2db2cc78edbd55eba36fa1c59ee644c79c1267dd0",
+    "lastmod": "2026-12-14",
     "sections": [
       "social"
     ],
@@ -4107,8 +4107,8 @@
     "source": "activities/index.html"
   },
   "pt/activities/index.html": {
-    "sha256": "0713a8d3e7bf1160856df5f0b8ca208cec3a1bc1d4dccefeccfa3227084ab6b0",
-    "lastmod": "2026-10-25",
+    "sha256": "52ecc9f4be70c0d96bb75409a9e37babdc8864656c1350929d2e7043bef07c1d",
+    "lastmod": "2026-12-14",
     "sections": [
       "social"
     ],
@@ -4117,8 +4117,8 @@
     "source": "activities/index.html"
   },
   "en/memberships/index.html": {
-    "sha256": "f90876969a0abb7e19ee12632046fbd59b4cd19c43719329324bed9af02c68ae",
-    "lastmod": "2026-10-25",
+    "sha256": "e8c7a1d085af0b795601aaf4261e18c02083f7be63d0f569b9d3a8aaca69f658",
+    "lastmod": "2026-12-14",
     "sections": [
       "membership"
     ],
@@ -4127,8 +4127,8 @@
     "source": "memberships/index.html"
   },
   "zh/memberships/index.html": {
-    "sha256": "08be45ed643366d53bd7bf9c3e044a3e73e7445690cab67ccc2bdd9a41a4b30a",
-    "lastmod": "2026-10-25",
+    "sha256": "b0f208f630f48142e2a26cba239e5eb49737002c3174e09fc59ebf72d37ea8dd",
+    "lastmod": "2026-12-14",
     "sections": [
       "membership"
     ],
@@ -4137,8 +4137,8 @@
     "source": "memberships/index.html"
   },
   "hi/memberships/index.html": {
-    "sha256": "b424d360761cf574a0e1e15b90bce8fcfaf8f2fe2fa81573efe37a9cc195e608",
-    "lastmod": "2026-10-25",
+    "sha256": "f24be17501a24f09ce985e9a457a4476c8aa6256df286145e4099818e13f26b4",
+    "lastmod": "2026-12-14",
     "sections": [
       "membership"
     ],
@@ -4147,8 +4147,8 @@
     "source": "memberships/index.html"
   },
   "es/memberships/index.html": {
-    "sha256": "62b6c2465f4bd2ad72d8a405cfb505958032b314c9d961c5e75a8154add61ccb",
-    "lastmod": "2026-10-25",
+    "sha256": "adb711c91f3206de25999d3e139c3bac810a263f4c26d7920cd83d050fb8f96f",
+    "lastmod": "2026-12-14",
     "sections": [
       "membership"
     ],
@@ -4157,8 +4157,8 @@
     "source": "memberships/index.html"
   },
   "ar/memberships/index.html": {
-    "sha256": "ba059f7ab8ea436c76d65d30e815a9307f2f72bbbf2c106a207bfe5b70c15d4e",
-    "lastmod": "2026-10-25",
+    "sha256": "b26132e3002840804acca5c71e1e81e7e45877d5e32798e5aabb0505a2473aef",
+    "lastmod": "2026-12-14",
     "sections": [
       "membership"
     ],
@@ -4167,8 +4167,8 @@
     "source": "memberships/index.html"
   },
   "fr/memberships/index.html": {
-    "sha256": "31114c21360789926fcb01d6a4a7e2bc0d9ceec4ece7fc4a8b5edd7e4f197b44",
-    "lastmod": "2026-10-25",
+    "sha256": "92de1c4ee829bc8640cd2223e92c5080b7bb22e0bef1b1b4ff55ec949f78186c",
+    "lastmod": "2026-12-14",
     "sections": [
       "membership"
     ],
@@ -4177,8 +4177,8 @@
     "source": "memberships/index.html"
   },
   "bn/memberships/index.html": {
-    "sha256": "e43a54b2bb6af79995c021c68e0dc9487578eea5bf180fc5074394772b14d4ac",
-    "lastmod": "2026-10-25",
+    "sha256": "4a970d19e9e3c8d8524714036356a0e20c2a6e7a0a2d52af00f6816f8e096ed1",
+    "lastmod": "2026-12-14",
     "sections": [
       "membership"
     ],
@@ -4187,8 +4187,8 @@
     "source": "memberships/index.html"
   },
   "pt/memberships/index.html": {
-    "sha256": "b2789064a13101ad293a80e26e9970df3cd4672117bcd22ef8a897ef32469987",
-    "lastmod": "2026-10-25",
+    "sha256": "00932cd32d1e74bdb3db93774fc5327067f99e132e0aeb7154095d7fbe38ae66",
+    "lastmod": "2026-12-14",
     "sections": [
       "membership"
     ],
@@ -4197,8 +4197,8 @@
     "source": "memberships/index.html"
   },
   "en/collections/index.html": {
-    "sha256": "0f958d5631bfcdea8e0b647cb4cbea0524b7e18714d6b8902e8deb70f7973040",
-    "lastmod": "2026-10-25",
+    "sha256": "2f34f8e45598e4bc86b39b1dbc403ceb334deac51e1274d46b436006d18c9d23",
+    "lastmod": "2026-12-14",
     "sections": [
       "collections"
     ],
@@ -4207,8 +4207,8 @@
     "source": "collections/index.html"
   },
   "zh/collections/index.html": {
-    "sha256": "7923d7daf7fd707cfa24776fbce7575fe5ecd1fd7d083f8ed75b8ba98d2a8441",
-    "lastmod": "2026-10-25",
+    "sha256": "4b984ec8cbecfed6e847b441ca5d4d541322d2d757be5981ebebf441f8a0df09",
+    "lastmod": "2026-12-14",
     "sections": [
       "collections"
     ],
@@ -4217,8 +4217,8 @@
     "source": "collections/index.html"
   },
   "hi/collections/index.html": {
-    "sha256": "84b26974577044160180e61ab47de6f824d96dc8c34bb56f777392fbb91ca523",
-    "lastmod": "2026-10-25",
+    "sha256": "9474856d9dce71c5a07450214a86330d629ebd0ca42ec608fa7358104fa0681e",
+    "lastmod": "2026-12-14",
     "sections": [
       "collections"
     ],
@@ -4227,8 +4227,8 @@
     "source": "collections/index.html"
   },
   "es/collections/index.html": {
-    "sha256": "0aab284d95c124620c8db570d9e2171817f86391f4f7cdca74089bd3b29f8643",
-    "lastmod": "2026-10-25",
+    "sha256": "efb1f72a13832481dc37dd83b557a660aaf9bffe7d5a55154d9ff3d0df7019b6",
+    "lastmod": "2026-12-14",
     "sections": [
       "collections"
     ],
@@ -4237,8 +4237,8 @@
     "source": "collections/index.html"
   },
   "ar/collections/index.html": {
-    "sha256": "236e2f90e0b815536d79a5824c294f43ae5cef5f9fa889c1d01bf49456a492c9",
-    "lastmod": "2026-10-25",
+    "sha256": "d70c8eef9daa0859954135e2ebbbe7c00d7c5f0adb60a7ac79508060ef16fb58",
+    "lastmod": "2026-12-14",
     "sections": [
       "collections"
     ],
@@ -4247,8 +4247,8 @@
     "source": "collections/index.html"
   },
   "fr/collections/index.html": {
-    "sha256": "ae641a3091ffd0bc32fc6eccbeabf957abcc4da4541b3a142d2ff81e539a8704",
-    "lastmod": "2026-10-25",
+    "sha256": "181f5409fc9535971c62f34528843a35d0fa4783c82864c72390f462410432f6",
+    "lastmod": "2026-12-14",
     "sections": [
       "collections"
     ],
@@ -4257,8 +4257,8 @@
     "source": "collections/index.html"
   },
   "bn/collections/index.html": {
-    "sha256": "d6fe33ee7b40a3cdc6ac4de2345278c75ac4d2e0aed404ab022398ae9c67f1fd",
-    "lastmod": "2026-10-25",
+    "sha256": "c90e4182000923cc3efa2fc673760bc99750298425f2d4822677aa302108ca83",
+    "lastmod": "2026-12-14",
     "sections": [
       "collections"
     ],
@@ -4267,8 +4267,8 @@
     "source": "collections/index.html"
   },
   "pt/collections/index.html": {
-    "sha256": "c54237a4b6077250232144d4557fb9742ed836b204523d6a55ece68da4b311ee",
-    "lastmod": "2026-10-25",
+    "sha256": "7da257cefe41382b0f71dfc5461ba74a80870cdb76a9ab217bc3988ba17e14e0",
+    "lastmod": "2026-12-14",
     "sections": [
       "collections"
     ],
@@ -4277,8 +4277,8 @@
     "source": "collections/index.html"
   },
   "en/contact/index.html": {
-    "sha256": "54764379ef9ea5079a6ed32549555b1acaac08e1e0aba6541e2a981e7de60d20",
-    "lastmod": "2026-10-25",
+    "sha256": "edbebac090f46e5613f2d917a712560a04d6e19de1f8163677a5d8369ab14c21",
+    "lastmod": "2026-12-14",
     "sections": [
       "contact"
     ],
@@ -4287,8 +4287,8 @@
     "source": "contact/index.html"
   },
   "zh/contact/index.html": {
-    "sha256": "520d47989feb712cff689201919135a46f1b0c698d49d4f3f8ddfd2a7f1de553",
-    "lastmod": "2026-10-25",
+    "sha256": "b5453d0a3f186a639c5c42674de8a515372c9b9565090a15a83d37db9917a3be",
+    "lastmod": "2026-12-14",
     "sections": [
       "contact"
     ],
@@ -4297,8 +4297,8 @@
     "source": "contact/index.html"
   },
   "hi/contact/index.html": {
-    "sha256": "9e18a589a06efec3ecb23f58e0d14c7e3fe79546af5e37265b757d47f7f18ba2",
-    "lastmod": "2026-10-25",
+    "sha256": "3558e3b4b6d6325f6269ce3cbaa10a7689c15dc983bc2de8bdc19052d5de2e0b",
+    "lastmod": "2026-12-14",
     "sections": [
       "contact"
     ],
@@ -4307,8 +4307,8 @@
     "source": "contact/index.html"
   },
   "es/contact/index.html": {
-    "sha256": "7c613e79834c63090a035202700e0e23e8d1cd7344415eea1c6435eb5e7ffb2b",
-    "lastmod": "2026-10-25",
+    "sha256": "d2da3e60bd95606557a621d92eb002639f7bfd594a26ca66aa772cfe55d2ee6b",
+    "lastmod": "2026-12-14",
     "sections": [
       "contact"
     ],
@@ -4317,8 +4317,8 @@
     "source": "contact/index.html"
   },
   "ar/contact/index.html": {
-    "sha256": "7964b5237f871dd297ae44bb37ff98d0491437fb6a4116d3f5db450ed6e8c586",
-    "lastmod": "2026-10-25",
+    "sha256": "104058d8610ff01d46605dd79e0aa110e650b0e6aae78680cd1781375d4c674f",
+    "lastmod": "2026-12-14",
     "sections": [
       "contact"
     ],
@@ -4327,8 +4327,8 @@
     "source": "contact/index.html"
   },
   "fr/contact/index.html": {
-    "sha256": "dcebb92196835bf4bc766d076a50fda8870e4692212c9a701e980830d24d1242",
-    "lastmod": "2026-10-25",
+    "sha256": "a26709aea430c490b74c554124a881c711c7250df8f0261181299683e38fea8f",
+    "lastmod": "2026-12-14",
     "sections": [
       "contact"
     ],
@@ -4337,8 +4337,8 @@
     "source": "contact/index.html"
   },
   "bn/contact/index.html": {
-    "sha256": "8c5df3d9b89418ad66170bb326d56a9b90181018a36fcd3f9bab94f508f7bf9f",
-    "lastmod": "2026-10-25",
+    "sha256": "e7730c796d8ee0789cdf3176a8cb6ebbd0b7e5365ab4b790f005e9cae0f82273",
+    "lastmod": "2026-12-14",
     "sections": [
       "contact"
     ],
@@ -4347,8 +4347,8 @@
     "source": "contact/index.html"
   },
   "pt/contact/index.html": {
-    "sha256": "4da29724c5c3384bdf365c0c706f9cdbd1590acb1b2cf60853b8f2429b74d79c",
-    "lastmod": "2026-10-25",
+    "sha256": "74058f29d447d1be81cd79772851e989c0e4d07e784166be982346a53bd1507c",
+    "lastmod": "2026-12-14",
     "sections": [
       "contact"
     ],
@@ -4357,8 +4357,8 @@
     "source": "contact/index.html"
   },
   "en/privacy.html": {
-    "sha256": "a2204abb40e7f3f1a8e3c08cda25220f473c247c86869f1c58160a4c8996644f",
-    "lastmod": "2026-10-25",
+    "sha256": "e8fe03f8b068a3c2ca3e0879c3187b825e271edc148826fa57b1c8246ca114a1",
+    "lastmod": "2026-12-14",
     "sections": [
       "privacy"
     ],
@@ -4367,8 +4367,8 @@
     "source": "privacy.html"
   },
   "zh/privacy.html": {
-    "sha256": "ee04b121ed9d8f3a95759e7a487f94e61c57d5832b2b444c5e2eddcd26f69f6f",
-    "lastmod": "2026-10-25",
+    "sha256": "0c7b292d71a5ebe2f34485208f8bbc569744840ad8fe533988c879b064f3667a",
+    "lastmod": "2026-12-14",
     "sections": [
       "privacy"
     ],
@@ -4377,8 +4377,8 @@
     "source": "privacy.html"
   },
   "hi/privacy.html": {
-    "sha256": "6b581c5ef3c905f0b63ca3114b3154583dc64b8df7ec7a8a7297517a00bb3b33",
-    "lastmod": "2026-10-25",
+    "sha256": "6a23cdb3794525292923f27672c0558304306397886df955f99e453d7a0c5e04",
+    "lastmod": "2026-12-14",
     "sections": [
       "privacy"
     ],
@@ -4387,8 +4387,8 @@
     "source": "privacy.html"
   },
   "es/privacy.html": {
-    "sha256": "bdf657b3e11736e69ff71d2f519f5b36d9937d7b23e9830d2ad682456f55b15d",
-    "lastmod": "2026-10-25",
+    "sha256": "4b0856bb2ea0af21781538f7a50dcc82960ad9523d71fdc33d96e4bd86254d2e",
+    "lastmod": "2026-12-14",
     "sections": [
       "privacy"
     ],
@@ -4397,8 +4397,8 @@
     "source": "privacy.html"
   },
   "ar/privacy.html": {
-    "sha256": "8f9f8e2b48cd0001fcef1c44937b5a94714981d3b7249307221b061b06f28b18",
-    "lastmod": "2026-10-25",
+    "sha256": "aaa8b297982e770bf3ae8b2635abeb04ab528a587440c22a96d237db3dc21b4b",
+    "lastmod": "2026-12-14",
     "sections": [
       "privacy"
     ],
@@ -4407,8 +4407,8 @@
     "source": "privacy.html"
   },
   "fr/privacy.html": {
-    "sha256": "79b8b4256d60128a61b2af89e8e69b14314fe0d67cf278eeebefdde0a8c5732f",
-    "lastmod": "2026-10-25",
+    "sha256": "d3aa03b0b4928d7e8f00f6aa9c941a09e14e187a3c7449290259f509512476e9",
+    "lastmod": "2026-12-14",
     "sections": [
       "privacy"
     ],
@@ -4417,8 +4417,8 @@
     "source": "privacy.html"
   },
   "bn/privacy.html": {
-    "sha256": "1ab6cd957d75951727ced0b99f34a30dc652e729692d1eff7105b71d95817630",
-    "lastmod": "2026-10-25",
+    "sha256": "7cc11c7632fd0c56ff307d6bc36cae1f08045baee95625578dc995ec37d2155f",
+    "lastmod": "2026-12-14",
     "sections": [
       "privacy"
     ],
@@ -4427,8 +4427,8 @@
     "source": "privacy.html"
   },
   "pt/privacy.html": {
-    "sha256": "a20a788c14b27740c2f796a9d95a28498f77fe219733a4ded7934b602bba2ffe",
-    "lastmod": "2026-10-25",
+    "sha256": "6257d9410fc2f410eda801b52358b305e9d8fd7b4eae9e8853051f3ba4602cde",
+    "lastmod": "2026-12-14",
     "sections": [
       "privacy"
     ],

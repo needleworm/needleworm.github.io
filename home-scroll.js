@@ -12,6 +12,11 @@ function setupHomeScroll() {
     const label = link.querySelector('.next-page-label');
     const description = panel.querySelector('.mobile-next-description');
     const visited = new Set([siteLocalePath('/'), siteLocalePath('/media/')]);
+    const previews = new Map();
+    const moreLabel = {
+        ko: '더 보기', en: 'Show more', zh: '查看更多', hi: 'और देखें', es: 'Ver más',
+        ar: 'عرض المزيد', fr: 'Voir plus', bn: 'আরও দেখুন', pt: 'Ver mais',
+    }[siteLocale()];
     let failed = false;
     let finished = false;
     let scheduled = false;
@@ -53,6 +58,46 @@ function setupHomeScroll() {
         window.requestAnimationFrame(check);
     }
 
+    function renderPreview({ list, items, button, expanded }) {
+        const columns = list.matches('tbody') ? 1 : Math.max(1,
+            getComputedStyle(list).gridTemplateColumns.split(/\s+/).length);
+        const available = items.filter(item => !item.hidden);
+        const folded = new Set(expanded ? [] : available.slice(3 * columns));
+        items.forEach(item => item.classList.toggle('home-list-folded', folded.has(item)));
+        button.hidden = folded.size === 0;
+    }
+
+    function setupPreviews(scope) {
+        scope.querySelectorAll('.bookContainer, .websitesContainer, .lecturesContainer, .codesContainer, .projectContainer, .donation-table tbody').forEach(list => {
+            const table = list.matches('tbody');
+            const items = Array.from(list.children).filter(item => item.matches(table ? 'tr'
+                : '.singleBookContainer, .singleLectureContainer, .singleProjectContainer'));
+            if (items.length <= 3) return;
+            if (!list.id) list.id = `home-list-${previews.size + 1}`;
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'home-list-more';
+            button.textContent = moreLabel;
+            button.setAttribute('aria-controls', list.id);
+            const preview = { list, items, button, expanded: false };
+            previews.set(list, preview);
+            renderPreview(preview);
+            (table ? list.closest('.donation-table-wrap') : list).after(button);
+            button.addEventListener('click', () => {
+                const first = items.find(item => item.classList.contains('home-list-folded'));
+                preview.expanded = true;
+                renderPreview(preview);
+                if (first) {
+                    const focus = first.querySelector('h3, h4, h5, th') || first;
+                    focus.setAttribute('tabindex', '-1');
+                    focus.focus({ preventScroll: true });
+                    first.scrollIntoView({ block: 'nearest' });
+                }
+                document.dispatchEvent(new CustomEvent('site:content-resized'));
+            });
+        });
+    }
+
     function prepareSection(page, destination) {
         const source = page.getElementById('main-content');
         const key = page.body.dataset.page;
@@ -68,6 +113,7 @@ function setupHomeScroll() {
         for (const child of source.children) section.append(document.importNode(child, true));
         // Imported content never executes scripts or brings another header/footer.
         section.querySelectorAll('script').forEach(script => script.remove());
+        section.querySelector(':scope > .group-header .sub-nav-pills')?.remove();
 
         // Some standalone pages share wrapper IDs. Keep anchors and labels valid.
         const renamed = new Map();
@@ -139,6 +185,7 @@ function setupHomeScroll() {
             }
             // Page-specific controls must also work when reached by scrolling.
             enhanceStreamSection(section);
+            setupPreviews(section);
             document.dispatchEvent(new CustomEvent('site:section-added', { detail: { section } }));
         } catch {
             failed = true;
@@ -197,10 +244,20 @@ function setupHomeScroll() {
     observer?.observe(panel);
     // Scrolling also handles short pages that leave the observer intersecting.
     window.addEventListener('scroll', scheduleCheck, { passive: true });
-    window.addEventListener('resize', scheduleCheck, { passive: true });
+    window.addEventListener('resize', () => {
+        previews.forEach(renderPreview);
+        scheduleCheck();
+    }, { passive: true });
     window.addEventListener('pageshow', scheduleCheck);
     document.addEventListener('visibilitychange', scheduleCheck);
     document.addEventListener('site:content-resized', scheduleCheck);
+    document.addEventListener('site:list-filtered', event => {
+        const preview = previews.get(event.detail.list);
+        if (!preview) return;
+        preview.expanded = false;
+        renderPreview(preview);
+        scheduleCheck();
+    });
     window.addEventListener('online', () => { if (failed) { failed = false; render(); scheduleCheck(); } });
     retry.addEventListener('click', advance);
     link.addEventListener('click', event => {
@@ -209,6 +266,7 @@ function setupHomeScroll() {
         advance();
     });
 
+    setupPreviews(main);
     render();
     scheduleCheck();
 }

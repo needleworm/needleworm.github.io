@@ -190,7 +190,10 @@ def lecture_sections(source):
 
 
 def section_html(key, source):
-    if key == 'lectures':
+    if key == 'websites':
+        # Preserve the disabled list in the source; keep the generated page compact.
+        source = re.sub(r'<!--[\s\S]*?-->', '', source).strip()
+    elif key == 'lectures':
         source = lecture_sections(source)
     elif key.startswith('courses-'):
         spans = sorted(Blocks(source).cards)
@@ -321,7 +324,11 @@ def home_hero(counts):
 
 def home_directory(pages, counts):
     items = [('books','저서','AI부터 업무 자동화까지, 책으로 만나는 이야기',counts['books']), ('lectures','강의·교육','기업·공공기관·교육기관의 강의와 출강 이력',counts['lectures']), ('media','방송·인터뷰','영상으로 만나는 AI와 기술 이야기',counts['media']), ('news','언론 보도','언론에 소개된 연구, 저서와 활동',counts['news']), ('papers','논문·연구','인공지능과 데이터, 기술을 탐구한 기록',counts['papers']), ('projects','개발 프로젝트','공개 소프트웨어와 직접 만든 웹 도구',counts['websites'])]
-    return '<section class="section-group home-directory" aria-labelledby="directory-title"><div class="group-header"><h2 id="directory-title" class="group-title">Explore</h2><p class="group-desc">책과 강의, 연구와 개발</p></div><div class="grid-container">' + ''.join(f'<a class="singleWebsiteCard directory-card" href="{path(pages[key])}"><h3>{title}</h3><p>{desc}</p><span class="directory-link">전체 {count}건 보기 <span aria-hidden="true">→</span></span></a>' for key, title, desc, count in items) + '</div></section>'
+    return '<section class="section-group home-directory" aria-labelledby="directory-title"><div class="group-header"><h2 id="directory-title" class="group-title">Explore</h2><p class="group-desc">책과 강의, 연구와 개발</p></div><div class="grid-container">' + ''.join(
+        f'<a class="singleWebsiteCard directory-card" href="{path(pages[key])}"><h3>{title}</h3><p>{desc}</p><span class="directory-link">'
+        + (f'전체 {count}건 보기' if count else '프로젝트 보기')
+        + ' <span aria-hidden="true">→</span></span></a>'
+        for key, title, desc, count in items) + '</div></section>'
 
 
 def home_first_section(page, source):
@@ -372,6 +379,8 @@ def build(check=False, prepare_locales=False):
                       ('home-scroll.js', '<script src="/{}?v={}" defer></script>')]:
         version = sha256((ROOT / name).read_bytes()).hexdigest()[:12]
         home_assets.append(tag.format(name, version))
+    section_style = sha256((ROOT / 'section-layout.css').read_bytes()).hexdigest()[:12]
+    section_head = f'<link rel="stylesheet" href="/section-layout.css?v={section_style}">'
     manifest_path = ROOT / 'content/build-manifest.json'
     previous = json.loads(manifest_path.read_text(encoding='utf8')) if manifest_path.exists() else {}
     manifest, outputs = {}, {}
@@ -411,7 +420,7 @@ def build(check=False, prepare_locales=False):
         values = {
             **asset_versions,
             'TITLE': escape(page['title']),
-            'LANG': 'ko', 'EXTRA_HEAD': '\n'.join(home_assets) if page['key'] == 'home' else '',
+            'LANG': 'ko', 'EXTRA_HEAD': '\n'.join([section_head, *home_assets]) if page['key'] == 'home' else section_head,
             'OG_TYPE': 'website', 'OG_LOCALE': 'ko_KR',
             'OG_IMAGE': 'https://cdn.jsdelivr.net/gh/needleworm/needleworm.github.io@9a7f553312705d9178fbdb73676d681727aa85ac/src/images/bookcovers.webp',
             'DESCRIPTION': escape(page['description'], quote=True),

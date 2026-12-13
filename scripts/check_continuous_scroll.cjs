@@ -30,12 +30,23 @@ function element() {
         setAttribute(name, value) { this[name] = value; },
         getAttribute(name) { return this[name] ?? null; },
         querySelector: () => null, querySelectorAll: () => [],
+        matches: () => false,
     });
 }
-function fixture({ mobile = true, home = false, locale = null, messages = {} } = {}) {
+function fixture({ mobile = true, home = false, locale = null, messages = {}, preview = false } = {}) {
     const raf = [], timers = new Map(), requests = [], enhanced = [];
     const body = element(), main = element(), panel = element(), label = element(), description = element(), hint = element(), link = element();
     const directory = element(), menu = element();
+    const grid = element();
+    grid.columns = '120px 120px';
+    grid.children = Array.from({ length: 10 }, () => {
+        const card = element();
+        card.matches = () => true;
+        card.focus = () => {};
+        card.scrollIntoView = () => {};
+        return card;
+    });
+    grid.after = button => { grid.more = button; };
     body.dataset.page = home ? 'home' : 'books';
     if (locale) body.dataset.locale = locale;
     const prefix = locale && locale !== 'ko' ? '/' + locale : '';
@@ -44,6 +55,7 @@ function fixture({ mobile = true, home = false, locale = null, messages = {} } =
     panel.before = main.append;
     main.querySelector = selector => selector === '.home-directory' ? directory
         : main.children.find(child => child.dataset.page === selector.split('"')[1]);
+    main.querySelectorAll = () => preview ? [grid] : [];
     panel.top = 10000;
     panel.getBoundingClientRect = () => ({ top: panel.top });
     panel.querySelector = selector => selector === '.mobile-next-hint' ? hint : description;
@@ -83,6 +95,7 @@ function fixture({ mobile = true, home = false, locale = null, messages = {} } =
     let timerId = 0;
     const context = vm.createContext({
         window, document, URL, fetch, DOMParser, IntersectionObserver, AbortController,
+        getComputedStyle: list => ({ gridTemplateColumns: list.columns }),
         CustomEvent: class { constructor(type, options = {}) { this.type = type; this.detail = options.detail; } },
         setTimeout(fn) { timers.set(++timerId, fn); return timerId; },
         clearTimeout(id) { timers.delete(id); },
@@ -101,11 +114,27 @@ function fixture({ mobile = true, home = false, locale = null, messages = {} } =
         requests.at(-1).resolve({ ok: true, redirected: false, text: async () => JSON.stringify(data), ...response });
         await flush();
     }
-    return { body, main, panel, link, hint, media, window, document, directory, menu, requests, enhanced, observer, timers, controller, flush, near, respond };
+    return { body, main, panel, link, hint, media, window, document, directory, menu, grid, requests, enhanced, observer, timers, controller, flush, near, respond };
 }
 
 const tests = [];
 const test = (name, run) => tests.push([name, run]);
+test('home previews keep three rows at every width and expand the entire filtered list', async () => {
+    const f = fixture({ home: true, preview: true });
+    const visible = () => f.grid.children.filter(card => !card.hidden && !card.classList.contains('home-list-folded')).length;
+    assert.equal(visible(), 6);
+    assert.equal(f.grid.more.textContent, '더 보기');
+    f.grid.columns = '220px';
+    f.window.emit('resize');
+    assert.equal(visible(), 3);
+    f.grid.more.emit('click');
+    assert.equal(visible(), 10);
+    assert.equal(f.grid.more.hidden, true);
+    f.grid.children[0].hidden = true;
+    f.document.emit('site:list-filtered', { detail: { list: f.grid } });
+    assert.equal(visible(), 3);
+    assert.equal(f.grid.more.hidden, false);
+});
 test('localized home appends the same language and preserves its address', async () => {
     const f = fixture({ home: true, locale: 'en', messages: { streamLoading: 'Loading {label}…' } });
     await f.near();

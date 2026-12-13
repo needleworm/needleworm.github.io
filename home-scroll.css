@@ -3,3 +3,25 @@ body.home-page { overflow-x: clip !important; }
 .home-page .stream-page[data-page="media"] { margin-top: 0; padding-top: 2.5rem; border-top: 0; }
 .home-page #main-content .home-directory { display: block; }
 .home-page #main-content .home-directory[hidden], .home-stream-pending .site-footer { display: none; }
+.home-page .stream-page .mobile-list-controls { display: none; }
+.home-page.full-content .stream-page .mobile-list-folded:not([hidden], .home-list-folded) { display: flex !important; }
+.home-page.full-content .stream-page tr.mobile-list-folded:not([hidden], .home-list-folded) { display: table-row !important; }
+.home-page.full-content .stream-page .home-list-folded { display: none !important; }
+.home-page .stream-page :is(.singleBookContainer, .singleLectureContainer, .singleProjectContainer, .donation-table tr) {
+    scroll-margin-top: calc(var(--nav-height) + 1rem);
+}
+.home-list-more {
+    display: block;
+    min-height: 44px;
+    margin: .875rem auto 0;
+    padding: .25rem .875rem;
+    border: 0;
+    background: transparent;
+    color: var(--primary-color);
+    font: inherit;
+    font-size: .85rem;
+    text-decoration: underline;
+    text-underline-offset: .18em;
+    cursor: pointer;
+}
+.home-list-more[hidden] { display: none; }

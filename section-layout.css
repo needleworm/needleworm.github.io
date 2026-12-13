@@ -1,0 +1,26 @@
+@media (min-width: 1101px) {
+    .static-site #nav-links, .static-site #nav-links > li { display: flex; align-items: center; }
+    .static-site #nav-links > li { height: auto; }
+    .static-site #nav-links .nav-main-link { display: inline-flex; align-items: center; min-height: 44px; line-height: 1.25; }
+    .static-site #nav-links .nav-link::after { bottom: .35rem; }
+    .static-site #nav-links .btn-contact:hover { transform: none; }
+}
+/* Compact paper-card actions. The link names and tooltips stay on the controls. */
+.static-site #tab-papers .gitIcons { flex-wrap: nowrap; gap: clamp(.3rem, .6vw, .75rem); padding-inline: .4rem; }
+#tab-papers .gitIcons > :is(a, .citation) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+#tab-papers .gitIcons > a:not([href^="https://doi.org/"]):not([href*="kci.go.kr"]) .paper-action-label,
+#tab-papers .gitIcons > a[download] .paper-action-label { display: none; }
+.project-github { display: flex; justify-content: center; }
+.project-github .pill-btn { display: inline-flex; align-items: center; gap: .55rem; margin-top: .75rem; }
+@media (max-width: 768px) {
+    .static-site #tab-papers .gitIcons { gap: .3rem; }
+}
+@media (min-width: 769px) and (max-width: 1100px) {
+    #tab-papers .gitIcons:has(> :nth-child(6)) > a .paper-action-label { display: none; }
+}
