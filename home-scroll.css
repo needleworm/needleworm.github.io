@@ -1,0 +1,5 @@
+body.home-page { overflow-x: clip !important; }
+.home-page :is(.stream-page, #home-about) { scroll-margin-top: var(--nav-height); }
+.home-page .stream-page[data-page="media"] { margin-top: 0; padding-top: 2.5rem; border-top: 0; }
+.home-page #main-content .home-directory { display: block; }
+.home-page #main-content .home-directory[hidden], .home-stream-pending .site-footer { display: none; }

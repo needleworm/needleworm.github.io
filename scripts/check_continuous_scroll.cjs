@@ -7,6 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const source = fs.readFileSync(path.join(__dirname, '..', 'continuous-scroll.js'), 'utf8');
+const homeSource = fs.readFileSync(path.join(__dirname, '..', 'home-scroll.js'), 'utf8');
 const runtime = fs.readFileSync(path.join(__dirname, '..', 'script.js'), 'utf8');
 
 function surface() {
@@ -34,21 +35,29 @@ function element() {
 function fixture({ mobile = true, home = false, locale = null, messages = {} } = {}) {
     const raf = [], timers = new Map(), requests = [], enhanced = [];
     const body = element(), main = element(), panel = element(), label = element(), description = element(), hint = element(), link = element();
+    const directory = element(), menu = element();
     body.dataset.page = home ? 'home' : 'books';
     if (locale) body.dataset.locale = locale;
     const prefix = locale && locale !== 'ko' ? '/' + locale : '';
     main.append(element());
     main.append = child => { main.children.push(child); panel.top += 6000; };
+    panel.before = main.append;
+    main.querySelector = selector => selector === '.home-directory' ? directory
+        : main.children.find(child => child.dataset.page === selector.split('"')[1]);
     panel.top = 10000;
     panel.getBoundingClientRect = () => ({ top: panel.top });
     panel.querySelector = selector => selector === '.mobile-next-hint' ? hint : description;
-    link.href = home ? 'https://example.test/books/' : 'https://example.test/media/';
+    link.href = 'https://example.test' + (home ? prefix + '/books/' : '/media/');
+    link.closest = () => panel;
+    panel.classList.add = name => panel.classList.toggle(name, true);
     link.querySelector = () => label;
     label.textContent = 'Media';
     const document = Object.assign(surface(), {
         body, visibilityState: 'visible',
         baseURI: 'https://example.test' + prefix + '/', documentElement: { lang: locale || 'ko' },
-        getElementById: id => id === 'main-content' ? main : id === 'site-i18n' ? { textContent: JSON.stringify(messages) } : null,
+        getElementById: id => ({ 'main-content': main, 'home-next-link': link, 'nav-links': menu,
+            'site-i18n': { textContent: JSON.stringify(messages) } })[id] || null,
+        querySelector: selector => selector === '.navbar' ? menu : null,
         createElement: element, importNode: () => element(),
     });
     const media = { matches: mobile };
@@ -79,18 +88,20 @@ function fixture({ mobile = true, home = false, locale = null, messages = {} } =
         clearTimeout(id) { timers.delete(id); },
         link, panel, mobile: media, enhance: section => enhanced.push(section),
     });
-    if (locale) vm.runInContext(runtime, context);
-    vm.runInContext(source, context);
-    const controller = vm.runInContext('setupMobileContinuousScroll({link, panel, mobile, enhance})', context);
+    if (locale || home) vm.runInContext(runtime, context);
+    vm.runInContext(home ? homeSource : source, context);
+    const controller = home
+        ? vm.runInContext('enhanceStreamSection = enhance; setupHomeScroll()', context)
+        : vm.runInContext('setupMobileContinuousScroll({link, panel, mobile, enhance})', context);
     async function flush() {
-        for (let i = 0; i < 5; i++) { while (raf.length) raf.shift()(); await Promise.resolve(); }
+        for (let i = 0; i < 12; i++) { while (raf.length) raf.shift()(); await Promise.resolve(); }
     }
     async function near() { panel.top = 1800; window.emit('scroll'); await flush(); }
     async function respond(data = { key: 'media', next: '/news/' }, response = {}) {
         requests.at(-1).resolve({ ok: true, redirected: false, text: async () => JSON.stringify(data), ...response });
         await flush();
     }
-    return { body, main, panel, link, hint, media, window, document, requests, enhanced, observer, timers, controller, flush, near, respond };
+    return { body, main, panel, link, hint, media, window, document, directory, menu, requests, enhanced, observer, timers, controller, flush, near, respond };
 }
 
 const tests = [];
@@ -168,11 +179,33 @@ test('a collapsed or expanded list rechecks the next section without requiring a
     await f.flush();
     assert.equal(f.requests.length, 1, 'do not duplicate the pending request');
 });
-test('home starts after its existing Media, then follows Books and Lectures', async () => {
-    const f = fixture({ home: true }); await f.near(); await f.respond({ key: 'books', next: '/lectures/' });
+test('desktop home streams Books and Lectures after Media and reveals Explore at the end', async () => {
+    const f = fixture({ home: true, mobile: false });
+    assert.equal(f.directory.hidden, true);
+    await f.near(); await f.respond({ key: 'books', next: '/lectures/' });
     await f.near(); await f.respond({ key: 'lectures', next: '/courses/online/' });
     assert.deepEqual(f.requests.map(r => r.url), ['https://example.test/books/', 'https://example.test/lectures/']);
     assert.equal(f.link.href, 'https://example.test/courses/online/');
+    assert.equal(f.window.location.href, 'https://example.test/');
+    assert.equal(f.directory.hidden, true);
+    await f.near(); await f.respond({ key: 'contact' });
+    assert.equal(f.directory.hidden, false);
+});
+test('home menu shares a pending section request and scrolls without changing the URL', async () => {
+    const f = fixture({ home: true, mobile: false });
+    const target = { dataset: { navPage: 'books' }, href: 'https://example.test/books/' };
+    let prevented = false;
+    f.document.addEventListener('site:section-added', ({ detail: { section } }) => {
+        section.focus = () => {};
+        section.scrollIntoView = () => { section.didScroll = true; };
+    });
+    await f.near();
+    f.menu.emit('click', { target: { closest: () => target }, button: 0, stopPropagation() {},
+        preventDefault() { prevented = true; } });
+    await f.respond({ key: 'books', next: '/lectures/' });
+    assert.equal(prevented, true);
+    assert.equal(f.requests.length, 1);
+    assert.equal(f.main.children[1].didScroll, true);
     assert.equal(f.window.location.href, 'https://example.test/');
 });
 test('last section ends the stream and reveals the sole existing footer', async () => {

@@ -293,16 +293,14 @@ def mobile_next_page(page, pages):
     index = next((i for i, item in enumerate(ordered) if item['key'] == page['key']), None)
     if index is None or index == len(ordered) - 1:
         return ''
-    destination = ordered[index + 1]
+    # Media is already present on the home page.
+    destination = pages['books'] if page['key'] == 'home' else ordered[index + 1]
     label = destination['label']
     if destination['group'] == 'courses':
         label = 'Courses · ' + label
-    mobile_destination = pages['books'] if page['key'] == 'home' else None
-    mobile_attrs = (f' data-mobile-href="{path(mobile_destination)}"'
-        f' data-mobile-label="{escape(mobile_destination["label"], quote=True)}"'
-        f' data-mobile-heading="{escape(mobile_destination["heading"], quote=True)}"') if mobile_destination else ''
+    link_id = 'home-next-link' if page['key'] == 'home' else 'mobile-next-link'
     return ('<nav class="mobile-next-page" aria-label="다음 페이지">'
-        f'<a class="mobile-next-link" id="mobile-next-link" rel="next" href="{path(destination)}"{mobile_attrs}>'
+        f'<a class="mobile-next-link" id="{link_id}" rel="next" href="{path(destination)}">'
         '<span class="mobile-next-eyebrow">다음 페이지</span>'
         f'<strong><span class="next-page-label">{escape(label)}</span><span aria-hidden="true">↑</span></strong>'
         '<span class="mobile-next-description">' + escape(destination['heading']) + '</span>'
@@ -326,10 +324,10 @@ def home_directory(pages, counts):
     return '<section class="section-group home-directory" aria-labelledby="directory-title"><div class="group-header"><h2 id="directory-title" class="group-title">Explore</h2><p class="group-desc">책과 강의, 연구와 개발</p></div><div class="grid-container">' + ''.join(f'<a class="singleWebsiteCard directory-card" href="{path(pages[key])}"><h3>{title}</h3><p>{desc}</p><span class="directory-link">전체 {count}건 보기 <span aria-hidden="true">→</span></span></a>' for key, title, desc, count in items) + '</div></section>'
 
 
-def home_mobile_section(page, source):
-    """Use the first content page in the mobile home flow, with no copy to sync."""
+def home_first_section(page, source):
+    """Use the canonical Media content as the first section in the home stream."""
     subtitle = page.get('subtitle', page['heading'])
-    return (f'<section class="section-group home-section-mobile" data-page="{page["key"]}" aria-labelledby="home-section-title">'
+    return (f'<section class="stream-page" data-page="{page["key"]}" aria-labelledby="home-section-title">'
         f'<header class="group-header"><h2 id="home-section-title" class="group-title">{escape(page["label"])}</h2>'
         f'<p class="group-desc">{escape(subtitle)}</p></header>'
         + section_html(page['key'], source) + '</section>')
@@ -369,6 +367,11 @@ def build(check=False, prepare_locales=False):
         'LOCALE_ROUTING_VERSION': 'locale-routing.js'
     }.items()}
     reader_version = sha256((ROOT / 'paper-reader.js').read_text(encoding='utf8').encode('utf8')).hexdigest()[:12]
+    home_assets = []
+    for name, tag in [('home-scroll.css', '<link rel="stylesheet" href="/{}?v={}">'),
+                      ('home-scroll.js', '<script src="/{}?v={}" defer></script>')]:
+        version = sha256((ROOT / name).read_bytes()).hexdigest()[:12]
+        home_assets.append(tag.format(name, version))
     manifest_path = ROOT / 'content/build-manifest.json'
     previous = json.loads(manifest_path.read_text(encoding='utf8')) if manifest_path.exists() else {}
     manifest, outputs = {}, {}
@@ -380,8 +383,9 @@ def build(check=False, prepare_locales=False):
         if wrapper:
             body = f'<div id="{wrapper}">{body}</div>'
         if page['key'] == 'home':
-            body = ('<div class="section-group"><header class="group-header"><h2 class="group-title">About</h2></header>'
-                + body + '</div>' + home_directory(pages, view_counts) + home_mobile_section(pages['media'], views['media']))
+            body = ('<section class="section-group" id="home-about"><header class="group-header"><h2 class="group-title">About</h2></header>'
+                + body + '</section>' + home_first_section(pages['media'], views['media'])
+                + mobile_next_page(page, pages) + home_directory(pages, view_counts))
             hero = home_hero(counts)
             page_header = ''
         else:
@@ -407,7 +411,8 @@ def build(check=False, prepare_locales=False):
         values = {
             **asset_versions,
             'TITLE': escape(page['title']),
-            'LANG': 'ko', 'EXTRA_HEAD': '', 'OG_TYPE': 'website', 'OG_LOCALE': 'ko_KR',
+            'LANG': 'ko', 'EXTRA_HEAD': '\n'.join(home_assets) if page['key'] == 'home' else '',
+            'OG_TYPE': 'website', 'OG_LOCALE': 'ko_KR',
             'OG_IMAGE': 'https://cdn.jsdelivr.net/gh/needleworm/needleworm.github.io@9a7f553312705d9178fbdb73676d681727aa85ac/src/images/bookcovers.webp',
             'DESCRIPTION': escape(page['description'], quote=True),
             'URL': url,
@@ -419,7 +424,7 @@ def build(check=False, prepare_locales=False):
             'HERO': hero,
             'MAIN': body,
             'FOOTER_LINKS': footer_links(pages),
-            'MOBILE_NEXT_PAGE': mobile_next_page(page, pages),
+            'MOBILE_NEXT_PAGE': '' if page['key'] == 'home' else mobile_next_page(page, pages),
         }
         values.update(PAGE_HEADER=page_header, MAIN_CLASS='' if page['key']=='home' else 'section-group')
         output = layout

@@ -388,17 +388,19 @@ def main():
         source = target.read_text(encoding='utf8')
         doc = Document(source)
         position = next((i for i, item in enumerate(sequence) if item['key'] == page['key']), None)
-        next_links = [a for tag, a in doc.tags if tag == 'a' and a.get('id') == 'mobile-next-link']
+        next_id = 'home-next-link' if page['key'] == 'home' else 'mobile-next-link'
+        next_links = [a for tag, a in doc.tags if tag == 'a' and a.get('id') == next_id]
         expected_next = sequence[position + 1] if position is not None and position + 1 < len(sequence) else None
+        if page['key'] == 'home':
+            expected_next = pages['books']
         require(len(next_links) == (1 if expected_next else 0), f'{page["key"]}: incorrect mobile next-page link count')
         if next_links and expected_next:
             require(next_links[0].get('href') == path(expected_next), f'{page["key"]}: incorrect mobile next-page order')
             require(next_links[0].get('rel') == 'next', f'{page["key"]}: missing next-page relation')
-            require(source.index('</main>') < source.index('id="mobile-next-link"') < source.index('<footer'), f'{page["key"]}: next-page prompt must be between main content and footer')
             if page['key'] == 'home':
-                require(next_links[0].get('data-mobile-href') == '/books/', 'Home mobile continuation must skip the Media list already shown')
-                require(next_links[0].get('data-mobile-label') == pages['books']['label'], 'Home mobile continuation label mismatch')
-                require(next_links[0].get('data-mobile-heading') == pages['books']['heading'], 'Home mobile continuation heading mismatch')
+                require(source.index('id="home-next-link"') < source.index('id="directory-title"') < source.index('</main>'), 'Explore must follow the home continuation')
+            else:
+                require(source.index('</main>') < source.index('id="mobile-next-link"') < source.index('<footer'), f'{page["key"]}: next-page prompt must be between main content and footer')
         require(sum(t=='h1' for t,a in doc.tags)==1, f'{page["key"]}: expected one h1')
         require(not any(t=='template' for t,a in doc.tags), f'{page["key"]}: inert templates remain')
         require(not doc.unclosed_layout,f'{page["key"]}: layout div is not closed before {doc.unclosed_layout}')
@@ -413,9 +415,11 @@ def main():
         expected_cards = 0
         display_sections = page['sections'] + (['media'] if page['key'] == 'home' else [])
         if page['key'] == 'home':
-            home_sections = [a for t,a in doc.tags if t=='section' and 'home-section-mobile' in a.get('class','').split()]
-            require(len(home_sections)==1 and home_sections[0].get('data-page')=='media', 'Home must start with the canonical mobile Media list')
-            require(source.index('id="tab-about"') < source.index('class="section-group home-section-mobile"') < source.index('</main>'), 'Home mobile Media must follow the About content')
+            home_sections = [a for t,a in doc.tags if t=='section' and 'stream-page' in a.get('class','').split()]
+            require(len(home_sections)==1 and home_sections[0].get('data-page')=='media', 'Home must start with the canonical Media list')
+            require(source.index('id="tab-about"') < source.index('class="stream-page"') < source.index('id="home-next-link"'), 'Media must follow About and precede the stream sentinel')
+            directory_links = [a.get('href') for t,a in doc.tags if t=='a' and 'directory-card' in a.get('class','').split()]
+            require(directory_links == [path(pages[key]) for key in ('books','lectures','media','news','papers','projects')], 'Explore cards must link to the separate pages')
         for key in display_sections:
             section = views[key]
             expected = Document(section)

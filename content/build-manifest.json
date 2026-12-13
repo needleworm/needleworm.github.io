@@ -1,7 +1,7 @@
 {
   "index.html": {
-    "sha256": "5228d32616dcdda13f91b545428d660c03d12ac5e99bf4e9a36583f61c9843c3",
-    "lastmod": "2026-12-13",
+    "sha256": "8b0720093f4970ad5698171b3d077f89a89daf318c365e6bd965f66f9046f6d3",
+    "lastmod": "2026-12-14",
     "sections": [
       "about",
       "media"
@@ -3221,8 +3221,8 @@
     "source": "lectures/course-16/index.html"
   },
   "en/index.html": {
-    "sha256": "acd32549a6d40d09355daf2cf7d527430f9fa04da5415e0645d6d9757e19119b",
-    "lastmod": "2026-12-13",
+    "sha256": "f183152e9616b38694c0fd3d3635e250ca974ff781de5d5c1e2af850f9d5b490",
+    "lastmod": "2026-12-14",
     "sections": [
       "about",
       "media"
@@ -3232,8 +3232,8 @@
     "source": "index.html"
   },
   "zh/index.html": {
-    "sha256": "bf2e65fd1cce9a17d906385781dba85646e4674d958ead96020c750bca8c8583",
-    "lastmod": "2026-12-13",
+    "sha256": "6064f3fca7b102f277b8e1865d3c1fafa01eba4b033653e1d5e8851939a04799",
+    "lastmod": "2026-12-14",
     "sections": [
       "about",
       "media"
@@ -3243,8 +3243,8 @@
     "source": "index.html"
   },
   "hi/index.html": {
-    "sha256": "5c9998883140b22dd404ae30b98feeed70c229c06c7be5d4ceb7c064c49f9bd7",
-    "lastmod": "2026-12-13",
+    "sha256": "03de6d769c20c492e0155a84d79bc372346935c2ba4cbfd56a8abdf881dc3b0b",
+    "lastmod": "2026-12-14",
     "sections": [
       "about",
       "media"
@@ -3254,8 +3254,8 @@
     "source": "index.html"
   },
   "es/index.html": {
-    "sha256": "5d9fad969116663dda6f311c41c1dc56447b5af7470f8ccb95576a8fbe2d0d72",
-    "lastmod": "2026-12-13",
+    "sha256": "c86a383ef0deb02976009ef72df3eee4f4e91965961cf983b3f8ccd06a62ace7",
+    "lastmod": "2026-12-14",
     "sections": [
       "about",
       "media"
@@ -3265,8 +3265,8 @@
     "source": "index.html"
   },
   "ar/index.html": {
-    "sha256": "98aa270130f0cd3b2c4076c7df3878fd69c73a0b4cc16f6f37c9fb866ccf72c7",
-    "lastmod": "2026-12-13",
+    "sha256": "3a973486edf979f2c5acc556b81a65266be343a8ccfaa74a05541a830234649f",
+    "lastmod": "2026-12-14",
     "sections": [
       "about",
       "media"
@@ -3276,8 +3276,8 @@
     "source": "index.html"
   },
   "fr/index.html": {
-    "sha256": "aafbcbc80c3b12f129aa847cc62b09f64710f615e40139d259ef1fa4366881d3",
-    "lastmod": "2026-12-13",
+    "sha256": "effdbf90684a0eabc9377e6c55901b517894100d78b3e4113382f82889aa74ee",
+    "lastmod": "2026-12-14",
     "sections": [
       "about",
       "media"
@@ -3287,8 +3287,8 @@
     "source": "index.html"
   },
   "bn/index.html": {
-    "sha256": "632ab9e89092a8028076f017298e67588a8afbefddafcdb1be96d072b6f6dce6",
-    "lastmod": "2026-12-13",
+    "sha256": "5bb935ceb94744dde9fadb0686c71230271df1f26418b9c08168503ea611b7fd",
+    "lastmod": "2026-12-14",
     "sections": [
       "about",
       "media"
@@ -3298,8 +3298,8 @@
     "source": "index.html"
   },
   "pt/index.html": {
-    "sha256": "a3dccd7803a3b86ae5110bb65663ea07bb87575acf9ade65f377c5b38ab78547",
-    "lastmod": "2026-12-13",
+    "sha256": "b6d08ef4004975fb11a0dcc6826c3316c9876488a8afc992d21ec96fc9b7110f",
+    "lastmod": "2026-12-14",
     "sections": [
       "about",
       "media"
