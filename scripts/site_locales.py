@@ -18,7 +18,13 @@ LOCALES = {
     'hi': ('हिन्दी', 'hi_IN'), 'es': ('Español', 'es_ES'),
     'ar': ('العربية', 'ar_AR'), 'fr': ('Français', 'fr_FR'),
     'bn': ('বাংলা', 'bn_BD'), 'pt': ('Português', 'pt_BR'),
+    'id': ('Bahasa Indonesia', 'id_ID'), 'ur': ('اردو', 'ur_PK'),
+    'ru': ('Русский', 'ru_RU'), 'de': ('Deutsch', 'de_DE'), 'ja': ('日本語', 'ja_JP'),
+    'pcm': ('Naijá', 'pcm_NG'), 'arz': ('العربية المصرية', 'arz_EG'),
+    'mr': ('मराठी', 'mr_IN'), 'vi': ('Tiếng Việt', 'vi_VN'),
+    'te': ('తెలుగు', 'te_IN'), 'sw': ('Kiswahili', 'sw_KE'),
 }
+RTL_LOCALES = {'ar', 'arz', 'ur'}
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 INLINE = set('a abbr b bdi bdo br cite code del em i img ins kbd mark q s samp small span strong sub sup time u var wbr'.split())
 PHRASES = set('p h1 h2 h3 h4 h5 h6 li td th label button a span summary figcaption dt dd title'.split())
@@ -310,12 +316,12 @@ def language_switcher(base_route, locale, translations):
     languages = [('ko', '한국어')] + [(code, settings[0]) for code, settings in LOCALES.items()]
     current = dict(languages)[locale]
     links = ''.join('<a href="' + locale_route(base_route, code) + '" hreflang="' + code + '" lang="' + code + '"'
-                    + (' aria-current="true"' if code == locale else '') + (' dir="rtl"' if code == 'ar' else '') + '>' + name + '</a>' for code, name in languages)
+                    + (' aria-current="true"' if code == locale else '') + (' dir="rtl"' if code in RTL_LOCALES else '') + '>' + name + '</a>' for code, name in languages)
     return '<details class="language-switcher"><summary aria-label="' + escape(label, quote=True) + '"><span aria-hidden="true">🌐</span> <span>' + current + '</span></summary><nav class="language-options" aria-label="' + escape(label, quote=True) + '">' + links + '</nav></details>'
 
 
 def enhance_page(source, base_route, locale, translations, runtime, base_url):
-    source = re.sub(r'<html\b[^>]*>', '<html lang="' + locale + '"' + (' dir="rtl"' if locale == 'ar' else '') + '>', source, count=1)
+    source = re.sub(r'<html\b[^>]*>', '<html lang="' + locale + '"' + (' dir="rtl"' if locale in RTL_LOCALES else '') + '>', source, count=1)
     source = re.sub(r'<body\b', '<body data-locale="' + locale + '"', source, count=1)
     canonical = base_url + locale_route(base_route, locale)
     source = re.sub(r'(<link rel="canonical" href=")[^"]+(">)', lambda m: m[1] + canonical + m[2], source)
@@ -410,7 +416,7 @@ def localize_outputs(root, outputs, manifest, previous, base_url, redirect_targe
         for locale in LOCALES:
             # Redirects are intentionally not indexed or listed in sitemap.
             html = rewrite_urls(base_html, route(target), locale, known_routes, base_url)
-            html = html.replace('<html lang="ko">', '<html lang="' + locale + '"' + (' dir="rtl"' if locale == 'ar' else '') + '>')
+            html = html.replace('<html lang="ko">', '<html lang="' + locale + '"' + (' dir="rtl"' if locale in RTL_LOCALES else '') + '>')
             html = re.sub(r'(http-equiv="refresh" content="0; url=)([^"]+)', lambda m: m[1] + localized_url(m[2], route(target), locale, known_routes, base_url), html)
             # Reuse the localized destination title and description rather than expose Korean redirect copy.
             destination = re.search(r'<meta http-equiv="refresh" content="0; url=([^"]+)"', html)[1]

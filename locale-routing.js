@@ -3,7 +3,8 @@
     'use strict';
     if (window.NaNaLocaleRouting) return;
 
-    const supported = new Set(['ko', 'en', 'zh', 'hi', 'es', 'ar', 'fr', 'bn', 'pt']);
+    const supported = new Set(['ko', 'en', 'zh', 'hi', 'es', 'ar', 'fr', 'bn', 'pt',
+        'id', 'ur', 'ru', 'de', 'ja', 'pcm', 'arz', 'mr', 'vi', 'te', 'sw']);
     const manualKey = 'nana-language';
     const automaticKey = 'nana-auto-language';
     const initialHref = window.location.href;
@@ -18,7 +19,10 @@
     };
     const browserLanguages = () => {
         const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
-        return languages.map(value => localeOf(String(value || '').toLowerCase().split(/[-_]/)[0])).filter(Boolean);
+        return languages.map(value => {
+            const [language, region] = String(value || '').toLowerCase().split(/[-_]/);
+            return localeOf(language === 'ar' && region === 'eg' ? 'arz' : language);
+        }).filter(Boolean);
     };
     const browserLocale = () => browserLanguages()[0] || 'en';
 
@@ -30,13 +34,27 @@
     group('bn', 'BD');
     group('es', 'ES MX AR BO CL CO CR CU DO EC SV GQ GT HN NI PA PY PE PR UY VE');
     group('pt', 'PT BR AO CV GW MZ ST TL');
-    group('ar', 'DZ BH KM DJ EG IQ JO KW LB LY MR MA OM PS QA SA SO SD SY TN AE YE');
+    group('ar', 'DZ BH KM DJ IQ JO KW LB LY MR MA OM PS QA SA SO SD SY TN AE YE');
     group('fr', 'FR CA BE CH LU MC BJ BF BI CM CF TD CG CD CI GA GN MG ML NE RW SN SC TG VU HT');
-    group('en', 'US GB AU NZ IE SG AG BS BB BZ BW DM FJ GM GH GD GY JM KE KI LS LR MW MT MH MU FM NA NG PW PG PH KN LC VC SL SB ZA SS SZ TZ TO TT TV UG ZM ZW');
+    group('en', 'US GB AU NZ IE SG AG BS BB BZ BW DM FJ GM GH GD GY JM KI LS LR MW MT MH MU FM NA PW PG PH KN LC VC SL SB ZA SS SZ TO TT TV UG ZM ZW');
+    group('id', 'ID');
+    group('ur', 'PK');
+    group('ru', 'RU');
+    group('de', 'DE AT LI');
+    group('ja', 'JP');
+    group('pcm', 'NG');
+    group('arz', 'EG');
+    group('vi', 'VN');
+    group('sw', 'KE TZ');
     // Only multilingual countries use a browser preference ahead of their default.
-    const multilingual = { IN: ['hi', 'bn', 'en'], CA: ['en', 'fr'], BE: ['fr'], CH: ['fr'], SG: ['en', 'zh'] };
+    const multilingual = {
+        IN: ['hi', 'bn', 'mr', 'te', 'ur', 'en'], CA: ['en', 'fr'], BE: ['fr', 'de'],
+        CH: ['de', 'fr'], LU: ['fr', 'de'], SG: ['en', 'zh'], PK: ['ur', 'en'],
+        NG: ['pcm', 'en'], EG: ['arz', 'ar'], KE: ['sw', 'en'], TZ: ['sw', 'en'], UG: ['en', 'sw']
+    };
     countries.CA = 'en';
     countries.SG = 'en';
+    countries.CH = 'de';
     const countryLocale = country => {
         const plausible = multilingual[country];
         return (plausible && browserLanguages().find(locale => plausible.includes(locale))) || countries[country] || browserLocale();
@@ -123,8 +141,8 @@
         ready = (async () => {
             const override = localeOf(current.searchParams.get('lang'));
             if (override) write('localStorage', manualKey, override);
-            const explicit = /^\/(en|zh|hi|es|ar|fr|bn|pt)(?=\/|$)/.exec(current.pathname);
-            if (explicit) return result(explicit[1], false, 'explicit-path');
+            const explicit = localeOf(current.pathname.split('/', 2)[1]);
+            if (explicit && explicit !== 'ko') return result(explicit, false, 'explicit-path');
             const targets = targetsForPage();
             if (!targets) return result('ko', false, 'unsupported-page');
             if (normalize(current.pathname) === '/' && legacyHashes.has(current.hash)) return result('ko', false, 'legacy-route');

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="naver-site-verification" content="0159ed33b1faaa2234f04e02a584f51839076f3b">
+    <title>Hiểu và thực hành AI sáng tạo | Ban Byung Hyeon</title>
+    <meta name="description" content="Trong Khóa học dành cho người mới đến lớp 67, chúng tôi đã trình bày những kiến ​​thức cơ bản về AI tổng hợp và cách viết lời nhắc cũng như thực hành cách sử dụng nó trong công việc.">
+    <meta name="author" content="Byunghyun Ban">
+
+    <link rel="canonical" href="https://bhban.kr/vi/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" type="application/rss+xml" title="Byeonghyeon Ban RSS" href="/feed.xml">
+    <link rel="alternate" type="application/feed+json" title="Nguồn cấp dữ liệu JSON của Byeong-Hyeon Ban" href="/feed.json">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:site_name" content="Ban Byung Hyeon">
+    <meta property="og:title" content="Hiểu và thực hành AI sáng tạo | Ban Byung Hyeon">
+    <meta property="og:description" content="Trong Khóa học dành cho người mới đến lớp 67, chúng tôi đã trình bày những kiến ​​thức cơ bản về AI tổng hợp và cách viết lời nhắc cũng như thực hành cách sử dụng nó trong công việc.">
+    <meta property="og:url" content="https://bhban.kr/vi/lectures/lecture-nhi-20260414/">
+    <meta property="og:image" content="https://cdn.jsdelivr.net/gh/needleworm/needleworm.github.io@fbf1d971da1543f8a3ef2167b2dc16ec01a9064a/src/images/lectures/210.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/44e1e0b11c.js" crossorigin="anonymous" defer></script>
+    <link rel="stylesheet" href="/style.css?v=a87e54426855">
+    <link rel="stylesheet" href="/page.css?v=f3a4034cdede">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://bhban.kr/#person", "name": "반병현", "alternateName": "Byunghyun Ban", "url": "https://bhban.kr/", "image": "https://bhban.kr/src/images/profile.webp", "jobTitle": "AI 엔지니어, 작가, 나나랩 대표", "knowsAbout": ["인공지능", "생성형 AI", "AI 에이전트", "업무 자동화"], "sameAs": ["https://github.com/needleworm", "https://brunch.co.kr/@needleworm", "https://www.inflearn.com/users/1040535/@bhban"]}, {"@type": "WebSite", "@id": "https://bhban.kr/vi/#website", "url": "https://bhban.kr/vi/", "name": "Ban Byung Hyeon", "inLanguage": "vi"}, {"@type": "WebPage", "@id": "https://bhban.kr/vi/lectures/lecture-nhi-20260414/#page", "url": "https://bhban.kr/vi/lectures/lecture-nhi-20260414/", "name": "Hiểu và thực hành AI sáng tạo | Ban Byung Hyeon", "description": "Trong Khóa học dành cho người mới đến lớp 67, chúng tôi đã trình bày những kiến ​​thức cơ bản về AI tổng hợp và cách viết lời nhắc cũng như thực hành cách sử dụng nó trong công việc.", "inLanguage": "vi", "about": {"@id": "https://bhban.kr/#person"}, "isPartOf": {"@id": "https://bhban.kr/vi/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://bhban.kr/vi/"}, {"@type": "ListItem", "position": 2, "name": "Bài giảng", "item": "https://bhban.kr/vi/lectures/"}, {"@type": "ListItem", "position": 3, "name": "Hiểu và thực hành AI sáng tạo", "item": "https://bhban.kr/vi/lectures/lecture-nhi-20260414/"}]}]}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N1GJ70ELXP"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-N1GJ70ELXP');
+    </script>
+
+    <script src="/locale-routing.js?v=d75bf2d0b987" defer></script>
+    <script src="/continuous-scroll.js?v=747ae2b3846e" defer></script>
+    <script src="/script.js?v=5bd2791fed14" defer></script>
+    <link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="id" href="https://bhban.kr/id/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="ur" href="https://bhban.kr/ur/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="ru" href="https://bhban.kr/ru/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="de" href="https://bhban.kr/de/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="ja" href="https://bhban.kr/ja/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="pcm" href="https://bhban.kr/pcm/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="arz" href="https://bhban.kr/arz/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="mr" href="https://bhban.kr/mr/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="vi" href="https://bhban.kr/vi/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="te" href="https://bhban.kr/te/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="sw" href="https://bhban.kr/sw/lectures/lecture-nhi-20260414/">
+    <link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-nhi-20260414/">
+    <script id="site-i18n" type="application/json">{"menuOpen":"Mở trình đơn","menuClose":"Đóng trình đơn","submenuExpand":"{label} Mở rộng menu con","submenuCollapse":"{label} Thu gọn menu con","nextSwipeHint":"Sau khi đi xuống hết, đẩy lên một lần nữa để di chuyển.","nextScrollHint":"Khi bạn đi đến cuối, hãy cuộn xuống một lần nữa để tiếp tục.","lectureResults":"{category}: {count} mục · mới nhất trước","categoryAll":"toàn bộ","categoryCompany":"doanh nghiệp","categoryPublic":"tổ chức công cộng","categoryEducation":"cơ sở giáo dục","categoryResearch":"viện nghiên cứu","categoryConference":"hội nghị","listMedia":"băng hình","listNews":"thông cáo báo chí","listLectures":"bài giảng","listCoursesOnline":"khóa học trực tuyến","listCoursesOffline":"Khóa đào tạo ngoại tuyến","listPapers":"luận án","listPatents":"bằng sáng chế","listProjects":"dự án","listActivities":"hoạt động","listMemberships":"hoạt động thành viên","listCollections":"bộ sưu tập","listDonations":"Lịch sử quyên góp","listGeneric":"hàng tồn kho","listStatus":"Tổng cộng {total} · đang hiển thị {visible}","listMore":"{label}: xem thêm (còn {remaining} mục)","citationCopyLabel":"Sao chép thông tin trích dẫn","citationCopied":"Tôi đã sao chép thông tin trích dẫn.","citationError":"Không sao chép được thông tin trích dẫn. Vui lòng kiểm tra cài đặt clipboard của trình duyệt của bạn.","citationFormatCopied":"{label} Sao chép thông tin trích dẫn.","citationManualCopy":"Báo giá đã chọn. Hãy tự sao chép nó.","contactLoadError":"Không thể tải chức năng gửi yêu cầu. Vui lòng thử lại sau.","contactSent":"Yêu cầu của bạn đã được nhận.","contactError":"Đã xảy ra lỗi. Vui lòng thử lại.","contactSending":"Đang gửi...","streamRetry":"tải lại","streamError":"Nội dung sau không tải được. Vui lòng thử lại hoặc truy cập liên kết ở trên.","streamLoading":"{label} Nội dung đang được tải liên tục."}</script>
+</head>
+<body data-locale="vi" class="static-site full-content content-page lecture-detail-page" data-page="lecture-detail">
+    <a class="skip-link" href="#main-content">Chuyển đến nội dung</a>
+    <nav class="navbar" aria-label="thực đơn chính"><div class="navbar-brand"><a href="/vi/" aria-label="Nhà của Byeong Hyeon Ban"><img src="/src/images/logo.webp" alt="Phòng thí nghiệm NaNa" class="logo-img"></a></div><button class="menu-toggle" id="mobile-menu-btn" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Mở trình đơn">☰</button><ul class="nav-links" id="nav-links"><li data-nav-group="about"><a href="/vi/" class="nav-link nav-main-link" data-nav-page="home">Giới thiệu</a></li><li data-nav-group="media"><a href="/vi/media/" class="nav-link nav-main-link" data-nav-page="media">Truyền thông</a></li><li data-nav-group="books"><a href="/vi/books/" class="nav-link nav-main-link" data-nav-page="books">Sách</a></li><li class="nav-item" data-nav-group="lectures"><div class="nav-group-heading"><a href="/vi/lectures/" class="nav-link active nav-main-link" data-nav-page="lectures">Bài giảng</a><button type="button" class="submenu-toggle" aria-controls="submenu-lectures" aria-expanded="false" aria-label="Mở rộng menu con Bài giảng" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-lectures" class="dropdown-menu" aria-label="Phân loại bài giảng"><li><a href="/vi/lectures/#lecture-list" data-nav-page="lectures" data-lecture-category="전체">Tất cả</a></li><li><a href="/vi/lectures/#lectures-companies" data-nav-page="lectures" data-lecture-category="기업">Công ty</a></li><li><a href="/vi/lectures/#lectures-public" data-nav-page="lectures" data-lecture-category="공공기관">Các tổ chức công</a></li><li><a href="/vi/lectures/#lectures-education" data-nav-page="lectures" data-lecture-category="교육기관">ECơ sở giáo dục</a></li><li><a href="/vi/lectures/#lectures-research" data-nav-page="lectures" data-lecture-category="연구기관">Viện nghiên cứu</a></li><li><a href="/vi/lectures/#lectures-conferences" data-nav-page="lectures" data-lecture-category="컨퍼런스">Hội nghị</a></li></ul></li><li class="nav-item" data-nav-group="courses"><div class="nav-group-heading"><a href="/vi/courses/online/" class="nav-link nav-main-link" data-nav-page="courses-online">Khóa học</a><button type="button" class="submenu-toggle" aria-controls="submenu-courses" aria-expanded="false" aria-label="Mở rộng menu con Khóa học" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-courses" class="dropdown-menu"><li><a href="/vi/courses/online/" data-nav-page="courses-online">Trực tuyến</a></li><li><a href="/vi/courses/offline/" data-nav-page="courses-offline">Ngoại tuyến</a></li></ul></li><li data-nav-group="news"><a href="/vi/news/" class="nav-link nav-main-link" data-nav-page="news">Tin tức</a></li><li class="nav-item" data-nav-group="research"><div class="nav-group-heading"><a href="/vi/papers/" class="nav-link nav-main-link" data-nav-page="papers">R&amp;D</a><button type="button" class="submenu-toggle" aria-controls="submenu-research" aria-expanded="false" aria-label="Mở rộng menu con R&amp;D" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-research" class="dropdown-menu"><li><a href="/vi/papers/" data-nav-page="papers">Giấy tờ</a></li><li><a href="/vi/patents/" data-nav-page="patents">Bằng sáng chế</a></li><li><a href="/vi/projects/" data-nav-page="projects">Dự án</a></li></ul></li><li class="nav-item" data-nav-group="activities"><div class="nav-group-heading"><a href="/vi/activities/" class="nav-link nav-main-link" data-nav-page="activities">Khác</a><button type="button" class="submenu-toggle" aria-controls="submenu-activities" aria-expanded="false" aria-label="Mở rộng menu con ETC" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-activities" class="dropdown-menu"><li><a href="/vi/activities/" data-nav-page="activities">Đóng góp xã hội</a></li><li><a href="/vi/memberships/" data-nav-page="memberships">Thành viên</a></li><li><a href="/vi/collections/" data-nav-page="collections">Bộ sưu tập</a></li></ul></li><li data-nav-group="contact"><a href="/vi/contact/" class="btn-contact nav-main-link" data-nav-page="contact">Liên hệ</a></li></ul></nav>
+
+    <main id="main-content" class="container page-main ">
+
+        <nav class="lecture-breadcrumbs" aria-label="Vị trí hiện tại"><a href="/vi/lectures/">Bài giảng</a></nav><article class="lecture-detail" data-lecture-id="lecture-nhi-20260414">
+                    <div class="singleWebsiteCard">
+                        <img decoding="async" loading="lazy" class="websiteImage" src="https://cdn.jsdelivr.net/gh/needleworm/needleworm.github.io@fbf1d971da1543f8a3ef2167b2dc16ec01a9064a/src/images/lectures/210.webp" style="object-fit: contain; background: #fff;"
+                            alt="Viện Phát triển Nguồn nhân lực Dịch vụ Dân sự Quốc gia - Hiểu và thực hành AI sáng tạo" />
+                        <div class="projectText">
+                            <h1 class="lecture_title">Hiểu và thực hành AI sáng tạo</h1>
+                            <div class="firstCommitDate">2026.04.14.</div>
+                            <span class="lec_inst">Viện phát triển tài năng công chức quốc gia</span>
+                            <p class="abstract">Trong Khóa học dành cho người mới đến lớp 67, chúng tôi đã trình bày những kiến ​​thức cơ bản về AI tổng hợp và cách viết lời nhắc cũng như thực hành cách sử dụng nó trong công việc.</p>
+                        </div>
+                    </div>
+                </article><nav class="lecture-return" aria-label="Đi đến danh sách khóa học"><a class="lecture-return-link" href="/vi/lectures/"><span aria-hidden="true">←</span>Quay lại danh sách bài giảng</a></nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <nav class="footer-links" aria-label="toàn trang"><a href="/vi/">Ban Byung Hyeon</a><a href="/vi/media/">Phát sóng/Video</a><a href="/vi/books/">viết</a><a href="/vi/lectures/">Lịch sử bài giảng/tham dự</a><a href="/vi/courses/online/">khóa học trực tuyến</a><a href="/vi/courses/offline/">Khóa đào tạo ngoại tuyến</a><a href="/vi/news/">thông cáo báo chí</a><a href="/vi/papers/">Luận văn/Nghiên cứu</a><a href="/vi/patents/">bằng sáng chế</a><a href="/vi/projects/">dự án phát triển</a><a href="/vi/activities/">đóng góp xã hội</a><a href="/vi/memberships/">Thành viên/Hoạt động chuyên môn</a><a href="/vi/collections/">bộ sưu tập</a><a href="/vi/contact/">Yêu cầu bài giảng/hợp tác</a></nav>
+            <p><a href="/feed.xml">RSS Đăng ký</a> · <a href="/feed.json">JSON Feed</a></p>
+            <p>© 2026 Byunghyun Ban. Mọi quyền được bảo lưu.</p>
+            <p>NaNa Lab (Số đăng ký kinh doanh: 269-08-02374) Đại diện Byeong-Hyeon Ban</p>
+        </div>
+            <details class="language-switcher"><summary aria-label="Chọn ngôn ngữ"><span aria-hidden="true">🌐</span> <span>Tiếng Việt</span></summary><nav class="language-options" aria-label="Chọn ngôn ngữ"><a href="/lectures/lecture-nhi-20260414/" hreflang="ko" lang="ko">한국어</a><a href="/en/lectures/lecture-nhi-20260414/" hreflang="en" lang="en">English</a><a href="/zh/lectures/lecture-nhi-20260414/" hreflang="zh" lang="zh">简体中文</a><a href="/hi/lectures/lecture-nhi-20260414/" hreflang="hi" lang="hi">हिन्दी</a><a href="/es/lectures/lecture-nhi-20260414/" hreflang="es" lang="es">Español</a><a href="/ar/lectures/lecture-nhi-20260414/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/fr/lectures/lecture-nhi-20260414/" hreflang="fr" lang="fr">Français</a><a href="/bn/lectures/lecture-nhi-20260414/" hreflang="bn" lang="bn">বাংলা</a><a href="/pt/lectures/lecture-nhi-20260414/" hreflang="pt" lang="pt">Português</a><a href="/id/lectures/lecture-nhi-20260414/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ur/lectures/lecture-nhi-20260414/" hreflang="ur" lang="ur" dir="rtl">اردو</a><a href="/ru/lectures/lecture-nhi-20260414/" hreflang="ru" lang="ru">Русский</a><a href="/de/lectures/lecture-nhi-20260414/" hreflang="de" lang="de">Deutsch</a><a href="/ja/lectures/lecture-nhi-20260414/" hreflang="ja" lang="ja">日本語</a><a href="/pcm/lectures/lecture-nhi-20260414/" hreflang="pcm" lang="pcm">Naijá</a><a href="/arz/lectures/lecture-nhi-20260414/" hreflang="arz" lang="arz" dir="rtl">العربية المصرية</a><a href="/mr/lectures/lecture-nhi-20260414/" hreflang="mr" lang="mr">मराठी</a><a href="/vi/lectures/lecture-nhi-20260414/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a><a href="/te/lectures/lecture-nhi-20260414/" hreflang="te" lang="te">తెలుగు</a><a href="/sw/lectures/lecture-nhi-20260414/" hreflang="sw" lang="sw">Kiswahili</a></nav></details>
+    </footer>
+    <button class="btn-to-top" id="btn-to-top" type="button" aria-label="Lên đầu trang">↑</button>
+</body>
+</html>

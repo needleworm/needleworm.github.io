@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="naver-site-verification" content="0159ed33b1faaa2234f04e02a584f51839076f3b">
+    <title>AIと日常生活、そして仕事について|バン・ビョンヒョン</title>
+    <meta name="description" content="AI産業の流れと日常・業務活用、プロンプト設計戦略を一緒に見ました。">
+    <meta name="author" content="バン・ビョンヒョン(Byunghyun Ban)">
+
+    <link rel="canonical" href="https://bhban.kr/ja/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" type="application/rss+xml" title="バンビョンヒョン RSS" href="/feed.xml">
+    <link rel="alternate" type="application/feed+json" title="バン・ビョンヒョンJSONフィード" href="/feed.json">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:site_name" content="バン・ビョンヒョン">
+    <meta property="og:title" content="AIと日常生活、そして仕事について|バン・ビョンヒョン">
+    <meta property="og:description" content="AI産業の流れと日常・業務活用、プロンプト設計戦略を一緒に見ました。">
+    <meta property="og:url" content="https://bhban.kr/ja/lectures/lecture-216-0be546a8c649c24b/">
+    <meta property="og:image" content="https://cdn.jsdelivr.net/gh/needleworm/needleworm.github.io@fbf1d971da1543f8a3ef2167b2dc16ec01a9064a/src/images/lectures/216.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/44e1e0b11c.js" crossorigin="anonymous" defer></script>
+    <link rel="stylesheet" href="/style.css?v=a87e54426855">
+    <link rel="stylesheet" href="/page.css?v=f3a4034cdede">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://bhban.kr/#person", "name": "반병현", "alternateName": "Byunghyun Ban", "url": "https://bhban.kr/", "image": "https://bhban.kr/src/images/profile.webp", "jobTitle": "AI 엔지니어, 작가, 나나랩 대표", "knowsAbout": ["인공지능", "생성형 AI", "AI 에이전트", "업무 자동화"], "sameAs": ["https://github.com/needleworm", "https://brunch.co.kr/@needleworm", "https://www.inflearn.com/users/1040535/@bhban"]}, {"@type": "WebSite", "@id": "https://bhban.kr/ja/#website", "url": "https://bhban.kr/ja/", "name": "バン・ビョンヒョン", "inLanguage": "ja"}, {"@type": "WebPage", "@id": "https://bhban.kr/ja/lectures/lecture-216-0be546a8c649c24b/#page", "url": "https://bhban.kr/ja/lectures/lecture-216-0be546a8c649c24b/", "name": "AIと日常生活、そして仕事について|バン・ビョンヒョン", "description": "AI産業の流れと日常・業務活用、プロンプト設計戦略を一緒に見ました。", "inLanguage": "ja", "about": {"@id": "https://bhban.kr/#person"}, "isPartOf": {"@id": "https://bhban.kr/ja/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://bhban.kr/ja/"}, {"@type": "ListItem", "position": 2, "name": "講演", "item": "https://bhban.kr/ja/lectures/"}, {"@type": "ListItem", "position": 3, "name": "AIと日常生活、そして仕事について", "item": "https://bhban.kr/ja/lectures/lecture-216-0be546a8c649c24b/"}]}]}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N1GJ70ELXP"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-N1GJ70ELXP');
+    </script>
+
+    <script src="/locale-routing.js?v=d75bf2d0b987" defer></script>
+    <script src="/continuous-scroll.js?v=747ae2b3846e" defer></script>
+    <script src="/script.js?v=5bd2791fed14" defer></script>
+    <link rel="alternate" hreflang="ko" href="https://bhban.kr/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="en" href="https://bhban.kr/en/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="es" href="https://bhban.kr/es/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="id" href="https://bhban.kr/id/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="ur" href="https://bhban.kr/ur/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="ru" href="https://bhban.kr/ru/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="de" href="https://bhban.kr/de/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="ja" href="https://bhban.kr/ja/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="pcm" href="https://bhban.kr/pcm/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="arz" href="https://bhban.kr/arz/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="mr" href="https://bhban.kr/mr/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="vi" href="https://bhban.kr/vi/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="te" href="https://bhban.kr/te/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="sw" href="https://bhban.kr/sw/lectures/lecture-216-0be546a8c649c24b/">
+    <link rel="alternate" hreflang="x-default" href="https://bhban.kr/lectures/lecture-216-0be546a8c649c24b/">
+    <script id="site-i18n" type="application/json">{"menuOpen":"メニューを開く","menuClose":"メニューを閉じる","submenuExpand":"{label}サブメニューを展開する","submenuCollapse":"{label}サブメニューの折りたたみ","nextSwipeHint":"最後まで降りてからもう一度上に押すと移動します。","nextScrollHint":"最後まで降りてからもう一度下にスクロールすると移動します。","lectureResults":"{category} {count}件・新着順","categoryAll":"全体","categoryCompany":"企業","categoryPublic":"公共機関","categoryEducation":"教育機関","categoryResearch":"研究機関","categoryConference":"カンファレンス","listMedia":"ビデオ","listNews":"プレスプレス","listLectures":"講義","listCoursesOnline":"オンラインコース","listCoursesOffline":"オフラインカリキュラム","listPapers":"論文","listPatents":"特許","listProjects":"プロジェクト","listActivities":"活動","listMemberships":"会員活動","listCollections":"コレクション","listDonations":"寄付履歴","listGeneric":"リスト","listStatus":"全{total}件中{visible}件を表示","listMore":"{label}をもっと見る（残り{remaining}件）","citationCopyLabel":"引用情報のコピー","citationCopied":"引用情報をコピーしました。","citationError":"引用情報のコピーに失敗しました。ブラウザのクリップボード設定を確認してください。","citationFormatCopied":"{label} 引用情報をコピーしました。","citationManualCopy":"引用を選択しました。直接コピーしてください。","contactLoadError":"お問い合わせ転送機能を読み込めませんでした。しばらくしてからもう一度お試しください。","contactSent":"お問い合わせが届きました。","contactError":"エラーが発生しました。もう一度お試しください。","contactSending":"Sending...","streamRetry":"もう一度読み込む","streamError":"次の内容を読み込めませんでした。もう一度やり直すか、上記のリンクに移動してください。","streamLoading":"{label}の内容を引き続き読み込み中です。"}</script>
+</head>
+<body data-locale="ja" class="static-site full-content content-page lecture-detail-page" data-page="lecture-detail">
+    <a class="skip-link" href="#main-content">本文へのショートカット</a>
+    <nav class="navbar" aria-label="メインメニュー"><div class="navbar-brand"><a href="/ja/" aria-label="バン・ビョンヒョンホーム"><img src="/src/images/logo.webp" alt="NaNa Lab" class="logo-img"></a></div><button class="menu-toggle" id="mobile-menu-btn" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="メニューを開く">☰</button><ul class="nav-links" id="nav-links"><li data-nav-group="about"><a href="/ja/" class="nav-link nav-main-link" data-nav-page="home">About</a></li><li data-nav-group="media"><a href="/ja/media/" class="nav-link nav-main-link" data-nav-page="media">Media</a></li><li data-nav-group="books"><a href="/ja/books/" class="nav-link nav-main-link" data-nav-page="books">Books</a></li><li class="nav-item" data-nav-group="lectures"><div class="nav-group-heading"><a href="/ja/lectures/" class="nav-link active nav-main-link" data-nav-page="lectures">講演</a><button type="button" class="submenu-toggle" aria-controls="submenu-lectures" aria-expanded="false" aria-label="Lectures サブメニューを展開する" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-lectures" class="dropdown-menu" aria-label="講義の分類"><li><a href="/ja/lectures/#lecture-list" data-nav-page="lectures" data-lecture-category="전체">すべて</a></li><li><a href="/ja/lectures/#lectures-companies" data-nav-page="lectures" data-lecture-category="기업">企業</a></li><li><a href="/ja/lectures/#lectures-public" data-nav-page="lectures" data-lecture-category="공공기관">公共機関</a></li><li><a href="/ja/lectures/#lectures-education" data-nav-page="lectures" data-lecture-category="교육기관">教育機関</a></li><li><a href="/ja/lectures/#lectures-research" data-nav-page="lectures" data-lecture-category="연구기관">研究機関</a></li><li><a href="/ja/lectures/#lectures-conferences" data-nav-page="lectures" data-lecture-category="컨퍼런스">カンファレンス</a></li></ul></li><li class="nav-item" data-nav-group="courses"><div class="nav-group-heading"><a href="/ja/courses/online/" class="nav-link nav-main-link" data-nav-page="courses-online">講座</a><button type="button" class="submenu-toggle" aria-controls="submenu-courses" aria-expanded="false" aria-label="Courses サブメニューを展開する" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-courses" class="dropdown-menu"><li><a href="/ja/courses/online/" data-nav-page="courses-online">Online</a></li><li><a href="/ja/courses/offline/" data-nav-page="courses-offline">Offline</a></li></ul></li><li data-nav-group="news"><a href="/ja/news/" class="nav-link nav-main-link" data-nav-page="news">News</a></li><li class="nav-item" data-nav-group="research"><div class="nav-group-heading"><a href="/ja/papers/" class="nav-link nav-main-link" data-nav-page="papers">R&amp;D</a><button type="button" class="submenu-toggle" aria-controls="submenu-research" aria-expanded="false" aria-label="R&amp;Dサブメニューを展開する" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-research" class="dropdown-menu"><li><a href="/ja/papers/" data-nav-page="papers">Papers</a></li><li><a href="/ja/patents/" data-nav-page="patents">パテント</a></li><li><a href="/ja/projects/" data-nav-page="projects">Projects</a></li></ul></li><li class="nav-item" data-nav-group="activities"><div class="nav-group-heading"><a href="/ja/activities/" class="nav-link nav-main-link" data-nav-page="activities">その他</a><button type="button" class="submenu-toggle" aria-controls="submenu-activities" aria-expanded="false" aria-label="ETCサブメニューを展開" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-activities" class="dropdown-menu"><li><a href="/ja/activities/" data-nav-page="activities">Social Contribution</a></li><li><a href="/ja/memberships/" data-nav-page="memberships">メンバーシップ</a></li><li><a href="/ja/collections/" data-nav-page="collections">Collections</a></li></ul></li><li data-nav-group="contact"><a href="/ja/contact/" class="btn-contact nav-main-link" data-nav-page="contact">Contact</a></li></ul></nav>
+
+    <main id="main-content" class="container page-main ">
+
+        <nav class="lecture-breadcrumbs" aria-label="現在位置"><a href="/ja/lectures/">講演</a></nav><article class="lecture-detail" data-lecture-id="lecture-216-0be546a8c649c24b">
+                    <div class="singleWebsiteCard">
+                        <img decoding="async" loading="lazy" class="websiteImage" src="https://cdn.jsdelivr.net/gh/needleworm/needleworm.github.io@fbf1d971da1543f8a3ef2167b2dc16ec01a9064a/src/images/lectures/216.webp" style="object-fit: contain; background: #fff;"
+                            alt="サムスンディスプレイ - AIと日常生活、そして仕事について" />
+                        <div class="projectText">
+                            <h1 class="lecture_title">AIと日常生活、そして仕事について</h1>
+                            <div class="firstCommitDate">2026.05.11.</div>
+                            <span class="lec_inst">サムスンディスプレイ</span>
+                            <p class="abstract">AI産業の流れと日常・業務活用、プロンプト設計戦略を一緒に見ました。</p>
+                        </div>
+                    </div>
+                </article><nav class="lecture-return" aria-label="講義リストに移動"><a class="lecture-return-link" href="/ja/lectures/"><span aria-hidden="true">←</span>講義リストに戻る</a></nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <nav class="footer-links" aria-label="全ページ"><a href="/ja/">バン・ビョンヒョン</a><a href="/ja/media/">放送・映像</a><a href="/ja/books/">著書</a><a href="/ja/lectures/">講義・出講履歴</a><a href="/ja/courses/online/">オンラインコース</a><a href="/ja/courses/offline/">オフラインカリキュラム</a><a href="/ja/news/">プレスプレス</a><a href="/ja/papers/">論文・研究</a><a href="/ja/patents/">特許</a><a href="/ja/projects/">開発プロジェクト</a><a href="/ja/activities/">社会貢献</a><a href="/ja/memberships/">会員・専門活動</a><a href="/ja/collections/">コレクション</a><a href="/ja/contact/">講義・コラボレーションお問い合わせ</a></nav>
+            <p><a href="/feed.xml">RSS 購読</a>・<a href="/feed.json">JSON Feed</a></p>
+            <p>©2026年Byunghyun Ban。 All rights reserved.</p>
+            <p>ナナラップ(NaNa Lab) (事業者登録番号:269-08-02374) 代表者半病県</p>
+        </div>
+            <details class="language-switcher"><summary aria-label="言語を選択"><span aria-hidden="true">🌐</span> <span>日本語</span></summary><nav class="language-options" aria-label="言語を選択"><a href="/lectures/lecture-216-0be546a8c649c24b/" hreflang="ko" lang="ko">한국어</a><a href="/en/lectures/lecture-216-0be546a8c649c24b/" hreflang="en" lang="en">English</a><a href="/zh/lectures/lecture-216-0be546a8c649c24b/" hreflang="zh" lang="zh">简体中文</a><a href="/hi/lectures/lecture-216-0be546a8c649c24b/" hreflang="hi" lang="hi">हिन्दी</a><a href="/es/lectures/lecture-216-0be546a8c649c24b/" hreflang="es" lang="es">Español</a><a href="/ar/lectures/lecture-216-0be546a8c649c24b/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/fr/lectures/lecture-216-0be546a8c649c24b/" hreflang="fr" lang="fr">Français</a><a href="/bn/lectures/lecture-216-0be546a8c649c24b/" hreflang="bn" lang="bn">বাংলা</a><a href="/pt/lectures/lecture-216-0be546a8c649c24b/" hreflang="pt" lang="pt">Português</a><a href="/id/lectures/lecture-216-0be546a8c649c24b/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ur/lectures/lecture-216-0be546a8c649c24b/" hreflang="ur" lang="ur" dir="rtl">اردو</a><a href="/ru/lectures/lecture-216-0be546a8c649c24b/" hreflang="ru" lang="ru">Русский</a><a href="/de/lectures/lecture-216-0be546a8c649c24b/" hreflang="de" lang="de">Deutsch</a><a href="/ja/lectures/lecture-216-0be546a8c649c24b/" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/pcm/lectures/lecture-216-0be546a8c649c24b/" hreflang="pcm" lang="pcm">Naijá</a><a href="/arz/lectures/lecture-216-0be546a8c649c24b/" hreflang="arz" lang="arz" dir="rtl">العربية المصرية</a><a href="/mr/lectures/lecture-216-0be546a8c649c24b/" hreflang="mr" lang="mr">मराठी</a><a href="/vi/lectures/lecture-216-0be546a8c649c24b/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/te/lectures/lecture-216-0be546a8c649c24b/" hreflang="te" lang="te">తెలుగు</a><a href="/sw/lectures/lecture-216-0be546a8c649c24b/" hreflang="sw" lang="sw">Kiswahili</a></nav></details>
+    </footer>
+    <button class="btn-to-top" id="btn-to-top" type="button" aria-label="トップに戻る">↑</button>
+</body>
+</html>

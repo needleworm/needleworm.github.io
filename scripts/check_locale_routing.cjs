@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const source = fs.readFileSync(path.join(__dirname, '..', 'locale-routing.js'), 'utf8');
-const locales = ['ko', 'en', 'zh', 'hi', 'es', 'ar', 'fr', 'bn', 'pt'];
+const locales = ['ko', ...JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'content/locales/source.json'), 'utf8')).languages];
 let checks = 0;
 const storage = (values = {}, blocked = false) => ({
     values,
@@ -15,7 +15,8 @@ const storage = (values = {}, blocked = false) => ({
 function page(options = {}) {
     const location = { href: options.href || 'https://bhban.kr/books/?from=test#chapter', replace(value) { this.replaced = value; } };
     const parsed = new URL(location.href);
-    const route = options.route || parsed.pathname.replace(/^\/(en|zh|hi|es|ar|fr|bn|pt)(?=\/|$)/, '');
+    const prefix = parsed.pathname.split('/', 2)[1];
+    const route = options.route || (prefix !== 'ko' && locales.includes(prefix) ? (parsed.pathname.slice(prefix.length + 1) || '/') : parsed.pathname);
     const element = attributes => ({ getAttribute: key => attributes[key] ?? null, setAttribute: (key, value) => { attributes[key] = value; }, attributes });
     const canonical = element({ href: options.canonical || parsed.origin + route });
     const alternates = (options.alternates || locales).map(locale => element({ hreflang: locale, href: parsed.origin + (locale === 'ko' ? '' : '/' + locale) + route }));
@@ -72,7 +73,8 @@ async function main() {
         const cases = {
             KR: 'ko', US: 'en', GB: 'en', AU: 'en', NZ: 'en', IE: 'en', CN: 'zh', TW: 'zh', HK: 'zh', MO: 'zh',
             IN: 'hi', BD: 'bn', ES: 'es', MX: 'es', AR: 'es', BR: 'pt', PT: 'pt', AO: 'pt',
-            AE: 'ar', SA: 'ar', EG: 'ar', FR: 'fr', SN: 'fr', GH: 'en', ZA: 'en'
+            AE: 'ar', SA: 'ar', EG: 'arz', FR: 'fr', SN: 'fr', GH: 'en', ZA: 'en',
+            ID: 'id', PK: 'ur', RU: 'ru', DE: 'de', AT: 'de', JP: 'ja', NG: 'pcm', VN: 'vi', KE: 'sw', TZ: 'sw'
         };
         for (const [country, locale] of Object.entries(cases)) {
             const p = page({ country, languages: ['ja'] });
@@ -91,15 +93,17 @@ async function main() {
         for (const [country, languages, expected] of [
             ['IN', ['bn-BD', 'en'], 'bn'], ['IN', ['fr'], 'hi'], ['IN', ['en', 'hi'], 'en'],
             ['CA', ['fr-CA'], 'fr'], ['CA', ['zh'], 'en'], ['BE', ['en', 'fr'], 'fr'],
-            ['CH', ['zh'], 'fr'], ['SG', ['zh-CN'], 'zh'], ['SG', ['hi'], 'en']
+            ['CH', ['zh'], 'de'], ['SG', ['zh-CN'], 'zh'], ['SG', ['hi'], 'en'],
+            ['IN', ['mr-IN', 'en'], 'mr'], ['IN', ['te-IN', 'en'], 'te'], ['IN', ['ur-IN'], 'ur'],
+            ['EG', ['ar-EG'], 'arz'], ['EG', ['ar-SA'], 'ar'], ['NG', ['en-NG'], 'en']
         ]) assert.equal((await page({ country, languages }).api.ready).locale, expected, country + languages);
     });
     await check('unknown country and failed requests use first supported browser language', async () => {
-        for (const options of [{ country: 'JP' }, { error: true }, { ok: false }, { body: 'ip=198.51.100.1\nloc=bad\n' }, { body: 'loc=US malicious\n' }]) {
-            const answer = await page({ ...options, languages: ['ja', 'es-MX', 'fr'] }).api.ready;
+        for (const options of [{ country: 'IS' }, { error: true }, { ok: false }, { body: 'ip=198.51.100.1\nloc=bad\n' }, { body: 'loc=US malicious\n' }]) {
+            const answer = await page({ ...options, languages: ['is', 'es-MX', 'fr'] }).api.ready;
             assert.equal(answer.locale, 'es');
         }
-        assert.equal((await page({ country: 'DE', languages: ['de'] }).api.ready).locale, 'en');
+        assert.equal((await page({ country: 'IS', languages: ['is'] }).api.ready).locale, 'en');
     });
     await check('request privacy, bounded timeout, and browser fallback', async () => {
         const p = page({ pending: true, languages: ['fr'] });

@@ -27,8 +27,9 @@ function fixture({ locale = 'ko', htmlLang = locale, pathname = '/', hash = '', 
 let passed = 0;
 function test(name, run) { run(); passed++; console.log('PASS ' + name); }
 
-test('all eight translated homes retain their locale for legacy hash links', () => {
-    for (const locale of ['en', 'zh', 'hi', 'es', 'ar', 'fr', 'bn', 'pt']) {
+test('all translated homes retain their locale for legacy hash links', () => {
+    const { languages } = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'content/locales/source.json'), 'utf8'));
+    for (const locale of languages) {
         for (const ending of ['/', '/index.html']) {
             const f = fixture({ locale, pathname: '/' + locale + ending, hash: '#books' });
             f.call('restoreLegacyNavigation()');

@@ -16,6 +16,8 @@ function setupHomeScroll() {
     const moreLabel = {
         ko: '더 보기', en: 'Show more', zh: '查看更多', hi: 'और देखें', es: 'Ver más',
         ar: 'عرض المزيد', fr: 'Voir plus', bn: 'আরও দেখুন', pt: 'Ver mais',
+        id: 'Lihat lainnya', ur: 'مزید دیکھیں', ru: 'Показать ещё', de: 'Mehr anzeigen', ja: 'もっと見る',
+        pcm: 'See more', arz: 'شوف أكتر', mr: 'आणखी पहा', vi: 'Xem thêm', te: 'మరిన్ని చూడండి', sw: 'Ona zaidi',
     }[siteLocale()];
     let failed = false;
     let finished = false;

@@ -15,8 +15,9 @@ import xml.etree.ElementTree as ET
 
 from build_site import ROOT, Blocks, path, output_path, source_views
 from lecture_pages import load_lecture_records
+from site_locales import LOCALES as LOCALE_CONFIG, RTL_LOCALES
 
-LOCALES = ('en', 'zh', 'hi', 'es', 'ar', 'fr', 'bn', 'pt')
+LOCALES = tuple(LOCALE_CONFIG)
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 TOKENS = re.compile(r'\{\{\d+\}\}|(?<!\{)\{[A-Za-z_][A-Za-z0-9_]*\}(?!\})')
 HANGUL = re.compile(r'[\uAC00-\uD7AF]')
@@ -266,7 +267,8 @@ def check_locales(config, require):
             expected_alternates = {'ko': origin + route, 'x-default': origin + route}
             expected_alternates.update({lang: origin + locale_path(lang, route) for lang in LOCALES})
             alternates = [(node.attrs.get('hreflang'), node.attrs.get('href')) for node in doc.nodes if node.tag == 'link' and node.attrs.get('rel') == 'alternate' and node.attrs.get('hreflang')]
-            require(len(alternates) == 10 and dict(alternates) == expected_alternates, f'{localized_target}: nonreciprocal/missing hreflang links')
+            require(len(alternates) == len(expected_alternates) and dict(alternates) == expected_alternates,
+                    f'{localized_target}: nonreciprocal/missing hreflang links')
             canonical_tags = [node.attrs.get('href') for node in doc.nodes if node.tag == 'link' and node.attrs.get('rel') == 'canonical']
             require(canonical_tags == [canonical], f'{localized_target}: canonical mismatch')
             switchers = [node for node in doc.nodes if 'language-switcher' in node.classes]
@@ -279,7 +281,7 @@ def check_locales(config, require):
                 choices = [(node.attrs.get('hreflang'), node.attrs.get('href')) for node in doc.nodes
                            if node.tag == 'a' and switcher in node.ancestry()]
                 wanted_choices = {'ko': route, **{lang: locale_path(lang, route) for lang in LOCALES}}
-                require(len(choices) == 9 and dict(choices) == wanted_choices,
+                require(len(choices) == len(wanted_choices) and dict(choices) == wanted_choices,
                         f'{localized_target}: footer language links mismatch')
             routers = [node for node in doc.nodes if node.tag == 'script'
                        and node.attrs.get('src', '').startswith('/locale-routing.js?v=')]
@@ -295,7 +297,7 @@ def check_locales(config, require):
             require(entry.get('locale') == locale and entry.get('source') == target, f'{localized_target}: manifest locale/source mismatch')
             root = next((node for node in doc.nodes if node.tag == 'html'), None)
             require(root is not None and root.attrs.get('lang') == locale, f'{localized_target}: document language mismatch')
-            require(root is not None and root.attrs.get('dir', 'ltr') == ('rtl' if locale == 'ar' else 'ltr'), f'{localized_target}: document direction mismatch')
+            require(root is not None and root.attrs.get('dir', 'ltr') == ('rtl' if locale in RTL_LOCALES else 'ltr'), f'{localized_target}: document direction mismatch')
             ids = Counter(node.attrs['id'] for node in doc.nodes if node.attrs.get('id'))
             require(not (original_ids - ids), f'{localized_target}: original element IDs missing')
             require(not [key for key, count in ids.items() if count > 1], f'{localized_target}: duplicate IDs')

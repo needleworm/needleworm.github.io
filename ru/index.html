@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="naver-site-verification" content="0159ed33b1faaa2234f04e02a584f51839076f3b">
+    <title>Пан Бён Хён | Лекция по искусственному интеллекту/генеративное обучение искусственному интеллекту/автоматизация работы</title>
+    <meta name="description" content="Это официальный сайт инженера искусственного интеллекта и писателя Пан Бён Хёна. Представляем лекции, книги, статьи, патенты и проекты по генеративному ИИ-образованию и автоматизации труда.">
+    <meta name="author" content="Бёнхён Бан">
+    <link rel="stylesheet" href="/section-layout.css?v=6ac137482ec5">
+<link rel="stylesheet" href="/home-scroll.css?v=6dbab2febde5">
+<script src="/home-scroll.js?v=8d7d8e5dbac7" defer></script>
+    <link rel="canonical" href="https://bhban.kr/ru/">
+    <link rel="alternate" type="application/rss+xml" title="Пёнхён Пан RSS" href="/feed.xml">
+    <link rel="alternate" type="application/feed+json" title="JSON-канал Пён-Хён Бана" href="/feed.json">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Пан Бён Хён">
+    <meta property="og:title" content="Пан Бён Хён | Лекция по искусственному интеллекту/генеративное обучение искусственному интеллекту/автоматизация работы">
+    <meta property="og:description" content="Это официальный сайт инженера искусственного интеллекта и писателя Пан Бён Хёна. Представляем лекции, книги, статьи, патенты и проекты по генеративному ИИ-образованию и автоматизации труда.">
+    <meta property="og:url" content="https://bhban.kr/ru/">
+    <meta property="og:image" content="https://cdn.jsdelivr.net/gh/needleworm/needleworm.github.io@9a7f553312705d9178fbdb73676d681727aa85ac/src/images/bookcovers.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/44e1e0b11c.js" crossorigin="anonymous" defer></script>
+    <link rel="stylesheet" href="/style.css?v=a87e54426855">
+    <link rel="stylesheet" href="/page.css?v=f3a4034cdede">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://bhban.kr/#person", "name": "반병현", "alternateName": "Byunghyun Ban", "url": "https://bhban.kr/", "image": "https://bhban.kr/src/images/profile.webp", "jobTitle": "AI 엔지니어, 작가, 나나랩 대표", "knowsAbout": ["인공지능", "생성형 AI", "AI 에이전트", "업무 자동화"], "sameAs": ["https://github.com/needleworm", "https://brunch.co.kr/@needleworm", "https://www.inflearn.com/users/1040535/@bhban"]}, {"@type": "WebSite", "@id": "https://bhban.kr/ru/#website", "url": "https://bhban.kr/ru/", "name": "Пан Бён Хён", "inLanguage": "ru"}, {"@type": "ProfilePage", "@id": "https://bhban.kr/ru/#page", "url": "https://bhban.kr/ru/", "name": "Пан Бён Хён | Лекция по искусственному интеллекту/генеративное обучение искусственному интеллекту/автоматизация работы", "description": "Это официальный сайт инженера искусственного интеллекта и писателя Пан Бён Хёна. Представляем лекции, книги, статьи, патенты и проекты по генеративному ИИ-образованию и автоматизации труда.", "inLanguage": "ru", "about": {"@id": "https://bhban.kr/#person"}, "isPartOf": {"@id": "https://bhban.kr/ru/#website"}, "mainEntity": {"@id": "https://bhban.kr/#person"}}]}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N1GJ70ELXP"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-N1GJ70ELXP');
+    </script>
+
+    <script src="/locale-routing.js?v=d75bf2d0b987" defer></script>
+    <script src="/continuous-scroll.js?v=747ae2b3846e" defer></script>
+    <script src="/script.js?v=5bd2791fed14" defer></script>
+    <link rel="alternate" hreflang="ko" href="https://bhban.kr/">
+    <link rel="alternate" hreflang="en" href="https://bhban.kr/en/">
+    <link rel="alternate" hreflang="zh" href="https://bhban.kr/zh/">
+    <link rel="alternate" hreflang="hi" href="https://bhban.kr/hi/">
+    <link rel="alternate" hreflang="es" href="https://bhban.kr/es/">
+    <link rel="alternate" hreflang="ar" href="https://bhban.kr/ar/">
+    <link rel="alternate" hreflang="fr" href="https://bhban.kr/fr/">
+    <link rel="alternate" hreflang="bn" href="https://bhban.kr/bn/">
+    <link rel="alternate" hreflang="pt" href="https://bhban.kr/pt/">
+    <link rel="alternate" hreflang="id" href="https://bhban.kr/id/">
+    <link rel="alternate" hreflang="ur" href="https://bhban.kr/ur/">
+    <link rel="alternate" hreflang="ru" href="https://bhban.kr/ru/">
+    <link rel="alternate" hreflang="de" href="https://bhban.kr/de/">
+    <link rel="alternate" hreflang="ja" href="https://bhban.kr/ja/">
+    <link rel="alternate" hreflang="pcm" href="https://bhban.kr/pcm/">
+    <link rel="alternate" hreflang="arz" href="https://bhban.kr/arz/">
+    <link rel="alternate" hreflang="mr" href="https://bhban.kr/mr/">
+    <link rel="alternate" hreflang="vi" href="https://bhban.kr/vi/">
+    <link rel="alternate" hreflang="te" href="https://bhban.kr/te/">
+    <link rel="alternate" hreflang="sw" href="https://bhban.kr/sw/">
+    <link rel="alternate" hreflang="x-default" href="https://bhban.kr/">
+    <script id="site-i18n" type="application/json">{"menuOpen":"Открыть меню","menuClose":"Закрыть меню","submenuExpand":"{label} Развернуть подменю","submenuCollapse":"{label} Свернуть подменю","nextSwipeHint":"Дойдя до конца, еще раз оттолкнитесь, чтобы двигаться.","nextScrollHint":"Как только вы дойдете до конца, прокрутите вниз еще раз, чтобы продолжить.","lectureResults":"{category}: {count} · сначала новые","categoryAll":"весь","categoryCompany":"предприятие","categoryPublic":"государственное учреждение","categoryEducation":"образовательное учреждение","categoryResearch":"научно-исследовательский институт","categoryConference":"конференция","listMedia":"видео","listNews":"пресс-релиз","listLectures":"лекция","listCoursesOnline":"онлайн-курс","listCoursesOffline":"Оффлайн курс обучения","listPapers":"диссертация","listPatents":"патент","listProjects":"проект","listActivities":"активность","listMemberships":"деятельность участников","listCollections":"коллекция","listDonations":"История пожертвований","listGeneric":"инвентарь","listStatus":"Всего {total} · показано {visible}","listMore":"{label}: показать ещё (осталось {remaining})","citationCopyLabel":"Скопируйте информацию о цитировании","citationCopied":"Я скопировал информацию о цитате.","citationError":"Не удалось скопировать информацию о цитировании. Пожалуйста, проверьте настройки буфера обмена вашего браузера.","citationFormatCopied":"{label} Скопирована информация о цитировании.","citationManualCopy":"Выбранная цитата. Пожалуйста, скопируйте его самостоятельно.","contactLoadError":"Не удалось загрузить функцию отправки запроса. Пожалуйста, повторите попытку позже.","contactSent":"Ваш запрос получен.","contactError":"Произошла ошибка. Пожалуйста, попробуйте еще раз.","contactSending":"Отправка...","streamRetry":"перезагрузить","streamError":"Не удалось загрузить следующий контент. Пожалуйста, попробуйте еще раз или перейдите по ссылке выше.","streamLoading":"{label} Содержимое загружается непрерывно."}</script>
+</head>
+<body data-locale="ru" class="static-site full-content home-page" data-page="home">
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+    <nav class="navbar" aria-label="главное меню"><div class="navbar-brand"><a href="/ru/" aria-label="Дом Пён Хён Бана"><img src="/src/images/logo.webp" alt="НаНа Лаборатория" class="logo-img"></a></div><button class="menu-toggle" id="mobile-menu-btn" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Открыть меню">☰</button><ul class="nav-links" id="nav-links"><li data-nav-group="about"><a href="/ru/" class="nav-link active nav-main-link" data-nav-page="home" aria-current="page">О </a></li><li data-nav-group="media"><a href="/ru/media/" class="nav-link nav-main-link" data-nav-page="media">Media</a></li><li data-nav-group="books"><a href="/ru/books/" class="nav-link nav-main-link" data-nav-page="books">Книги</a></li><li class="nav-item" data-nav-group="lectures"><div class="nav-group-heading"><a href="/ru/lectures/" class="nav-link nav-main-link" data-nav-page="lectures">Лекции</a><button type="button" class="submenu-toggle" aria-controls="submenu-lectures" aria-expanded="false" aria-label="Развернуть подменю «Лекции»" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-lectures" class="dropdown-menu" aria-label="Классификация лекций"><li><a href="/ru/lectures/#lecture-list" data-nav-page="lectures" data-lecture-category="전체">Все</a></li><li><a href="/ru/lectures/#lectures-companies" data-nav-page="lectures" data-lecture-category="기업">Компания</a></li><li><a href="/ru/lectures/#lectures-public" data-nav-page="lectures" data-lecture-category="공공기관">Государственные учреждения</a></li><li><a href="/ru/lectures/#lectures-education" data-nav-page="lectures" data-lecture-category="교육기관">Учреждение образования</a></li><li><a href="/ru/lectures/#lectures-research" data-nav-page="lectures" data-lecture-category="연구기관">Научно-исследовательский институт</a></li><li><a href="/ru/lectures/#lectures-conferences" data-nav-page="lectures" data-lecture-category="컨퍼런스">Конференция</a></li></ul></li><li class="nav-item" data-nav-group="courses"><div class="nav-group-heading"><a href="/ru/courses/online/" class="nav-link nav-main-link" data-nav-page="courses-online">Курсы</a><button type="button" class="submenu-toggle" aria-controls="submenu-courses" aria-expanded="false" aria-label="Развернуть подменю «Курсы»" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-courses" class="dropdown-menu"><li><a href="/ru/courses/online/" data-nav-page="courses-online">Онлайн</a></li><li><a href="/ru/courses/offline/" data-nav-page="courses-offline">Офлайн</a></li></ul></li><li data-nav-group="news"><a href="/ru/news/" class="nav-link nav-main-link" data-nav-page="news">Новости</a></li><li class="nav-item" data-nav-group="research"><div class="nav-group-heading"><a href="/ru/papers/" class="nav-link nav-main-link" data-nav-page="papers">НИОКР</a><button type="button" class="submenu-toggle" aria-controls="submenu-research" aria-expanded="false" aria-label="Развернуть подменю исследований и разработок" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-research" class="dropdown-menu"><li><a href="/ru/papers/" data-nav-page="papers">Бумаги</a></li><li><a href="/ru/patents/" data-nav-page="patents">Патенты</a></li><li><a href="/ru/projects/" data-nav-page="projects">Проекты</a></li></ul></li><li class="nav-item" data-nav-group="activities"><div class="nav-group-heading"><a href="/ru/activities/" class="nav-link nav-main-link" data-nav-page="activities">Другое</a><button type="button" class="submenu-toggle" aria-controls="submenu-activities" aria-expanded="false" aria-label="Развернуть подменю ETC" hidden><span aria-hidden="true">⌄</span></button></div><ul id="submenu-activities" class="dropdown-menu"><li><a href="/ru/activities/" data-nav-page="activities">Социальный вклад</a></li><li><a href="/ru/memberships/" data-nav-page="memberships">Членство</a></li><li><a href="/ru/collections/" data-nav-page="collections">Коллекции</a></li></ul></li><li data-nav-group="contact"><a href="/ru/contact/" class="btn-contact nav-main-link" data-nav-page="contact">Контакт</a></li></ul></nav>
+    <header class="hero"><div class="hero-content">
+    <img src="/src/images/profile.webp" alt="Пан Бён Хён" class="profile-img" fetchpriority="high" width="320" height="320">
+    <h1 class="hero-title">Бёнхён Бан</h1><p class="hero-subtitle">Исследователь·Разработчик·Автор</p>
+    <div class="hero-socials"><a href="https://github.com/needleworm" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a><a href="https://www.youtube.com/channel/UCpV0ZdloVwvSjxHfnYYQPQg?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Ютуб"><i class="fab fa-youtube"></i></a><a href="https://brunch.co.kr/@needleworm" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Бранч"><i class="fas fa-pen-nib"></i></a><a href="https://www.inflearn.com/users/1040535/@bhban" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Инфлерн"><i class="fas fa-chalkboard-teacher"></i></a></div>
+    <div class="hero-buttons"><a href="/ru/contact/" class="btn-hero btn-primary">Лекция/Запрос на лекцию</a></div>
+    <div class="hero-stats-banner"><a href="/ru/books/" class="stat-item"><i class="fas fa-book stat-icon"></i><span class="stat-info"><span class="stat-label">Книги</span>ZZ<span class="stat-value">36+</span></span></a><span class="stat-divider"></span><a href="/ru/papers/" class="stat-item"><i class="fas fa-flask stat-icon"></i><span class="stat-info"><span class="stat-label">R&amp;D</span>Z<span class="stat-value">62+</span></span></a><span class="stat-divider"></span><a href="/ru/lectures/" class="stat-item"><i class="fas fa-chalkboard-teacher stat-icon"></i><span class="stat-info"><span class="stat-label">Лекции</span>ZZ<span class="stat-value">280+</span></span></a></div></div></header>
+    <main id="main-content" class="container page-main ">
+
+        <section class="section-group" id="home-about"><header class="group-header"><h2 class="group-title">Обо мне</h2></header><div id="tab-about" class="tab-content-item active-tab-content">
+<section id="about" class="content-section ">
+            <div class="row">
+                <div class="col-lg-12 about-container">
+                    <div class="about-text">
+                        <h2 class="section-title" style="text-align: left; margin-bottom: 20px;">Бёнхён Бан</h2>
+                        <p class="about-description">
+                            AI-инженер, генеральный директор
+                        </p>
+                        <ul class="about-points">
+                            <li>🥽 Генеральный директор NaNa Lab (2023. ~)</li>
+                            <li>🚀 Бывший технический директор Sangsang Garden Co., Ltd. (2018. ~ 2024.)</li>
+                            <li>✒️36 книг</li>
+                            <li>💡 34 заявки на патенты/полезные модели</li>
+                            <li>🔬 27 работ (включая SCI)</li>
+                            <li>🎓 Досрочное окончание факультета биоинженерии и мозговой инженерии KAIST со степенью бакалавра/магистра.</li>
+                            <li>📜 Получил благодарность от министра государственного управления и безопасности.</li>
+                            <li>🕶️Первый корейский <a href="https://www.opalquestgroup.com/societiestests.html"
+                                    target="_blank">Международная ассоциация IQ Perfect Score (LPS)</a> постоянный член</li>
+
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <div class="img-placeholder">
+                            <a href="https://bhban.kr/ru/" target="_blank">
+                                <img decoding="async" loading="lazy" id="profile_pic" src="/src/images/about.webp" alt="профиль">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+</div></section><section class="stream-page" data-page="media" aria-labelledby="home-section-title"><header class="group-header"><h2 id="home-section-title" class="group-title">СМИ</h2><p class="group-desc">Я в СМИ</p></header><div id="tab-media" class="tab-content-item active-tab-content">
+<section id="media" class="content-section ">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-heading subpageHeading">СМИ</h2>
+                </div>
+            </div>
+            <div class="websitesContainer" id="media-list">
+
+                <!-- media 21 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview"
+                            src="https://www.youtube.com/embed/KfovFytj_Q4?si=l58qCs9Ag2dnp3z4" title="Хухинсайт"
+                            frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen>
+                        </iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Эпоха искусственного интеллекта: рабочие места, которые исчезнут, и рабочие места, которые появятся | Какое оружие вам следует получить в первую очередь? [Писатель Бён Хён Пан]</h5>
+                            <p class="abstract">
+                                «Люди после ИИ», «Клик! Мы узнаем о «правильном понимании искусственного интеллекта», «как оценить жизнеспособность моей работы», «новых рабочих местах, которые появятся и тех, которые исчезнут» и «как долго выжить в эпоху искусственного интеллекта» с автором Пён Хён Баном, автором книги «Кодирование Vibe с помощью антигравитации», а также разработчиком искусственного интеллекта, инженером и генеральным директором Nana Lab.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=KfovFytj_Q4"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- media 20 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview"
+                            src="https://www.youtube.com/embed/UH0OAq8iT2Y?si=U2p9hghHJt0Carg1" title="ЭБС Культура"
+                            frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen>
+                        </iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">
+                                «Все будет заменено в течение 5 лет» Каково наше будущее с ИИ, который заменит людей одного за другим во всех областях, где существуют данные?</h5>
+                            <br />
+                            <p class="abstract">
+                                Как генеративный ИИ изменит наше будущее в быстро меняющуюся эпоху искусственного интеллекта? Чтобы умело использовать инструмент под названием ИИ, нам необходимо глубоко понять принципы работы ИИ и освоить оперативную инженерию — технологию общения с искусственным интеллектом. В то время, когда ИИ стал национальной культурой, мы внимательно смотрим на концепции, которые необходимо понимать, и на то, как их использовать.
+                            </p>
+                            <div class="lectureIcons">
+                                <a href="https://www.youtube.com/watch?v=naKw0hU9TwU" target="_blank"
+                                    rel="noreferrer"><i class="fab fa-youtube"></i>Эпизод 1
+                                </a>
+                                <a href="https://www.youtube.com/watch?v=UH0OAq8iT2Y" target="_blank"
+                                    rel="noreferrer"><i class="fab fa-youtube"></i>Эпизод 2
+                                </a>
+                                <a href="https://www.youtube.com/watch?v=0iRXIZeKoKc" target="_blank"
+                                    rel="noreferrer"><i class="fab fa-youtube"></i>Эпизод 3
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- media 19 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview"
+                            src="https://www.youtube.com/embed/jG9ANjGpiZs?si=VZ_5ZzwSiOl9_MYN" title="Онтори ТВ"
+                            frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen>
+                        </iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Стратегии и тенденции повышения производительности труда с помощью генеративного искусственного интеллекта [Автор Бён-Хён Пан]</h5>
+                            <br />
+                            <p class="abstract">
+                                По приглашению Ontori TV мы прочитали специальную лекцию о том, как использовать генеративный искусственный интеллект и о последних тенденциях.
+                            </p>
+                            <div class="lectureIcons">
+                                <a href="https://www.youtube.com/watch?v=jG9ANjGpiZs" target="_blank"
+                                    rel="noreferrer"><i class="fab fa-youtube"></i>Эпизод 1
+                                </a>
+                                <a href="https://www.youtube.com/watch?v=3v2ojLd5udk" target="_blank"
+                                    rel="noreferrer"><i class="fab fa-youtube"></i>Эпизод 2
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- media 18 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview"
+                            src="https://www.youtube.com/embed/HzHhzXInkdc?si=MYjBhWtc3FxKM65T" title="Онтори ТВ"
+                            frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen>
+                        </iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Я думаю, что сейчас последний раз, когда нужно начать использовать ИИ / Как использовать разработчиков ИИ [Писатель Бён-Хён Пан]</h5>
+                            <br />
+                            <p class="abstract">
+                                По приглашению Ontori TV мы сняли две специальные лекции о том, как использовать ИИ.
+                            </p>
+                            <div class="lectureIcons">
+                                <a href="https://www.youtube.com/watch?v=HzHhzXInkdc" target="_blank"
+                                    rel="noreferrer"><i class="fab fa-youtube"></i>Эпизод 1
+                                </a>
+                                <a href="https://www.youtube.com/watch?v=A9XTZsVoesg" target="_blank"
+                                    rel="noreferrer"><i class="fab fa-youtube"></i>Эпизод 2
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- media 17 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview"
+                            src="https://www.youtube.com/embed/Ot3V2Z17EGo?si=thSkkp6sMQyroRrR" title="игра шестиугольник"
+                            frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen>
+                        </iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">игра шестиугольник</h5>
+                            <p class="abstract">
+                                1,1 миллиона YouTube-пользователей <strong>выродок</strong>Масштабное веб-развлечение, организованное <strong>игра шестиугольник</strong>Появился в
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=Ot3V2Z17EGo"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> Трейлер</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 16 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/yh6lx62yHTs"
+                            title="[Предварительный просмотр лекции] Первая/последняя лекция! Изучаем английский с помощью ChatGPT" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen>
+                        </iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">[Предварительный просмотр лекции] Первая/последняя лекция! Изучаем английский с помощью ChatGPT</h5>
+                            <p class="abstract">
+                                ChatGPT станет вашим собственным учителем английского языка! Мы научим вас овладевать английским языком с помощью ChatGPT.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=yh6lx62yHTs"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> Быстрый кампус</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 15 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/qbxmD616erM"
+                            title="В эпоху ChatGPT точная информация известна лишь 1% выживших" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen>
+                        </iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">В эпоху ChatGPT точная информация известна лишь 1% выживших</h5>
+                            <p class="abstract">
+                                Я буду вести первую прямую трансляцию, посвященную завершению строительства студии Корейской транспортной радиовещательной корпорации в Яндже. Спасибо, что пригласили нас.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=qbxmD616erM"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> ТБН</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 14 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/iTmhi7LYtvI"
+                            title="ChatGPT Какие навыки необходимы, чтобы добиться успеха в эпоху искусственного интеллекта? (Писатель Бён Хён Пан, Часть 3)" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">ChatGPT Какие навыки необходимы, чтобы добиться успеха в эпоху искусственного интеллекта? (Писатель Бён Хён Пан, Часть 3)</h5>
+                            <p class="abstract">
+                                Это третье видео в серии специальных лекций ChatGPT, проводимых Национальным музеем науки.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=iTmhi7LYtvI"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> Национальный музей науки</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 13 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/kpvWDHRxtWc"
+                            title="Используя ChatGPT, мы уже зашли так далеко? (Писатель Бён Хён Пан, Часть 2)" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Используя ChatGPT, мы уже зашли так далеко? (Писатель Бён Хён Пан, Часть 2)</h5>
+                            <p class="abstract">
+                                Это второе видео в серии специальных лекций ChatGPT, проводимых Национальным музеем науки.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=kpvWDHRxtWc"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> Национальный музей науки</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/Z8Y6aqlq8DM"
+                            title="[Impossible Mebo] Почему Chat GPT иногда пишет романы (с участием технического директора Бён Хён Пана)" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">[Impossible Mebo] Почему Chat GPT иногда пишет романы (с участием технического директора Бён Хён Пана)</h5>
+                            <p class="abstract">
+                                Технический директор Пан Бён Хён — человек, который любит петь и имеет отношение к этому каналу.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=Z8Y6aqlq8DM"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> медицинская вокализация медицинский голос</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/SC1OfEdxZiM"
+                            title="100 миллионов пользователей за два месяца... Чат GPT, ты кто? (Писатель Бён Хён Пан, Часть 1)" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">100 миллионов пользователей за два месяца... Чат GPT, ты кто? (Писатель Бён Хён Пан, Часть 1)</h5>
+                            <p class="abstract">
+                                Это первое видео в серии специальных лекций ChatGPT, проводимых Национальным музеем науки.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=SC1OfEdxZiM"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> Национальный музей науки</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/Bc7MjNjt0FY"
+                            title="Человек, который работал айдолом, но стал дизайнером компьютерной графики, хаха. Выставка живых работ художника Гюмина Чона в Photoshop." frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Человек, который работал айдолом, но стал дизайнером компьютерной графики, хаха. Выставка живых работ художника Гюмина Чона в Photoshop.</h5>
+                            <p class="abstract">
+                                Это видео, которое я создал.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=Bc7MjNjt0FY"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> </a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <img decoding="async" loading="lazy" class="websiteImage" src="/src/images/media/media7.webp" alt="миниатюра" />
+                        <div class="projectText">
+                            <h5 class="lecture_title">[Новая история] Лекарство или лечение?... Двуликая конопля / SBS</h5>
+                            <p class="abstract">
+                                После скандала с марихуаной, в котором были замешаны дети конгломератов и высокопоставленные чиновники, в полемику о марихуане оказался вовлечен даже актер Ю А Ин. Фактически, Таиланд, некоторые штаты США и даже Канада ослабили ограничения на марихуану. В последнее время производство фармацевтического сырья превратилось в бизнес с высокой добавленной стоимостью. Вот почему? Споры по поводу марихуаны возникают часто, и количество марихуаны, ввозимой контрабандой из-за границы, растет. Риски легко не заметить, но эксперты предупреждают, что каннабис служит воротами к наркозависимости, которая приводит к появлению таких наркотиков, как метамфетамин и кокаин. Новости на этой неделе были посвящены каннабису, который обладает как наркотическими, так и фармацевтическими свойствами.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=ZZ-hkWyVooI"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> Новости SBS</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/km083tSB5DA"
+                            title="Действительно ли искусственный интеллект представляет угрозу для человека? Как людям следует использовать искусственный интеллект?" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Действительно ли искусственный интеллект представляет угрозу для человека? Как людям следует использовать искусственный интеллект?</h5>
+                            <p class="abstract">
+                                Что, если бы вы знали об искусственном интеллекте только как об алгоритмах, автономном вождении и AlphaGo? Обязательно посмотрите это видео! Мы обобщили текущий статус развития искусственного интеллекта, сферу его использования и то, как его могут использовать даже неспециалисты.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=km083tSB5DA"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> Быстрый кампус</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/wKvUT208qao"
+                            title="Умные фермы и производные рабочие места: возможности, которыми стоит воспользоваться" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Умные фермы и производные рабочие места: возможности, которыми стоит воспользоваться</h5>
+                            <p class="abstract">
+                                Карьерный концерт КБ Надежда «Как ты мечтаешь»
+                            </p>
+                            <div class="lectureIcons" <a href="https://www.kbstar.com/">Кукмин Банк</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/lu4UOpEnHyY"
+                            title="[NYPC 2020] Разговорный концерт, посол Пан Бён Хён" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">
+                                [NYPC 2020] Разговорный концерт, посол Пан Бён Хён</h5>
+                            <p class="abstract">
+                                Дискуссионный концерт NYPC 2020, ДЕНЬ 1 [Программирование, разговоры об меняющемся будущем] От общественного интереса к программированию до создания умной фермы, Imagination Garden, посол Бён Хён Пан рассказывает о [Добавлении передовых технологий в старейшую отрасль]
+                            </p>
+                            <div class="lectureIcons" <a href="https://www.youtube.com/@NEXONKR">НЕКСОН</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/fuwZmgKenqs"
+                            title="Создание автоматической фермы по выращиванию риса (умной фермы) с использованием резиновых контейнеров... Студент-инженер с идеальным IQ здесь, чтобы помочь" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Создание автоматической фермы по выращиванию риса (умной фермы) с использованием резиновых контейнеров... Студент-инженер с идеальным IQ здесь, чтобы помочь</h5>
+                            <p class="abstract">
+                                Лекция от А до Я о методах автоматизированного земледелия от технического директора Imagination Garden, мастера умного земледелия! Не знаю, почему я это смотрю, но меня зацепило...
+                            </p>
+                            <div class="lectureIcons">
+                                <a href="https://www.youtube.com/watch?v=fuwZmgKenqs" target="_blank" rel="noreferrer">
+                                    <i class="fab fa-youtube"></i> ЕР 1
+                                </a>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <a href="https://www.youtube.com/watch?v=fzp2fg6CekM" target="_blank" rel="noreferrer">
+                                    <i class="fab fa-youtube"></i> Файл cookie 1
+                                </a>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <a href="https://www.youtube.com/watch?v=Ni6Q1sENdmI" target="_blank" rel="noreferrer">
+                                    <i class="fab fa-youtube"></i> Печенье 2
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/16hsA3CyM7M"
+                            title="Пожалуйста, дайте мне интервью, представляющее общественный интерес, где то, на что ушло бы 6 месяцев, было сделано за один день." frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Пожалуйста, дайте мне интервью, представляющее общественный интерес, где то, на что ушло бы 6 месяцев, было сделано за один день.</h5>
+                            <p class="abstract">
+                                Около полутора лет назад в Голубой дом был вызван государственный чиновник, поскольку он продемонстрировал потрясающую способность добиваться результатов. Главный герой - г-н Пан Бён Хён, работавший в отделении Министерства занятости и труда в Андоне. Он получил от своего начальника рабочие инструкции «ввести 13-значные регистрационные номера более 3900 заказных почтовых отправлений один за другим на веб-сайт почтового отделения и распечатать их все». На выполнение этой простой повторяющейся задачи ушло не менее шести месяцев, а Бён Хён — всего один день! Бён Хён, студент инженерного факультета, получивший степень магистра искусственного интеллекта в KAIST, разработал собственное программное обеспечение для автоматизации и значительно сократил время работы. В то время г-н Пён Хён стал горячей темой, его называли «общественными интересами, которые изменили Республику Корея» и «общественными интересами, которые кодируют». Был сделан запрос на освещение его текущей ситуации, и после некоторых поисков со мной связались. Я слышал, что он недавно уволен с военной службы, и когда я спросил его, как он поживает в эти дни, этот человек действительно заставил меня разжать язык.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=16hsA3CyM7M"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> репортажное агентство бух</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/VJpjk8j6zTM"
+                            title="Законна ли марихуана в Андоне? Я лично встретил человека, который управляет конопляной фермой." frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Законна ли марихуана в Андоне? Я лично встретил человека, который управляет конопляной фермой.</h5>
+                            <p class="abstract">
+                                Посадка или выращивание марихуаны является незаконным на всей территории Кореи в соответствии с Законом о контроле над наркотиками. Но есть только одно исключение. Это Андон-си, Кёнсан-Пукто.
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=VJpjk8j6zTM"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> Новости SBS</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/s0skJO5TfAk"
+                            title="★Мощное пожимание плечами★ Фермер из конопли из KAIST, талантливый во многих отношениях [Спросите меня о чем угодно]" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">★Мощное пожимание плечами★ Фермер из конопли из KAIST, талантливый во многих отношениях [Спросите меня о чем угодно]</h5>
+                            <p class="abstract">
+                                Фермер из КАИСТ, влюбленный в свою прекрасную девушку-учительницу! Все, что вам нужно знать о конопле от законных фермеров, выращивающих коноплю
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=s0skJO5TfAk"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> КБС Н</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1 -->
+                <div class="singleLectureContainer">
+                    <div class="singleWebsiteCard">
+                        <iframe loading="lazy" class="YoutubePreview" src="https://www.youtube.com/embed/_-ugbwhhApI"
+                            title="Что будет, если аспирант КАИСТ станет государственным служащим?! (с участием Coding) / SBS News" frameBorder="0"
+                            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen></iframe>
+                        <div class="projectText">
+                            <h5 class="lecture_title">Что будет, если аспирант КАИСТ станет государственным служащим?! (с участием Coding) / SBS News</h5>
+                            <p class="abstract">
+                                Что, если бы вам дали огромное количество простых, повторяющихся задач, которые вы едва смогли бы выполнить за 6 месяцев? Ситуация, которую я даже представить не хочу. Именно это недавно произошло с Бён Хён Пан, которая работает социальным работником (также известным как работник государственной службы) в Андонгском отделении Министерства занятости и труда. Однако он был способным человеком, получившим степень магистра искусственного интеллекта в КАИСТ. Я закончил работу за 30 минут. Эту историю он опубликовал в своем блоге. Но из-за этой статьи с Пён Хён происходит что-то невообразимое. Что случилось?
+                            </p>
+                            <div class="lectureIcons"><a href="https://www.youtube.com/watch?v=_-ugbwhhApI"
+                                    target="_blank" rel="noreferrer"><i class="fab fa-youtube"></i> Новости SBS</a></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+</div></section><nav class="mobile-next-page" aria-label="следующая страница"><a class="mobile-next-link" id="home-next-link" rel="next" href="/ru/books/"><span class="mobile-next-eyebrow">Следующая страница</span><strong>Z<span class="next-page-label">Книги</span><span aria-hidden="true">↑</span></strong>Z<span class="mobile-next-description">Книги</span></a><p class="mobile-next-hint">Нажмите кнопку выше, чтобы переместить.</p></nav><section class="section-group home-directory" aria-labelledby="directory-title"><div class="group-header"><h2 id="directory-title" class="group-title">Разделы сайта</h2><p class="group-desc">Книги и лекции, исследования и разработки</p></div><div class="grid-container"><a class="singleWebsiteCard directory-card" href="/ru/books/"><h3>письмо</h3><p>От искусственного интеллекта до автоматизации труда: истории, рассказанные в книгах</p><span class="directory-link">Посмотреть все 36 <span aria-hidden="true">→</span></span></a><a class="singleWebsiteCard directory-card" href="/ru/lectures/"><h3>Лекция/Образование</h3><p>История лекций и посещения компаний, государственных учреждений и учебных заведений</p><span class="directory-link">Посмотреть все 251 товар <span aria-hidden="true">→</span></span></a><a class="singleWebsiteCard directory-card" href="/ru/media/"><h3>Трансляция/Интервью</h3><p>Истории об искусственном интеллекте и технологиях, рассказанные с помощью видео</p><span class="directory-link">Посмотреть все 21 <span aria-hidden="true">→</span></span></a><a class="singleWebsiteCard directory-card" href="/ru/news/"><h3>пресс-релиз</h3><p>Исследования, статьи и мероприятия, представленные в средствах массовой информации</p><span class="directory-link">Посмотреть все 52 <span aria-hidden="true">→</span></span></a><a class="singleWebsiteCard directory-card" href="/ru/papers/"><h3>Диссертация/Исследование</h3><p>Отчет об изучении искусственного интеллекта, данных и технологий.</p><span class="directory-link">Посмотреть все 28 <span aria-hidden="true">→</span></span></a><a class="singleWebsiteCard directory-card" href="/ru/projects/"><h3>девелоперский проект</h3><p>Открытое программное обеспечение и самодельные веб-инструменты</p><span class="directory-link">Посмотреть проект <span aria-hidden="true">→</span></span></a></div></section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <nav class="footer-links" aria-label="полная страница"><a href="/ru/">Пан Бён Хён</a><a href="/ru/media/">Вещание/Видео</a><a href="/ru/books/">письмо</a><a href="/ru/lectures/">История лекций/посещений</a><a href="/ru/courses/online/">онлайн-курс</a><a href="/ru/courses/offline/">Оффлайн курс обучения</a><a href="/ru/news/">пресс-релиз</a><a href="/ru/papers/">Диссертация/Исследование</a><a href="/ru/patents/">патент</a><a href="/ru/projects/">девелоперский проект</a><a href="/ru/activities/">социальный вклад</a><a href="/ru/memberships/">Членство/Профессиональная деятельность</a><a href="/ru/collections/">коллекция</a><a href="/ru/contact/">Запросы на лекции/сотрудничество</a></nav>
+            <p><a href="/feed.xml">RSS Подписаться</a> · <a href="/feed.json">JSON Лента</a></p>
+            <p>© 2026 Бёнхён Бан. Все права защищены.</p>
+            <p>NaNa Lab (регистрационный номер компании: 269-08-02374), представитель Бён Хён Бан</p>
+        </div>
+            <details class="language-switcher"><summary aria-label="Выбрать язык"><span aria-hidden="true">🌐</span> <span>Русский</span></summary><nav class="language-options" aria-label="Выбрать язык"><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/zh/" hreflang="zh" lang="zh">简体中文</a><a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/ar/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/bn/" hreflang="bn" lang="bn">বাংলা</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ur/" hreflang="ur" lang="ur" dir="rtl">اردو</a><a href="/ru/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/pcm/" hreflang="pcm" lang="pcm">Naijá</a><a href="/arz/" hreflang="arz" lang="arz" dir="rtl">العربية المصرية</a><a href="/mr/" hreflang="mr" lang="mr">मराठी</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/te/" hreflang="te" lang="te">తెలుగు</a><a href="/sw/" hreflang="sw" lang="sw">Kiswahili</a></nav></details>
+    </footer>
+    <button class="btn-to-top" id="btn-to-top" type="button" aria-label="Перейти наверх">↑</button>
+</body>
+</html>

@@ -1,16 +1,20 @@
 
 // Static pages already contain all content. JavaScript only enhances interactions.
 // Translated copy is built into each page; this dictionary only serves dynamic UI.
+const siteLocales = new Set(['en', 'zh', 'hi', 'es', 'ar', 'fr', 'bn', 'pt',
+    'id', 'ur', 'ru', 'de', 'ja', 'pcm', 'arz', 'mr', 'vi', 'te', 'sw']);
+
 function siteLocale() {
     const locale = (document.body?.dataset.locale || document.documentElement?.lang || 'ko').toLowerCase().split('-')[0];
-    return ['en', 'zh', 'hi', 'es', 'ar', 'fr', 'bn', 'pt'].includes(locale) ? locale : 'ko';
+    return siteLocales.has(locale) ? locale : 'ko';
 }
 
 function siteLocalePath(input) {
     const base = window.location.href || document.baseURI;
     const destination = new URL(input, base);
     if (destination.origin !== new URL(base).origin) return input;
-    const path = destination.pathname.replace(/^\/(?:en|zh|hi|es|ar|fr|bn|pt)(?=\/|$)/, '') || '/';
+    const prefix = destination.pathname.split('/', 2)[1];
+    const path = (siteLocales.has(prefix) ? destination.pathname.slice(prefix.length + 1) : destination.pathname) || '/';
     const locale = siteLocale();
     destination.pathname = (locale === 'ko' ? '' : '/' + locale) + path;
     return /^https?:\/\//i.test(input) ? destination.href : destination.pathname + destination.search + destination.hash;
